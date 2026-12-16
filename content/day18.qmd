@@ -1,5 +1,5 @@
 ---
-title: "Day 18 — Tariffs, sourcing & the power to redraw supply chains"
+title: "Day 18 — Does compliance pay? Supply chains, advocacy & labor standards"
 subtitle: "Monday, Oct 26 · Lecture"
 date: "2026-10-26"
 date-format: long
@@ -8,18 +8,20 @@ toc: false
 
 ::: {.info-box}
 ### Today
-Lecture and discussion: tariffs, economic statecraft, and the retreat of the WTO trading order. A different face of public power than Week 11's H&M case — there, governments regulate to protect workers abroad; here, governments regulate to protect domestic industry and security.
+Lecture and discussion. We revisit two ideas from last week (why a brand's standards fade on their way down a supply chain, and the boomerang), then walk through Distelhorst & Locke (2018) together, step by step. We end with a pair discussion: why would firms want high standards, and should they have to?
 :::
 
 ## Materials for today
 
-- Harvard Kennedy School, "[Explainer: How Do Tariffs Work and How Will They Impact the American and Global Economy?](https://www.hks.harvard.edu/faculty-research/policy-topics/public-finance/explainer-how-do-tariffs-work-and-how-will-they)"
-- HBR, "[Understanding the Global Macroeconomic Impacts of Trump's Tariffs](https://hbr.org/2025/04/understanding-the-global-macroeconomic-impacts-of-trumps-tariffs)" (April 2025)
-- *(Additional context covered in lecture, not an assigned reading: a short framing of the WTO/multilateral trading order's retreat.)*
+- Distelhorst, Greg, and Richard Locke. "Does Compliance Pay? Social Standards and Firm-Level Trade." *American Journal of Political Science*, 2018
+
+## How to read it
+
+This is a **hypothesis-testing** article, the genre the [How to Read Scholarly Work](../guides/reading-scholarly-work.qmd) guide told you that you would meet later in the course. It is hard, and you are not expected to follow every table. Read it for the comparison the authors make, not for the statistics. Come with your notes; in class you will fill in a walkthrough handout as we read it together.
 
 ## Slides
 
-[{{< fa expand >}} Open slides in a new tab](../slides/day18-sustainability.html){target="_blank"}
+[{{< fa expand >}} Open slides in a new tab](../slides/day18-apparel.html){target="_blank"}
 
-<iframe src="../slides/day18-sustainability.html" width="100%" height="600" style="border:1px solid #ccc;">
+<iframe src="../slides/day18-apparel.html" width="100%" height="600" style="border:1px solid #ccc;">
 </iframe>

@@ -1,5 +1,5 @@
 ---
-title: "Day 19 — LeapFive Technology: RISC in the Chip Supply Chain"
+title: "Day 19 — H&M, Rana Plaza & beyond"
 subtitle: "Wednesday, Oct 28 · In-class case"
 date: "2026-10-28"
 date-format: long
@@ -13,9 +13,9 @@ In-class group case write-up. Come having done the reading.
 
 ## Materials for today
 
-- Thomas, Hugh, and Shilu Tong. *LeapFive Technology Co. Ltd.: RISC in the Chip Supply Chain.* Ivey Publishing / CUHK Business School © (2023)
+- Hoffman, Andrew. *H&M, Rana Plaza and Beyond: Fast Fashion under the Microscope.* WDI Publishing (2023) © (course pack)
 
-**Overview.** LeapFive is a Chinese fabless chip-design company — it designs semiconductors but doesn't manufacture them, relying on a global supply chain of fabrication, packaging, and testing partners across China, India, Germany, Korea, and elsewhere. CEO Aglaia Kong describes the frustration bluntly: *"In design, I have ways to control, but I can't control anything else. . . . Once it gets to manufacturing and fabrication and packaging, I am just in the hands of the market."* The two dominant chip architectures — Intel's proprietary **x86** and the UK-based, SoftBank-owned **ARM** — both leave a Chinese fabless firm dependent on foreign-controlled intellectual property. LeapFive's answer is **RISC-V**: an open-source instruction-set architecture, free for any company to build on, that doesn't require licensing IP from a single controlling firm. Backed by China's industrial policy (including state "Big Fund" investment in the domestic chip sector) and built against the backdrop of a U.S.–China trade war and a global chip shortage, LeapFive is a bet that **open, decentralized technology standards** can substitute for supply-chain and IP control that no single Chinese firm can otherwise secure.
+**Overview.** On April 24, 2013, the Rana Plaza building in Dhaka, Bangladesh, collapsed, killing more than 1,100 garment workers. Workers had seen cracks in the walls the day before and were told to go back inside anyway. The five factories in the building made clothing for Western brands, often through subcontractors those brands could not see. H&M, which owns no factories and sources from hundreds of independent suppliers, could not say for certain whether its clothes had been made there. Three weeks later it became the first brand to sign the Accord on Fire and Building Safety in Bangladesh, a legally binding agreement between some 200 brands and two global unions that put factories under independent inspection and made brands pay for repairs. Many North American brands refused to sign. The case is set in August 2021, as the Accord is about to expire: should H&M sign its successor, the International Accord, or rely on its own supplier program?
 
 ## In class
 

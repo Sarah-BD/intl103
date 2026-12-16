@@ -25,23 +25,24 @@ format:
 
 ## Today's Plan
 
-::: {.callout-important icon=false title="Today's Big Question"}
-**When a global company gets caught between a foreign government and its own customers, who actually holds the power — and what should the company do?**
-:::
-
 <table class="plan-table">
 <thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
 <tbody>
-<tr><td class="sec">1 · Welcome</td><td>What this course is, who I am, and how we'll work together</td></tr>
-<tr><td class="sec">2 · What you'll learn</td><td>The substantive and skill-based outcomes for the semester</td></tr>
-<tr><td class="sec">3 · How the course works</td><td>The Monday/Wednesday rhythm, case write-ups, and grading</td></tr>
-<tr><td class="sec">4 · This week's case</td><td>Nike, the NBA & China — our practice case for Wednesday</td></tr>
+<tr><td class="sec">1 · Welcome</td><td>What this course is, who I am, and who you are</td></tr>
+<tr><td class="sec">2 · What you'll learn</td><td>The substantive and analytic outcomes for the semester</td></tr>
+<tr><td class="sec">3 · Course logistics</td><td>Where to find things, the M/W rhythm, case write-ups, and assessment</td></tr>
+<tr><td class="sec">4 · What is global business?</td><td>Working definitions — and the questions we should be able to answer</td></tr>
+<tr><td class="sec">5 · The scale of global business</td><td>Stylized facts: how big, how integrated, how concentrated</td></tr>
+<tr><td class="sec">6 · This week's case</td><td>Nike, the NBA &amp; China — our practice case for Wednesday</td></tr>
 </tbody>
 </table>
 
 # Welcome {background-color="#990000"}
 
 ## What this class is about
+
+::: {.columns}
+::: {.column width="55%"}
 
 Global business sits at the intersection of **politics, policy, and practice.**
 
@@ -51,94 +52,170 @@ Global business sits at the intersection of **politics, policy, and practice.**
 
 We answer these with **real cases** — Nike, ExxonMobil, Siemens, Apple, Patagonia, H&M, TikTok, and more.
 
-## Your Instructor
+:::
+::: {.column width="45%"}
+
+<!-- PLACEHOLDER: swap in a fresh Google-autocomplete screenshot if you want a
+     2026 version. Just overwrite img/day01/google-why-multinationals.png —
+     the current file is the screenshot from the Fall 2024 Week 1 deck. -->
+![](img/day01/google-why-multinationals.png){fig-alt="Google autocomplete results for 'why are multinational co…' — important, bad, good, so powerful" width="88%"}
+
+[People already have strong priors. We're going to test them.]{.cite}
+
+:::
+:::
+
+## Who Am I?
 
 ::: {.columns}
 ::: {.column width="30%"}
 
-![](sarah-headshot.jpeg){fig-alt="Professor Sarah Bauerle Danzman" width="90%"}
+![](sarah-headshot.jpeg){fig-alt="Professor Sarah Bauerle Danzman" width="88%"}
 
 :::
 ::: {.column width="70%"}
 
 **Professor Sarah Bauerle Danzman**
 
-**Research interests:**
+I study **multinational firms as political actors** — how they get power, how governments try to control them, and who wins when those two collide. Lately that's meant a lot of work on **investment screening, economic statecraft, and national security.** I co-authored the **TikTok** case we'll study later this term.
 
-- Multinational Firms as Political Actors
-- The Politics & Welfare Effects of Investment Regulation
-- National Security and Economic Policy (especially investment screening)
-- Economic Statecraft & Geoeconomics
-- Political Business Connections
-
-I co-authored the **TikTok** case we'll study in Week 12.
-
-**Office Hours:** TBD, and by appointment
-
-**Best way to reach me:** Canvas messages or sbauerle@indiana.edu
+**Office hours:** M/W 8:30–9:30 AM & 2:15–3:30 PM, GISB 1013 — and by appointment
+**Best way to reach me:** Canvas message or <sbauerle@indiana.edu>
 
 :::
 :::
+
+::: {style="display:flex; flex-direction:row; align-items:center; justify-content:center; gap:2.5rem; margin-top:1rem;"}
+
+![](img/day01/about-me-1.jpg){.fig height="260px" fig-alt="Gritty, the Philadelphia Flyers mascot, on the ice"}
+
+![](img/day01/about-me-2.jpg){.fig height="260px" fig-alt="Prof. Bauerle Danzman with her family at the beach"}
+
+![](img/day01/about-me-3.jpg){.fig height="260px" fig-alt="Prof. Bauerle Danzman hiking in Colorado"}
+
+:::
+
+## Now — who are you? {background-color="#EDEBEB"}
+
+**Turn to the person next to you.** You have three minutes. Ask, and answer:
+
+1. What's your **name**?
+2. Where's **home**?
+3. Any **siblings**? If so, what's your birth order?
+4. One **interesting thing** you did this past summer.
+
+## What makes this class different: politics, policy & practice
+
+::: {style="display:flex; flex-direction:row; align-items:center; justify-content:center; gap:4rem; min-height:560px;"}
+
+::: {style="flex:0 0 44%; text-align:center;"}
+![](img/day01/class-different-1.png){.fig height="440px" fig-alt="Illustration of global business — handshake over a globe surrounded by icons for finance, communication, and trade"}
+:::
+
+::: {style="flex:0 0 44%; text-align:center;"}
+![](img/day01/economist-geopolitics-big-business.png){.fig height="660px" fig-alt="The Economist cover, June 2021: 'The new geopolitics of big business'"}
+:::
+
+:::
+
+Most business courses treat the political environment as background noise. **Here it's the core object of interest.**
 
 # What you'll learn {background-color="#990000"}
 
 ## Substantive outcomes
 
+::: {.columns}
+::: {.column width="58%"}
+
 By the end of the term you'll be able to:
 
-- Describe the global production structure, the history of the MNE, and the controversies around it
-- Explain competing IR approaches to **power in the global economy** and how actors turn power into influence
-- Assess the **political, institutional, and cultural** roots of firms' operational challenges
-- Evaluate MNEs' environmental, social, and governance impact
-- Judge when "responsible business conduct" works — and when structures undermine it
-- Identify the **national-security** concerns MNEs create and the tools states use to manage them
+- **Describe** the global production structure, the history of the MNE, and the major controversies surrounding their operations
+- **Explain and assess** major IR approaches to power in the global economy, and how actors translate power into influence and authority
+- **Critically assess** the political, institutional, and cultural roots of an MNE's operational challenges
+- **Evaluate** MNEs' environmental, social, and governance impact on the communities where they operate
+- **Judge** when "responsible business conduct" policies like CSR work — and how political and economic structures undermine them
+- **Identify** the national-security and economic-statecraft tools states use to manage MNEs — tariffs, investment screening, export controls — and assess the tradeoffs
 
-## Skill outcomes: the analytic move
+:::
+::: {.column width="42%"}
 
-Every case in this course asks you to make the same three-step move:
+::: {.callout-important icon=false title="And the skill underneath all of it"}
+You'll develop **transferable analytic skills** as you:
+
+**Assess** the concrete problems MNEs create, through varied evidence &nbsp;→&nbsp; **Diagnose** their root causes &nbsp;→&nbsp; **Propose** solutions.
+
+That's the structure of every case write-up you'll do this term.
+:::
+
+[These aims fulfill International Studies Department Learning Outcomes in Global Knowledge, Global Skills, and Global Thinking.]{.cite}
+
+:::
+:::
+
+# Course logistics {background-color="#990000"}
+
+## Where to find information
 
 ::: {.columns}
-::: {.column width="33%"}
-### 1 · Assess
-State the concrete problem the firm faces, using the evidence in the case.
+::: {.column width="50%"}
+### The course website
+**Your first stop for everything academic.**
+
+- **Syllabus** — policies, grading, outcomes
+- **Schedule** — every meeting, with readings listed under the day they're due
+- **Assignments** — full detail on write-ups, exams, community participation
+- **Day pages** — each meeting has its own page with that day's readings and slides
+- **Resources** — course pack, study help, student support
+
+The schedule is the living document. **Check it weekly.**
 :::
-::: {.column width="33%"}
-### 2 · Diagnose
-Identify the root causes — political, economic, institutional, cultural.
-:::
-::: {.column width="34%"}
-### 3 · Propose
-Recommend a defensible course of action and name the tradeoffs.
+::: {.column width="50%"}
+### Canvas
+**Your first stop for anything transactional.**
+
+- **Grades** — the only official record
+- **Announcements** — turn notifications on today
+- **Readings not in the course pack** — PDFs and links
+- **Forms** — community participation submissions
+- **Exam review materials**
+
+Rule of thumb: *what we're doing* lives on the website; *your record of doing it* lives in Canvas.
 :::
 :::
 
-This is the structure of every **case write-up.**
+<!-- TODO: drop the live site URL in here once the site is published — `site-url`
+     in _quarto.yml is still blank. -->
 
-# How the course works {background-color="#990000"}
-
-## The weekly rhythm
+## Class structure
 
 ::: {.columns}
 ::: {.column width="50%"}
 ### Mondays
-Reading discussion, lecture, and framing. We build the concepts and set up the week's case.
+Lecture, framing, and discussion of the readings. We build the concepts and set up the week's case.
 :::
 ::: {.column width="50%"}
 ### Wednesdays
-**In-class group case write-ups.** You work in your team to analyze the case and produce a written deliverable — *during class.*
+**In-class group case write-ups.** Your team analyzes the case and produces a written deliverable — *during class,* turned in before you leave.
 :::
 :::
 
-Come to Wednesday having done the reading. The in-class time is for **analysis**, not first contact with the material.
+::: {.callout-warning icon=false title="Two rules that matter from day one"}
+**1. Readings are due the day they appear on the schedule** — not "sometime that week," and not only on Wednesdays. Monday readings are due Monday; Wednesday readings are due Wednesday.
 
-## How you're graded
+**2. Case write-ups are done by hand, in the room, without AI.** No laptops drafting, no take-home revision, no generative AI. The whole point is the analytic work you and your teammates do together in the moment — that's also what the exams test.
+:::
+
+## Assessment
+
+::: {.columns}
+::: {.column width="56%"}
 
 <table class="plan-table">
 <thead><tr><th>Component</th><th>Weight</th></tr></thead>
 <tbody>
 <tr><td class="sec">Group case write-ups</td><td>40% — in class, Wednesdays, in rotating teams</td></tr>
+<tr><td class="sec">Cumulative final exam</td><td>25% — in class, Wed Dec 9 (last day)</td></tr>
 <tr><td class="sec">Midterm exam</td><td>20% — in class, ~Oct 7</td></tr>
-<tr><td class="sec">Cumulative final</td><td>25% — finals week (Dec 14–18)</td></tr>
 <tr><td class="sec">Attendance &amp; participation</td><td>10%</td></tr>
 <tr><td class="sec">Community participation</td><td>5% — five academic events</td></tr>
 </tbody>
@@ -146,21 +223,186 @@ Come to Wednesday having done the reading. The in-class time is for **analysis**
 
 The case write-ups are the heart of the course — and because they happen in class, they also reward showing up prepared.
 
+:::
+::: {.column width="44%"}
+
+::: {.callout-tip icon=false title="One thing to know up front"}
+**We take the final exam on the last day of class.**
+
+- **Wednesday, December 9,** in class, during our regular meeting time
+- **No registrar exam slot** for this course during finals week
+
+That frees your finals week entirely. The tradeoff is that review is more compressed, so the Day 28 session on December 7 is a full exam review — come to it.
+:::
+
+:::
+:::
+
 ## Case write-ups: the format
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:3rem;"}
+
+::: {style="flex:0 0 56%;"}
 
 - Assigned to a **small team** (4–5 people); teams **reshuffle** a few times across the term
 - Each case Wednesday: read the prompt, work the case, produce a written deliverable together
 - **The first one (this Wednesday, Nike) is a practice round** — it's how you learn the format before it counts
+- Every write-up moves through **assess → diagnose → propose**
 - Graded on quality of analysis, use of evidence and concepts, clarity, and the soundness of your recommendation — **not** on reaching a "right" answer
+
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/case-writeup-example.png){.fig height="560px" fig-alt="The Nike case write-up packet students receive"}
+
+[You'll get a packet like this every case day.]{.cite}
+:::
+
+:::
 
 ## How to do well
 
-- Come to class
-- Do the readings *before* Wednesday
-- Contribute fully to your team's write-ups
-- Participate in Monday discussion
-- Tell me early when something isn't working
-- Put in the time
+::: {style="display:flex; flex-direction:row; align-items:center; gap:3rem;"}
+
+::: {style="flex:0 0 62%;"}
+
+1. **Come to class** — and stay off your laptop and phone while you're in it. Take notes **by hand**; the research on retention is emphatic.
+2. **Do the readings before the day they're listed.**
+3. **Contribute fully** to your team's write-ups.
+4. **Participate** in Monday discussion.
+5. **Come to office hours early** if you need help — September, not December.
+6. **Tell me when something isn't working**, while there's still time to fix it.
+7. **Budget ~4 hours of work outside class each week** — as you should for every course you take.
+8. **Keep a sustainable sleep and eating schedule.** It is not a side issue; it's the thing that makes 1–7 possible.
+
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/how-to-do-well-meme.jpg){.fig height="300px" fig-alt="Meme: a small boat labeled 'turning in everything on the last day,' 'asking for an extension,' and 'hiding' firing at an enormous iceberg labeled 'your grade, after not turning anything in all semester'"}
+:::
+
+:::
+
+# What is global business? {background-color="#990000"}
+
+## What comes to mind?
+
+![](img/day01/google-are-multinationals.png){fig-alt="Google autocomplete for 'are multinational…' — free from moral obligation, good, too powerful, devils in disguise" width="78%"}
+
+::: {.fragment}
+**Your turn:** what are *your* associations with global business and multinational corporations? Shout them out — I'll write them down, and we'll come back to this list in December.
+:::
+
+## Things we should be able to answer
+
+By December, each of you should be able to give a real answer to all three:
+
+::: {.incremental}
+- **What is global business?**
+- **Why and how do businesses choose to globalize?**
+- **Who benefits, who loses from global business — and why?**
+:::
+
+Everything between now and then is in service of those three questions.
+
+# The scale of global business {background-color="#990000"}
+
+## A $117 trillion system
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:3rem; min-height:640px;"}
+
+::: {style="flex:0 0 38%;"}
+
+**Scale**
+
+- ~80x larger than 1960
+- Top 10 economies = **67%** of the total
+
+**Inequality**
+
+- All of Africa (54 countries) ≈ Texas
+- India (1.4B people) ≈ the UK (67M) in GDP — despite ~20x the population
+
+[Source: IMF World Economic Outlook (Oct 2025)]{.cite}
+
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/global-economy-2025.webp){.fig height="640px" fig-alt="Treemap of the global economy by country GDP, 2025"}
+:::
+
+:::
+
+## Trade: the engine of integration
+
+::: {.fig-slide}
+
+![](img/day01/trade-explosion.png){.fig height="680px" fig-alt="World trade volume index since 1800 — nearly flat until 1950, then explosive growth"}
+
+Trade volume today is roughly **2,000x** the 1800 level. Almost all of that happened after 1950.
+
+:::
+
+## Where the goods actually move
+
+::: {.fig-slide}
+
+![](img/day01/global-trade-flows-750x466.png){.fig height="570px" fig-alt="BCG map of projected change in goods trade along major corridors, 2032 vs. 2022 — US–China shrinking, US–Mexico, India and ASEAN growing"}
+
+[Sources: UN Comtrade, Oxford Economics, IHS, WTO, BCG Global Trade Model 2023]{.cite}
+
+Goods exports run **$21.7 trillion** a year and are projected to hit **$28.5 trillion by 2032** — but the corridors are being **redrawn**: US–China shrinking, US–Mexico, India, and ASEAN growing. Where trade flows is a political fact, not just an economic one — it determines who has leverage over whom.
+
+:::
+
+## Foreign investment drives trade
+
+::: {.fig-slide}
+
+![](img/day01/fdi-stock-growth.png){.fig height="670px" fig-alt="Inward FDI stock by region, 1990–2019 — world total rising from $2.2 trillion to $36 trillion"}
+
+Much of what we call "trade" is really **firms shipping to themselves** across borders. Investment comes first; trade follows.
+
+:::
+
+<!-- FLAG: this series stops at 2019. Worth refreshing from the current UNCTAD
+     World Investment Report before you teach it. -->
+
+## Concentrated value
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:3rem; min-height:640px;"}
+
+::: {style="flex:0 0 33%;"}
+
+- The most valuable firms in the world are **global** firms — every one of them builds, sells, or earns across borders
+- Value is concentrated **by sector**: technology alone holds **22 of the top 50**, on the back of the AI data-center boom
+- And **by geography**: a short list of headquarters countries sits behind firms whose decisions shape production everywhere else
+
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/Worlds-50-Most-Valuable-Companies-June-2026_Site.webp){.fig height="740px" fig-alt="Treemap of the world's 50 most valuable companies by market cap, June 2026, grouped by sector — technology dominates, led by Nvidia, Apple and Alphabet"}
+
+[Source: Visual Capitalist / CompaniesMarketCap · data as of June 24, 2026]{.cite}
+:::
+
+:::
+
+## So why does this matter?
+
+::: {style="display:flex; flex-direction:column; justify-content:space-evenly; min-height:660px; font-size:1.25em; line-height:1.45;"}
+
+**Because of the scale**, what multinationals do is not a niche business story — it *is* the global economy.
+
+**Because of the concentration**, a small number of firms and states hold disproportionate leverage.
+
+**Because integration is reversible**, the political conditions that made this system are contested right now — tariffs, screening, export controls.
+
+::: {.callout-important icon=false title="The question underneath every case this semester"}
+**Who has power in this relationship — the government, the firm, or society — and what lets them exercise it?** Every case we do is a version of that question with the names changed.
+:::
+
+:::
 
 # This week's case {background-color="#990000"}
 
@@ -184,13 +426,15 @@ We'll use this case to practice the **assess → diagnose → propose** move you
 
 ## Looking ahead
 
-- **Wednesday (Aug 26):** practice case write-up — Nike, the NBA & China
+- **Wednesday (Aug 26):** practice case write-up — Nike, the NBA & China. Come having done the reading; bring something to write with.
 - **Next Monday (Aug 31):** theory — *are multinationals political actors?* (Gilpin; Ruggie)
 
 See the full [course schedule](../schedule.qmd) and [syllabus](../syllabus.qmd) on the course site.
 
 ## Questions? {background-color="#990000"}
 
-::: {.r-fit-text}
-Let's get started.
+::: {.fig-slide}
+
+![](img/day01/cignetti-meme.png){.fig height="360px" fig-alt="Curt Cignetti on the Indiana sideline"}
+
 :::

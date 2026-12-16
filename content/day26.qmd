@@ -1,6 +1,6 @@
 ---
 title: "Day 26 — Geoeconomics & the regulation of MNEs"
-subtitle: "Monday, Nov 30 · Lecture"
+subtitle: "Monday, Nov 30 · Discussion"
 date: "2026-11-30"
 date-format: long
 toc: false
@@ -8,7 +8,7 @@ toc: false
 
 ::: {.info-box}
 ### Today
-Lecture and discussion: Geoeconomics & the regulation of MNEs.
+Discussion: Geoeconomics & the regulation of MNEs. Come having done the reading.
 :::
 
 ## Materials for today
@@ -17,7 +17,7 @@ Lecture and discussion: Geoeconomics & the regulation of MNEs.
 
 ## Slides
 
-[{{< fa expand >}} Open slides in a new tab](../slides/day26-geoeconomics.html){target="_blank"}
+[{{< fa expand >}} Open slides in a new tab](../slides/day26-discussion.html){target="_blank"}
 
-<iframe src="../slides/day26-geoeconomics.html" width="100%" height="600" style="border:1px solid #ccc;">
+<iframe src="../slides/day26-discussion.html" width="100%" height="600" style="border:1px solid #ccc;">
 </iframe>

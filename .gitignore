@@ -16,11 +16,20 @@ teaching-notes/
 _archive/
 
 # internal planning & review docs (not rendered into the site; kept locally, not for the public repo)
+# (SCHEDULE-REVISION-DRAFT-2026.md and THEMATIC-REVIEW-2026.md fully served their purpose and moved
+# under _archive/planning-notes/ on 2026-08-07 — already covered by the _archive/ rule above)
 CONTENT-UPDATE-FLAGS.md
-SCHEDULE-REVISION-DRAFT-2026.md
-THEMATIC-REVIEW-2026.md
+CASE-OVERVIEW-CHECKLIST.md
+
+# printable PDFs and Word line-editing copies — local working artifacts,
+# and _print/ holds instructor material (the Day 4 worksheet). Not for a public repo.
+_print/
+_edit/
 
 # --- OS / editor cruft ---
 .DS_Store
 .Rhistory
 .Rproj.user/
+
+/.quarto/
+readings/

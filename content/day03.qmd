@@ -13,9 +13,15 @@ Lecture and discussion: multinationals as political actors, and why countries wa
 
 ## Materials for today
 
+- Alfaro 2016, "Gains from Foreign Direct Investment," *World Bank Economic Review* 30(S1): S2–S15
 - Gilpin 1976, "The Political Economy of the Multinational Corporation"
-- Ruggie 2018, "Multinationals as Global Institution"
-- Alfaro & Clavell 2007, "Foreign Direct Investment," HBS Note ©
+
+Ruggie 2018, "Multinationals as Global Institution," is due **Wednesday** — start it now if you can, but Monday's discussion runs on Alfaro and Gilpin.
+
+::: {.info-box}
+### {{< fa book-open-reader >}} New to reading scholarly work?
+This week's three readings are three different genres and need three different approaches. Start with **[How to Read Scholarly Work](../guides/reading-scholarly-work.qmd)** — the method you will use on every reading this term — then use the **[Week 2 Reading Companion](../guides/week02-reading-companion.qmd)**, which applies it to Alfaro, Gilpin, and Ruggie one at a time.
+:::
 
 ## Slides
 

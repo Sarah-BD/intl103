@@ -8,13 +8,18 @@ toc: false
 
 ::: {.info-box}
 ### Today
-In-class group case write-up. Come having done the reading.
+In-class individual case write-up. Come having done the reading.
 :::
 
 ## Materials for today
 
 - Hepburn & Nottage 2016, "Case Note: Philip Morris Asia v. Australia"
 
+::: {.info-box}
+### Case overview available
+Want more background before class? [Open the case overview (PDF)](../case-overviews/day11-philip-morris.pdf){target="_blank"} — background on BITs, FET, and ISDS to help you read the case note. It doesn't include the discussion questions; those are still distributed at the start of class.
+:::
+
 ## In class
 
-Working in your team, you'll apply the course's **assess → diagnose → propose** framework to this case and produce one written response per team. The specific discussion questions are distributed at the start of class.
+Working on your own, you'll apply the course's **assess → diagnose → propose** framework to this case and produce your own written response. The specific discussion questions are distributed at the start of class.

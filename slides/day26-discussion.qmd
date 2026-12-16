@@ -1,0 +1,161 @@
+---
+title: "Global Business"
+subtitle: "INTL-I103 | Day 26 — Geoeconomics & the Regulation of MNEs"
+author: "Prof. Sarah Bauerle Danzman"
+date: "2026-11-30"
+date-format: long
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: true
+    preview-links: auto
+    footer: "INTL-I103 | Global Business"
+    transition: fade
+    width: 1600
+    height: 900
+    margin: 0.15
+    fig-align: center
+    auto-stretch: false
+    logo: iu-trident.png
+    title-slide-attributes:
+      data-background-image: iu-trident.png
+      data-background-size: 15%
+      data-background-position: 2% 2%
+---
+
+## Today's Plan
+
+::: {.callout-important .bq-lg icon=false title="Today's Big Question"}
+**Does the economic security state explain who holds power over the world's most important chipmaker?**
+:::
+
+<table class="plan-table">
+<thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
+<tbody>
+<tr><td class="sec">1 &middot; Debrief from last week</td><td></td></tr>
+<tr><td class="sec">2 &middot; The argument of the reading</td><td>Writing, then building Farrell and Newman's argument together</td></tr>
+<tr><td class="sec">3 &middot; Nvidia and the economic security state</td><td>Discussion: Jensen Huang's resignation and reinstatement</td></tr>
+<tr><td class="sec">4 &middot; Closing reflection</td><td>Writing: is the framework useful?</td></tr>
+</tbody>
+</table>
+
+# Debrief from last week {background-color="#990000"}
+
+# The argument of the reading {background-color="#990000"}
+
+## Write
+
+::: {.d10-fill style="font-size:1.9em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+**In two or three sentences, what is Farrell and Newman's central argument?**
+:::
+
+[Individually, on paper · 3 minutes]{style="color:#7E7E7E; font-size:0.8em;"}
+:::
+
+## Three eras of economics and security
+
+::: {.d10-fill style="font-size:1.0em;"}
+<table class="d10-table" style="font-size:1.1em !important;">
+<thead><tr><th style="width:28%;"></th><th style="width:24%;">Cold War</th><th style="width:24%;">Globalization</th><th style="width:24%;">Economic security (now)</th></tr></thead>
+<tbody>
+<tr><td>Markets and security</td><td></td><td></td><td></td></tr>
+<tr><td>Assumption about interdependence</td><td></td><td></td><td></td></tr>
+<tr><td>Main policy tools</td><td></td><td></td><td></td></tr>
+<tr><td>What the government could understand and do</td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+::: {style="font-size:1.1em;"}
+- What characterized each era?
+- What tools did the government rely on, and where do they come from?
+- Why is the legacy *asymmetric*? What do the authors mean by "muscle" and "brain"?
+:::
+:::
+
+## De-risking, allies, and the authors' warning
+
+::: {.d10-fill style="font-size:1.5em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+What is the difference between **de-risking** and **decoupling**? Which era does each belong to?
+:::
+
+::: {.fragment style="border-left:8px solid #990000; padding-left:1.5rem;"}
+Why do **Japan** and the **European Union** appear in the essay? What does each have that the United States lacks?
+:::
+
+::: {.fragment style="border-left:8px solid #990000; padding-left:1.5rem;"}
+What do the authors **recommend**, and what do they **warn** could go wrong?
+:::
+:::
+
+# Nvidia and the economic security state {background-color="#990000"}
+
+## Nvidia: from Megaspeed to reinstatement
+
+::: {.d10-fill style="font-size:0.95em;"}
+<div class="tl">
+<div class="tl-item tl-law"><div class="tl-year">2024&ndash;25</div><div class="tl-mark"></div><div class="tl-card">Commerce investigates <strong>Megaspeed</strong>, a Singapore customer, for diverting export-controlled chips to China; the case moves to Justice</div></div>
+<div class="tl-item tl-warn fragment"><div class="tl-year">Oct. 29</div><div class="tl-mark"></div><div class="tl-card"><em>NYT</em>: Huang's close relationship with a Megaspeed executive U.S. intelligence believed was a <strong>Chinese intelligence asset</strong></div></div>
+<div class="tl-item tl-warn fragment"><div class="tl-year">Nov. 8&ndash;12</div><div class="tl-mark"></div><div class="tl-card">Huang admits the affair; reports of affairs with subordinates; he <strong>resigns</strong>; CFO Kress is interim CEO</div></div>
+<div class="tl-item tl-civil fragment"><div class="tl-year">Nov. 16&ndash;19</div><div class="tl-mark"></div><div class="tl-card">Petition passes <strong>175,000</strong>; the President "would not mind" a return; the board says it will not reinstate him</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">Nov. 23</div><div class="tl-mark"></div><div class="tl-card">Board <strong>reinstates</strong> Huang, citing "input from senior levels of the United States government"</div></div>
+</div>
+
+::: {.fragment style="border-left:8px solid #990000; padding-left:1.5rem; font-size:1.15em;"}
+Nvidia lost more than **$1 trillion** in market value in November before his return; the stock surged when he was reinstated.
+:::
+
+[Sources: NVIDIA, 8-K and press release (Nov. 23, 2026); Commerce and Justice Departments, joint statement on Megaspeed (Nov. 2026); *New York Times*; *Axios*; Bloomberg]{.cite}
+:::
+
+## Who had power, and what kind?
+
+::: {.d10-fill style="font-size:1.5em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+**At each turn in this story, who made the decision that mattered, and what kind of power did they use?**
+:::
+
+::: {.fragment style="font-size:0.85em;"}
+- The board · the President · Congress · Commerce and Justice · investors · employees and the petition · China
+- Instrumental, structural, or discursive power?
+:::
+:::
+
+## Is this the economic security state?
+
+::: {.d10-fill style="font-size:1.35em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+**The board deferred to "senior levels of the United States government" on whether its CEO posed a national security risk. Is this the economic security state Farrell and Newman describe?**
+:::
+
+::: {.fragment style="font-size:0.9em;"}
+- **Muscle versus brain:** what does Megaspeed suggest about the government's ability to see where its export-controlled chips go?
+- **The authors' warning:** what evidence would show whether economic-security capacity was used to reward allies or punish opponents?
+:::
+:::
+
+## Who decides what counts as a security risk?
+
+::: {.d10-fill style="font-size:1.4em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+**National security concerns helped push Huang out, and a judgment about national security helped bring him back. Who decided, by what process, and with what evidence?**
+:::
+
+::: {.fragment style="font-size:0.9em;"}
+- Recall the discretion and secrecy in CFIUS review (Week 12)
+- What does the framework miss? The market, the employee and industry campaign, Nvidia's place at the center of the AI economy
+:::
+:::
+
+# Closing reflection {background-color="#990000"}
+
+## Is the framework useful?
+
+::: {.d10-fill style="font-size:1.7em;"}
+::: {style="border-left:8px solid #990000; padding-left:1.5rem;"}
+**In one or two sentences: does Farrell and Newman's framework help explain who held power in the Nvidia case? What is the strongest piece of evidence for your answer?**
+:::
+
+[Individually, on paper · hand in on your way out · Wednesday: course wrap-up and final exam review]{style="color:#7E7E7E; font-size:0.75em;"}
+:::

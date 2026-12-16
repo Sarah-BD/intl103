@@ -1,26 +1,43 @@
 # INTL-I103 Global Business — Fall 2026 course site
 
-A Quarto website ported from the Fall 2024 course, updated for the Fall 2026 M/W meeting pattern and the switch from individual journals to **in-class group case write-ups**.
+A Quarto website for the Fall 2026 M/W meeting pattern, built around **in-class group case write-ups** rather than individual take-home journals. Public pages (syllabus, schedule, lecture slides) are meant to be pushed to GitHub Pages; case write-up prompts and instructor materials are kept local-only (see **What's not published** below).
 
 ## What's here
 
-| File | Purpose |
+| Path | Purpose |
 |---|---|
-| `_quarto.yml` | Site config — navbar, theme, render list |
-| `theme.scss` | IU crimson/cream theme (rebuilt to follow the INTL 503 conventions; that course's `.scss` wasn't accessible from this folder) |
-| `styles.css` | Minor layout polish |
+| `_quarto.yml` | Site config — navbar, theme, and the explicit render list. **Anything not listed here doesn't get built**, even if the file exists in the project. |
+| `theme.scss` / `styles.css` | IU crimson/cream theme + layout polish |
 | `index.qmd` | Home page |
-| `syllabus.qmd` | Full syllabus, updated for Fall 2026 |
+| `syllabus.qmd` | Full syllabus |
 | `schedule.qmd` | Week-by-week M/W schedule, readings, case days |
 | `assignments.qmd` | Case write-ups, midterm, final, community participation |
 | `resources.qmd` | Course pack, student support, study help |
-| `CONTENT-UPDATE-FLAGS.md` | **Instructor-only** review list — decisions to make + cases needing updating (not rendered into the site) |
+| `content/dayNN.qmd` | One page per class meeting (Day 1–29) — readings, embedded slides, and (for case days) a public **Overview** paragraph. No discussion questions live here; see below. |
+| `slides/dayNN-*.qmd` | RevealJS lecture decks for Monday meetings |
+| `case-overviews/` | Student-facing background PDFs for a subset of cases, built from `case-overviews/build.py` + `_template.py`. Linked from the relevant `content/dayNN.qmd` page. **Currently untracked in git — see "Before you publish."** |
+| `syllabus-canvas.html` | Canvas-ready export of the syllabus. **Currently untracked in git — see "Before you publish."** |
+
+### What's not published
+
+These are excluded from both the Quarto build (via `_quarto.yml`'s render list) and the public repo (via `.gitignore`), so student "prep" tools can't scrape them:
+
+| Path | Purpose |
+|---|---|
+| `cases/dayNN-*.qmd` | The actual in-class discussion questions/prompts, handed out or projected in class only |
+| `cases/readings/` | Source PDFs for readings, staged locally |
+| `teaching-notes/` | Instructor-only material, one folder per class day (`dayNN-topic/`): answer keys, grading templates, teaching notes, speaker notes, their build sources, and case teaching notes. Course-wide items in `_shared/`. See `teaching-notes/README.md`. |
+| `_archive/` | Superseded content — nothing is ever deleted, just moved here. See its layout below. |
+| `_archive/planning-notes/` | Fall 2026 planning trackers (`CASE-OVERVIEW-CHECKLIST_Fall2026-final.md`, `CONTENT-UPDATE-FLAGS_Fall2026-final.md`), retired 2026-12-15. Their open items now live in `../LESSONS_Fall2026.md` at the top of the course folder. |
+
+### `_archive/` layout
+
+Every superseded file is preserved with a suffix explaining why (`-ORIGINAL`, `-PRESWAP`, `-STALE-ORIGINAL`), mirroring the live folder structure:
+
+- `_archive/content/`, `_archive/slides/`, `_archive/cases/`, `_archive/teaching-notes/` — retired or replaced versions of the corresponding live files
+- `_archive/planning-notes/` — point-in-time planning docs whose recommendations have since been acted on (e.g. the original schedule-revision draft and thematic review that led to the current structure)
 
 ## How to render
-
-This site reuses the **INTL 503 theme verbatim** (`theme.scss`, Open Sans / Roboto Slab, crimson) and the same page conventions (`hero-banner`, `info-box`, `schedule-table`, `assignment-card`), including FontAwesome `{{< fa … >}}` icons.
-
-**Prerequisite:** the FontAwesome extension must be installed in this folder (already done — `_extensions/quarto-ext/fontawesome/`). If you ever clone this site fresh, re-run `quarto add quarto-ext/fontawesome`.
 
 ```bash
 cd "Fall 2026 Course Site"
@@ -28,25 +45,19 @@ quarto preview      # live local preview
 quarto render       # build the static site into _site/
 ```
 
-The Week 1 slide deck (`slides/week01-intro.qmd`) uses `slides/custom.scss` and `slides/iu-trident.png`, matching your 503 deck's YAML (trident-watermark title slide, fade transitions, crimson dividers).
+**Prerequisite:** the FontAwesome extension must be installed (`_extensions/quarto-ext/fontawesome/` — already present in this folder). If you ever clone the repo fresh, re-run `quarto add quarto-ext/fontawesome`.
 
-`quarto`, `README.md`, and `CONTENT-UPDATE-FLAGS.md` are excluded from the build via the `render:` list in `_quarto.yml`, so only the five student pages render.
+The Week 1 slide deck (`slides/week01-intro.qmd`) and all later decks use `slides/custom.scss` and `slides/iu-trident.png` for a consistent trident-watermark title slide, fade transitions, and crimson dividers.
 
-## Before you publish — read `CONTENT-UPDATE-FLAGS.md`
+## Before you publish
 
-The draft contains **visible review callouts** ("Decision needed," "Action item," "Verify before publishing"). These are intentional flags for you, not student content — **strip them before going live.** They cover:
-
-- the unallocated 5% of the grade (currently folded into Attendance & Participation),
-- the revised generative-AI policy,
-- case write-up logistics (team size, count, reshuffling, individual accountability),
-- time-sensitive cases needing updates (**TikTok, rare earths/UFLPA, tax/Apple–Ireland, Patagonia**),
-- corrected wrong-campus (IU South Bend) contacts to verify,
-- the dead HBP course-pack link,
-- and break/finals dates to confirm against the registrar.
+- **Stage `case-overviews/` and `syllabus-canvas.html`.** Neither is gitignored, but neither has been committed yet either — if you push without them, the case-overview PDF links on Day 5/7/11/15 will 404 on the live site.
+- **Check the carry-forward list in `../LESSONS_Fall2026.md`** for open items (verify-before-publish flags, cases needing refreshes, stale citations).
+- **Run `quarto render`** and spot-check the output — this environment doesn't have Quarto installed everywhere changes get made, so a full local render is the last real check before pushing.
 
 ## Key facts baked in
 
 - **Meets:** M/W 9:35–10:50, GISB 1112 · **Aug 24 – Dec 9, 2026**
-- **No class:** Labor Day (Sep 7); Thanksgiving week (Nov 23 & 25) — *verify*
-- **~50–60 undergraduates;** 29 class meetings
-- **Grading:** Case write-ups 40% · Midterm 15% · Final 20% · Attendance & participation 20% · Community participation 5%
+- **No class (Fall 2026):** Labor Day (Sep 7); Thanksgiving week (Nov 23 & 25). IU's fall break is a single Friday and doesn't affect this M/W course. *Re-check against the registrar each year.*
+- **29 class meetings**, ~50–60 undergraduates
+- **Grading:** Case write-ups 40% · Final exam 25% · Midterm 20% · Attendance & participation 10% · Community participation 5%

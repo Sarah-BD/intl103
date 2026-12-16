@@ -63,9 +63,8 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <td>
 <p><strong>Framing the semester: who has power?</strong> MNCs as political actors, and why countries want FDI in.</p>
 <ul>
+<li>Alfaro 2016, "Gains from Foreign Direct Investment," <em>World Bank Economic Review</em> 30(S1): S2&ndash;S15</li>
 <li>Gilpin 1976, "The Political Economy of the Multinational Corporation"</li>
-<li>Ruggie 2018, "Multinationals as Global Institution"</li>
-<li>Alfaro & Clavell 2007, "Foreign Direct Investment," HBS Note ©</li>
 </ul>
 <p><a href="content/day03.qmd">{{< fa arrow-right >}} Day 3 page</a></p>
 </td>
@@ -74,8 +73,9 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Sep 2</td><td>Wed</td>
 <td>
-<p><strong>Worksheet: reading power in Gilpin & Ruggie.</strong> Applies Monday's readings to the Nike–NBA–China case.</p>
-<ul><li>No new readings, but will discuss Monday's readings</li></ul>
+<p><strong>Worksheet: reading power in Alfaro, Gilpin & Ruggie.</strong> Applies the week's readings to the Nike–NBA–China case.</p>
+<ul><li>Ruggie 2018, "Multinationals as Global Institution"</li>
+<li>Alfaro and Gilpin carry over from Monday</li></ul>
 <p><a href="content/day04.qmd">{{< fa file-pen >}} Day 4 page</a></p>
 </td>
 <td>Case write-up (actually, on theoretical readings)</td>
@@ -140,7 +140,7 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <td>Sep 21</td><td>Mon</td>
 <td>
 <p><strong>The political economy of corruption.</strong></p>
-<ul><li>Rodriguez 2019, "A Technical Note on Corruption," Darden ©</li></ul>
+<ul><li>Kubbe, Baez Camargo &amp; Scharbatke-Church 2024, "Corruption and Social Norms: A New Arrow in the Quiver," <em>Annual Review of Political Science</em> 27: 423&ndash;444</li></ul>
 <p><a href="content/day08.qmd">{{< fa arrow-right >}} Day 8 page</a></p>
 </td>
 <td>Lecture & discussion</td>
@@ -228,7 +228,7 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <td>Oct 12</td><td>Mon</td>
 <td>
 <p><strong>International tax & avoidance.</strong></p>
-<ul><li>Shaxson 2019, "Tackling Tax Havens," <em>F&D</em></li></ul>
+<ul><li>Zucman 2014, "Taxing across Borders: Tracking Personal Wealth and Corporate Profits," <em>Journal of Economic Perspectives</em> 28(4): 121&ndash;148</li></ul>
 <p><a href="content/day14.qmd">{{< fa arrow-right >}} Day 14 page</a></p>
 </td>
 <td>Lecture & discussion</td>
@@ -236,7 +236,7 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Oct 14</td><td>Wed</td>
 <td>
-<p><strong>Case: Did Apple Pay Too Little Tax? (A).</strong> Appealing the EU ruling on illegal state aid.</p>
+<p><strong>Case: Apple Must Pay 13 Billion Euros to Ireland in Back Taxes:</strong> Margrethe Vestager Vindicated</p>
 <ul><li>Bennedsen, Henry & Stabile © (INSEAD)</li></ul>
 <p><a href="content/day15.qmd">{{< fa arrow-right >}} Day 15 page</a></p>
 </td>
@@ -245,7 +245,6 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 </tbody>
 </table>
 
-<small>*IU fall break (Thu–Fri, ~Oct 15–16) falls this week but does not affect M/W meetings.*</small>
 
 ### Week 9 — Private power over supply chains: social pressure & self-regulation
 
@@ -276,7 +275,7 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 </tbody>
 </table>
 
-### Week 10 — Tariffs, sourcing & the power to redraw supply chains
+### Week 10 — Public regulation & ethical supply chains: apparel
 
 <table class="schedule-table">
 <thead><tr><th>Date</th><th>Day</th><th>Topic & readings</th><th>In class / deadlines</th></tr></thead>
@@ -284,11 +283,8 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Oct 26</td><td>Mon</td>
 <td>
-<p><strong>Tariffs, economic statecraft & the retreat of the WTO trading order.</strong></p>
-<ul>
-<li>Harvard Kennedy School, "Explainer: How Do Tariffs Work"</li>
-<li>HBR, "Understanding the Global Macroeconomic Impacts of Trump's Tariffs" (Apr 2025)</li>
-</ul>
+<p><strong>Does compliance pay? Supply chains, advocacy & labor standards.</strong></p>
+<ul><li>Distelhorst & Locke 2018, "Does Compliance Pay? Social Standards and Firm-Level Trade," <em>AJPS</em></li></ul>
 <p><a href="content/day18.qmd">{{< fa arrow-right >}} Day 18 page</a></p>
 </td>
 <td>Lecture & discussion</td>
@@ -296,16 +292,16 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Oct 28</td><td>Wed</td>
 <td>
-<p><strong>Case: LeapFive Technology — RISC in the Chip Supply Chain.</strong></p>
-<ul><li>Ivey/CUHK, 2023 ©</li></ul>
-<p><a href="content/day19.qmd">{{< fa file-pen >}} Day 19 page</a></p>
+<p><strong>Case: H&M, Rana Plaza, and Beyond.</strong></p>
+<ul><li>Hoffman 2023, <em>H&M, Rana Plaza and Beyond</em> © (course pack)</li></ul>
+<p><a href="content/day19.qmd">{{< fa arrow-right >}} Day 19 page</a></p>
 </td>
 <td>Case write-up</td>
 </tr>
 </tbody>
 </table>
 
-### Week 11 — Public regulation & ethical supply chains: apparel
+### Week 11 — Tariffs, sourcing & the power to redraw supply chains
 
 <table class="schedule-table">
 <thead><tr><th>Date</th><th>Day</th><th>Topic & readings</th><th>In class / deadlines</th></tr></thead>
@@ -313,8 +309,10 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Nov 2</td><td>Mon</td>
 <td>
-<p><strong>Apparel supply chains & labor.</strong></p>
-<ul><li>Distelhorst & Locke 2018, "Does Compliance Pay? Social Standards and Firm-Level Trade," <em>AJPS</em></li></ul>
+<p><strong>Tariffs, economic statecraft & the retreat of the WTO trading order.</strong></p>
+<ul>
+<li>Bown 2026, "How Did Trump's 2025 Trade War Affect the Decoupling of US-China Supply Chains?" PIIE Working Paper 26-14</li>
+</ul>
 <p><a href="content/day20.qmd">{{< fa arrow-right >}} Day 20 page</a></p>
 </td>
 <td>Lecture & discussion</td>
@@ -322,9 +320,9 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Nov 4</td><td>Wed</td>
 <td>
-<p><strong>Case: H&M, Rana Plaza, and Beyond.</strong></p>
-<ul><li>Hoffman 2021 © (course pack)</li></ul>
-<p><a href="content/day21.qmd">{{< fa arrow-right >}} Day 21 page</a></p>
+<p><strong>Case: Apple's Supply Chains &mdash; De-Risk or Double-Down on China?</strong></p>
+<ul><li>Friedman, Kong, Shankar &amp; Vasev, HBS © (2024)</li></ul>
+<p><a href="content/day21.qmd">{{< fa file-pen >}} Day 21 page</a></p>
 </td>
 <td>Case write-up</td>
 </tr>
@@ -369,20 +367,19 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Nov 16</td><td>Mon</td>
 <td>
-<p><strong>Cross-cultural management.</strong></p>
-<ul>
-<li>Meyer 2017, "Being the Boss in Brussels, Boston, and Beijing," <em>HBR</em></li>
-<li>Hsu et al. 2019, excerpt from "Fuyao Glass: Global Strategy for U.S. Country Risk" © (Ivey/CUHK)</li>
-<li><em>American Factory</em> (documentary, 110 min) — assigned to watch outside class</li>
-</ul>
+<p><strong>Cross-cultural management: <em>American Factory</em>.</strong> We begin the documentary (110 min) in class. Finish watching it on your own before Wednesday.</p>
 <p><a href="content/day24.qmd">{{< fa arrow-right >}} Day 24 page</a></p>
 </td>
-<td>Lecture & discussion</td>
+<td>Documentary screening (begin in class)</td>
 </tr>
 <tr>
 <td>Nov 18</td><td>Wed</td>
 <td>
-<p><strong><em>American Factory</em> discussion / culture case write-up.</strong></p>
+<p><strong>Case: <em>American Factory</em>.</strong></p>
+<ul>
+<li>Meyer 2017, "Being the Boss in Brussels, Boston, and Beijing," <em>HBR</em></li>
+<li><em>American Factory</em> — finish watching before class</li>
+</ul>
 <p><a href="content/day25.qmd">{{< fa arrow-right >}} Day 25 page</a></p>
 </td>
 <td>Case write-up</td>
@@ -408,20 +405,19 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Nov 30</td><td>Mon</td>
 <td>
-<p><strong>Lecture — geoeconomics & the regulation of MNEs.</strong></p>
+<p><strong>Discussion — geoeconomics & the regulation of MNEs.</strong></p>
 <ul><li>Farrell, Henry, and Abraham Newman. "<a href="https://www.foreignaffairs.com/united-states/economic-security-state-farrell-newman">The New Economic Security State: How De-Risking Will Remake Geopolitics</a>," <em>Foreign Affairs</em>, Nov/Dec 2023.</li></ul>
 <p><a href="content/day26.qmd">{{< fa arrow-right >}} Day 26 page</a></p>
 </td>
-<td>Lecture & discussion</td>
+<td>Discussion</td>
 </tr>
 <tr>
 <td>Dec 2</td><td>Wed</td>
 <td>
-<p><strong>Case: The Uyghur Forced Labor Prevention Act.</strong></p>
-<ul><li>Friedman & Lane 2022 © (HBS)</li></ul>
+<p><strong>Course wrap-up & final exam review.</strong> No new reading.</p>
 <p><a href="content/day27.qmd">{{< fa arrow-right >}} Day 27 page</a></p>
 </td>
-<td>Case write-up</td>
+<td>Wrap-up & review</td>
 </tr>
 </tbody>
 </table>
@@ -430,7 +426,7 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 
 ## Module 5 · Conclusion
 
-### Week 16 — Conclusion
+### Week 16 — Final exam
 
 <table class="schedule-table">
 <thead><tr><th>Date</th><th>Day</th><th>Topic & readings</th><th>In class / deadlines</th></tr></thead>
@@ -438,20 +434,20 @@ Readings marked **©** are in the Harvard Business Publishing course pack; all o
 <tr>
 <td>Dec 7</td><td>Mon</td>
 <td>
-<p>Course synthesis; final exam review.</p>
+<p><strong>Final exam, day 1 — essay.</strong> Write your final exam essay in class. If you aren't ready to write yet, use this session to prepare for the essay instead; you will then complete the entire exam on Wednesday.</p>
 <p><a href="content/day28.qmd">{{< fa arrow-right >}} Day 28 page</a></p>
 </td>
-<td>Review</td>
+<td><strong>Final exam (25%)</strong> — essay, or essay prep</td>
 </tr>
 <tr>
 <td>Dec 9</td><td>Wed</td>
 <td>
-<p><strong>Last day of class</strong> — flex / wrap-up.</p>
+<p><strong>Last day of class — final exam, day 2.</strong> Finish the exam in class during our regular meeting time. If you used Monday to prepare, you complete the entire exam, essay included, today.</p>
 <p><a href="content/day29.qmd">{{< fa arrow-right >}} Day 29 page</a></p>
 </td>
-<td>—</td>
+<td><strong>Final exam (25%)</strong> — finish</td>
 </tr>
 </tbody>
 </table>
 
-**Final exam** — finals week (Dec 14–18, 2026); day/time set by the registrar (**TBD**).
+**Final exam** — taken in class across our last two meetings. On **Monday, December 7**, you write the exam's essay in class — or, if you aren't ready to write yet, you use that session to prepare for it. On **Wednesday, December 9**, everyone finishes the exam; if you used Monday to prepare, you complete the entire exam, essay included, that day. We take the exam during the last week of class rather than during finals week, so there is no registrar exam slot for this course.

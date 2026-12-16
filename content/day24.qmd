@@ -1,6 +1,6 @@
 ---
-title: "Day 24 — Culture & cross-cultural management"
-subtitle: "Monday, Nov 16 · Lecture"
+title: "Day 24 — Culture & cross-cultural management: *American Factory*"
+subtitle: "Monday, Nov 16 · Documentary screening"
 date: "2026-11-16"
 date-format: long
 toc: false
@@ -8,18 +8,16 @@ toc: false
 
 ::: {.info-box}
 ### Today
-Lecture and discussion: Culture & cross-cultural management.
+We begin watching *American Factory* (110 min) in class. The film runs longer than our class period, so you will need to **finish watching it on your own before Wednesday**.
 :::
 
 ## Materials for today
 
-- Meyer 2017, "Being the Boss in Brussels, Boston, and Beijing," *HBR*
-- Hsu, Vernon, Hugh Thomas, Joyce Wang, and Yuhui Wu. Excerpt from *Fuyao Glass: Global Strategy for U.S. Country Risk.* Ivey Publishing / CUHK Business School ©
-- *American Factory* (documentary, 110 min) — assigned to watch outside class
+- *American Factory* (documentary, 110 min) — begin in class, finish on your own before Wednesday
 
-## Slides
+## Before Wednesday
 
-[{{< fa expand >}} Open slides in a new tab](../slides/day24-culture.html){target="_blank"}
+- Finish *American Factory*
+- Read Meyer 2017, "Being the Boss in Brussels, Boston, and Beijing," *HBR*
 
-<iframe src="../slides/day24-culture.html" width="100%" height="600" style="border:1px solid #ccc;">
-</iframe>
+Wednesday's case analysis draws on both.

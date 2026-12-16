@@ -8,9 +8,12 @@ toc: false
 
 ::: {.info-box}
 ### Today
-**In-class midterm exam.** Covers Modules 1–2 and the synthesis reading. Review materials posted on Canvas.
+**In-class midterm exam** (75 minutes). Covers Modules 1–2 (Days 1–11): the lectures, the cases, and the assigned readings. The exam has three parts: multiple choice, define-and-apply questions, and two short essays.
 :::
 
 ## Materials for today
+
+- [Midterm study guide (PDF)](../study-guides/midterm-study-guide.pdf){target="_blank"}
+- Bring a blue book, a pen, and your notes sheet (one 8.5 × 11 sheet, front and back, that you prepared yourself)
 
 

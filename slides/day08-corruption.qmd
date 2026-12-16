@@ -26,54 +26,308 @@ format:
 ## Today's Plan
 
 ::: {.callout-important icon=false title="Today's Big Question"}
-**If everyone knows corruption is costly, why is it so persistent — and what does it take to root out?**
+**Why corruption is so persistent — and what does it take to root out?**
 :::
 
 <table class="plan-table">
 <thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
 <tbody>
-<tr><td class="sec">1 · What corruption is</td><td>Definitions, and why it's so hard to measure</td></tr>
-<tr><td class="sec">2 · The collective-action trap</td><td>Why corruption persists even when all would prefer it gone</td></tr>
-<tr><td class="sec">3 · Inside a firm</td><td>What made bribery pervasive at Siemens</td></tr>
-<tr><td class="sec">4 · Looking ahead</td><td>Setting up Wednesday's Siemens write-up</td></tr>
+<tr><td class="sec">1 &middot; Review </td><td> Political risk, Bargaining models, and Rice &amp; Zegart's risk-management framework</td></tr>
+<tr><td class="sec">2 &middot; What is corruption?</td><td>Definitions, forms, and why corruption is a political risk</td></tr>
+<tr><td class="sec">3 &middot; What is corruption's function? </td><td>What the evidence says about whether corruption greases the wheels or throws sand in the gears</td></tr>
+<tr><td class="sec">4 &middot; The collective-action trap</td><td>Why corruption persists — and potential solutions</td></tr>
+<tr><td class="sec">5 &middot; Inside a firm</td><td>What made bribery pervasive at Siemens</td></tr>
+<tr><td class="sec">6 &middot; Looking ahead</td><td>Setting up Wednesday's Siemens analysis</td></tr>
 </tbody>
 </table>
 
-# What corruption is {background-color="#990000"}
+# Reviewing Political Risk {background-color="#990000"}
+
+## Recap: what drives bargaining power?
+
+Two things about a firm's position key to predicting how much leverage the **host government** gains once the deal is signed: 
+
+1. how **mobile its capital** is, and
+
+2. how much it needs the **host's own market**.
+
+<div class="quad-grid">
+<div></div>
+<div class="qg-colhead">Mobile capital<br/>(low fixed assets)</div>
+<div class="qg-colhead">Fixed, sunk capital<br/>(high fixed assets)</div>
+
+<div class="qg-rowhead">Small / export-<br/>platform market</div>
+<div class="qg-cell qg-low"><strong>Firm keeps the leverage.</strong> Credible exit threat; the host has little unique to offer.</div>
+<div class="qg-cell qg-mid"><strong>Some erosion.</strong> Assets are stuck, but the host market isn't the prize.</div>
+
+<div class="qg-rowhead">Large, market-<br/>seeking host</div>
+<div class="qg-cell qg-mid"><strong>Some erosion.</strong> Mobile, but the firm needs access to a big domestic market.</div>
+<div class="qg-cell qg-high"><strong>Host gains the leverage.</strong> The classic <strong>obsolescing bargain</strong> — assets are sunk and the market is worth staying for.</div>
+</div>
+
+::: {.fragment}
+That's the **political bargaining model**: whichever side's power resources are scarcer or erode faster after signing tips the deal in the other's favor.
+:::
+
+## Defining and managing political risk
+
+::: {.callout-note icon=false title="Classes of political risk"}
+1. **Breaches of contract** — including bribery/corruption
+2. **Adverse changes** in laws, regulations, and policies
+3. **Internal instability** — violent conflict, crime, and weak court systems
+4. **Geopolitical conflict**
+:::
+
+Rice &amp; Zegart (2018) reduce effective political-risk management to four questions:
+
+<div class="card-row">
+<div class="info-card info-card-lg fragment"><span class="badge">1</span><strong>Understand</strong><br/>How much risk will the firm tolerate? — its political **risk appetite**.</div>
+<div class="info-card info-card-lg fragment"><span class="badge">2</span><strong>Analyze</strong><br/>Turn political *uncertainty* into political **risk** — something you can assign a probability to.</div>
+<div class="info-card info-card-lg fragment"><span class="badge">3</span><strong>Mitigate</strong><br/>Raise **risk-adjusted return**: political risk insurance, government &amp; community relationships, CSR.</div>
+<div class="info-card info-card-lg fragment"><span class="badge">4</span><strong>Respond</strong><br/>React well when a risk becomes a real operational hit — <strong>and</strong> capitalize on the crisis.</div>
+</div>
+
+# What is corruption? {background-color="#990000"}
 
 ## Defining corruption
 
-- **Corruption:** the misuse of publicly derived power for private gain
-- **Bribery:** money or favors given to influence the acts of a public official — or anyone entrusted with power
-- Forms differ: **grand vs. petty**, and **pervasive vs. arbitrary**
+- **Corruption:** the misuse of publicly derived power and authority for private gain
+- **Bribery:** money or favors given to influence the acts of a public official — or anyone entrusted with power (meaning, an authority figure)
 
-## Hard to measure
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2.5rem; margin-top:1rem;"}
 
-::: {.columns}
-::: {.column width="48%"}
-- **Hidden** by its very nature
-- Qualitative differences: low-level vs. high-level; pervasiveness vs. arbitrariness
-- Two main approaches: **perceptions** (e.g., the CPI) vs. **experience**
+::: {style="flex:1;"}
+**By scale**
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment" style="min-height:150px;"><strong>Grand corruption</strong> — high-level officials manipulate policy, law, or major contracts for large private gain (e.g., a minister steering a concession to whoever pays them)</div>
+<div class="info-card info-card-lg fragment" style="min-height:150px;"><strong>Petty corruption</strong> — low- or mid-level officials extract small, everyday payments to deliver a service they already owe you (e.g., a bribe to speed up a permit)</div>
+</div>
 :::
-::: {.column width="52%"}
-![](img/day08/s07_1.png){fig-alt="Transparency International Corruption Perceptions Index map" width="100%"}
+
+::: {style="flex:1;"}
+**By predictability**
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment" style="min-height:150px;"><strong>Pervasive corruption</strong> — bribery is the norm; everyone knows the going rate</div>
+<div class="info-card info-card-lg fragment" style="min-height:150px;"><strong>Arbitrary corruption</strong> — unpredictable and ad hoc; paying doesn't guarantee the outcome</div>
+</div>
+:::
+
+:::
+
+## Corruption as a political risk
+
+Rice &amp; Zegart list corruption among their ten types of political risk: *"discriminatory taxation and systemic bribery."* It creates exposure in three distinct ways:
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>Direct costs</strong><br/>Bribes raise the cost of doing business, and corrupt agreements aren't enforceable in court.</div>
+<div class="info-card info-card-lg fragment"><strong>A relationship problem</strong><br/>How close to the government is too close? A friendly regime can be replaced — leaving your connections, or your complicity, exposed.</div>
+<div class="info-card info-card-lg fragment"><strong>Legal risk</strong><br/>Extraterritorial law (FCPA, UK Bribery Act, OECD Anti-Bribery Convention) can reach conduct that happened entirely abroad.</div>
+</div>
+
+# What is corruption's function? {background-color="#990000"}
+
+## Is corruption an adaptive or maladaptive response?
+
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2.5rem;"}
+
+::: {style="flex:1;"}
+<div class="info-card">
+<strong>"Grease the wheels"</strong><br/>
+Corruption is a workaround for a slow, rigid state — bribes are "speed money." Huntington: the only thing worse than a dishonest bureaucracy is an honest, rigid one.
+</div>
+:::
+
+::: {style="flex:1;"}
+<div class="info-card">
+<strong>"Sand in the gears"</strong><br/>
+Corruption piles extra cost, secrecy, and uncertainty on top of weak institutions — it doesn't fix the underlying problem, it compounds it.
+</div>
+:::
+
+:::
+
+::: {.fragment}
+**Zhu &amp; Shi (2019)** separate two things that are normally tangled together in real-world data: how *often* officials demand bribes, and whether paying one actually *guarantees* the service.
+:::
+
+::: {.fragment}
+Method: A vignette experiment embedded in a firm survey in China. Each executive was randomly assigned **one** scenario, rated how attractive that business environment was (1–5), and said how they'd invest.
+:::
+
+<div class="quad-grid fragment">
+<div></div>
+<div class="qg-colhead">Service delivered<br/>reliably</div>
+<div class="qg-colhead">Service delivery<br/>is uncertain</div>
+
+<div class="qg-rowhead">Officials rarely<br/>demand bribes</div>
+<div class="qg-cell qg-low"><strong>V1 — Clean &amp; efficient</strong></div>
+<div class="qg-cell qg-mid"><strong>V2 — Clean &amp; inefficient</strong></div>
+
+<div class="qg-rowhead">Officials often<br/>demand bribes</div>
+<div class="qg-cell qg-mid"><strong>V3 — Predictable corruption</strong></div>
+<div class="qg-cell qg-high"><strong>V4 — Arbitrary corruption</strong></div>
+</div>
+
+::: {.fragment}
+Random assignment isolates the effect of bribery and of uncertainty — in observational data the two are almost impossible to pull apart.
+
+[Zhu, Boliang, and Weiyi Shi. 2019. "Greasing the Wheels of Commerce? Corruption and Foreign Investment." *The Journal of Politics* 81 (4): 1311–1327. https://doi.org/10.1086/704326]{.cite}
+:::
+
+## What they found: sand in the gears
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:1.5rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day08/zhushi-fig1-attractiveness.png){.fig height="440px" fig-alt="Attractiveness of business environments by vignette group: pooled, domestic-oriented firms, and overseas investors, showing a sharp drop from V1/V2 to V3/V4"}
+
+[Source: Zhu &amp; Shi (2019), Fig. 1]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day08/zhushi-fig3-fixedassets.png){.fig height="440px" fig-alt="Attractiveness scores for overseas investors split by low vs. high fixed-asset intensity, showing high fixed-asset firms slightly more tolerant of predictable corruption"}
+
+[Source: Zhu &amp; Shi (2019), Fig. 3]{.cite}
+:::
+
+:::
+
+::: {.incremental}
+- Executives **always** rate corruption worse than a clean government — even a slow, inefficient one
+- **V3 and V4 are rated about the same.** Knowing the going rate for a bribe doesn't make it acceptable
+- The one exception: fixed-asset-intensive, high-productivity overseas investors are a little more forgiving of *predictable* corruption — though still worse off than under clean government
+:::
+
+::: {.fragment}
+Even in China — arguably corruption's best-case setting for the "grease" story — the evidence favors **sand in the gears**.
+:::
+
+## Measuring corruption
+
+Corruption is hidden by its very nature, so researchers triangulate two approaches:
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem;"}
+
+::: {style="flex:0 0 40%;"}
+- **Perceptions** — surveys of experts and executives (e.g., the CPI)
+- **Experience** — did *you* pay a bribe, and did it work? (what Zhu &amp; Shi just measured directly)
+- Qualitative differences matter too: low-level vs. high-level, pervasive vs. arbitrary
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day08/s07_1.png){.fig height="460px" fig-alt="Transparency International Corruption Perceptions Index map"}
 
 [Source: Transparency International, Corruption Perceptions Index 2023]{.cite}
 :::
+
+:::
+
+::: {.fragment}
+<div class="stat-callout">
+<span class="stat-num">42/100</span> — the 2025 CPI's global average, its **lowest in over a decade**. 122 of 182 countries score below 50, and only 5 score above 80 (down from 12 a decade ago) — <em>"corruption is worsening globally, with even established democracies experiencing rising corruption."</em>
+[Source: Transparency International, Corruption Perceptions Index 2025]{.cite}
+</div>
 :::
 
 # The collective-action trap {background-color="#990000"}
 
-## Corruption as a collective-action problem
+## Corruption as a top-down principal-agent problem
+
+A **principal** delegates authority to an **agent** to act on their behalf. The agent typically knows more about their own actions and local conditions than the principal does — an **information asymmetry** the agent can exploit.
+
+<div class="pa-tree">
+<div class="pa-node pa-root">Principal delegates authority to agent<br/><span class="pa-sub">citizens &amp; officials &middot; shareholders &amp; managers &middot; states &amp; firms</span></div>
+<div class="pa-connector"></div>
+<div class="pa-branch-row">
+<div class="pa-branch">
+<div class="pa-node pa-comply fragment"><strong>Complies</strong><br/><span class="pa-sub">acts in the principal's interest</span></div>
+</div>
+<div class="pa-branch">
+<div class="pa-node pa-divert fragment"><strong>Diverts</strong><br/><span class="pa-sub">uses delegated power for private gain — corruption</span></div>
+<div class="pa-connector pa-connector-sm"></div>
+<div class="pa-branch-row pa-branch-row-sm">
+<div class="pa-node pa-leaf fragment"><strong>Detected</strong><br/><span class="pa-sub">legal exposure and reputational cost; the position itself is put at risk</span></div>
+<div class="pa-node pa-leaf fragment"><strong>Undetected</strong><br/><span class="pa-sub">private gain persists; the principal's interests go unmet</span></div>
+</div>
+</div>
+</div>
+</div>
+
+::: {.fragment}
+Monitoring alone rarely solves this: the same information asymmetry that makes delegation useful is what makes diversion hard to catch. Also, sometimes leaders are happy to engage in corruption or at least willing to look the other way.
+:::
+
+## Corruption as a bottom-up collective-action problem
 
 Model two firms (or officials) choosing whether to **comply** or **cheat**:
 
-| | B complies | B cheats |
-|---|---|---|
-| **A complies** | Best for society | A loses out |
-| **A cheats** | A gets ahead | **Nash equilibrium** |
+<table class="game-table">
+<thead><tr><th></th><th>Firm B complies</th><th>Firm B cheats</th></tr></thead>
+<tbody>
+<tr><td class="gt-row-label">Firm A complies</td><td class="gt-best">Best for society</td><td class="gt-mixed">A loses out</td></tr>
+<tr><td class="gt-row-label">Firm A cheats</td><td class="gt-mixed">A gets ahead</td><td class="gt-nash">Nash equilibrium</td></tr>
+</tbody>
+</table>
 
-Everyone would prefer **[Comply, Comply]** — but absent enforcement, **[Cheat, Cheat]** is where they land. The whole challenge is engineering a credible move out of that box.
+::: {.fragment}
+Everyone would prefer **[Comply, Comply]** — but absent enforcement, **[Cheat, Cheat]** is each individual's **best response**. Solving corruption requires solving this rational response.
+:::
+
+<div class="card-row">
+<div class="info-card info-card-lg fragment"><strong>Best response function</strong><br/>The strategy that maximizes your payoff, <em>given</em> what you expect the other player to do.</div>
+<div class="info-card info-card-lg fragment"><strong>Nash equilibrium</strong><br/>A pair of strategies where neither player can do better by switching alone. At [Cheat, Cheat], deviating to Comply only makes things worse for you.</div>
+<div class="info-card info-card-lg fragment"><strong>Pareto optimal</strong><br/>An outcome where no one can be made better off without making someone else worse off. [Comply, Comply] is Pareto optimal — but it isn't the equilibrium.</div>
+</div>
+
+::: {.fragment}
+**Is is a collective-action problem because society is better off with the pareto optimal outcome, but is likely to get a suboptimal outcome due to individual, uncoordinated incentives.**
+:::
+
+## Solving the collective-action problem: three potential levers
+
+<table>
+<thead><tr><th>Lever</th><th>How it works</th></tr></thead>
+<tbody>
+<tr><td><strong>Host-country institutions</strong></td><td>Rule of law, independent courts and anti-corruption agencies, transparent procurement, whistleblower protection — raise the cost and lower the payoff of cheating at home.</td></tr>
+<tr class="fragment"><td><strong>Home-country institutions</strong></td><td>Extraterritorial law reaches firms wherever they operate — the FCPA (US), UK Bribery Act, OECD Anti-Bribery Convention. A firm's <em>own</em> government can punish bribery committed abroad.</td></tr>
+<tr class="fragment"><td><strong>Social norms</strong></td><td>Kubbe, Baez Camargo &amp; Scharbatke-Church (2024): formal rules only bind if they match what people actually expect everyone else to do. Where corruption is the norm, legal reform alone rarely moves behavior.</td></tr>
+</tbody>
+</table>
+
+## Social norms of reciprocity and obligation
+
+::: {style="text-align:center;"}
+![](img/day08/kubbe-fig1-social-norms.png){.fig height="360px" fig-alt="Diagram showing two different personal preferences about bribery — that it is wrong, or that it is justified by low pay — both funneling through the same shared social norm that service providers extract bribes and share the proceeds, producing identical behavior: bribes routinely extorted from users"}
+
+
+[Source: Kubbe, Baez-Camargo &amp; Scharbatke-Church (2024), Fig. 1]{.cite}
+:::
+
+Baez-Camargo et al. (2020) study petty corruption across Rwanda, Tanzania, and Uganda and find two social norms doing most of the work: **reciprocity** and **obligation to the group**.
+
+
+<div class="card-row">
+<div class="info-card fragment"><strong>Reciprocity</strong><br/>A gift or favor creates an unwritten obligation to reciprocate. A bribe is rarely a one-off — it's a social investment that builds a relationship, which is exactly why it's so hard to refuse: Tanzanian health workers who reject bribes report users getting upset, shouting, and calling them unhelpful.</div>
+<div class="info-card fragment"><strong>Obligation to the group</strong><br/>Families invest in putting a member through medical school, expecting to be provided for later. When the resulting public-sector salary can't meet those expectations, the official is pressured to extract rents on the family's behalf — and risks being shunned by kin if they refuse.</div>
+</div>
+
+::: {.fragment}
+The uncomfortable finding: these are <strong>pro-social</strong> norms — trust, reciprocity, solidarity — not their absence. Rosenbaum et al. (2013) show prosocial norms <em>facilitate</em>, rather than mitigate, petty corruption wherever formal, legal enforcement is weak.
+:::
+
+## Can you shift norms of corruption?
+
+::: {.incremental}
+- **Fragile / mixed:** a Nigerian campaign combining a film with a free-to-reply text line spiked corruption *reports* 1.7&times; overnight — then collapsed within days. The underlying norm never actually shifted.
+- **More promising, still modest:** a Mexican campaign informing people how widely corruption was actually condemned cut stated bribery willingness by ~7 points — but its own author calls it one tool among many, not a fix on its own.
+- **Most promising so far:** a peer-led pilot in a Dar es Salaam hospital — staff themselves as anti-bribery "champions," plus signage resetting perceived norms — produced real, significant drops in patients' felt need to bribe.
+:::
+
+::: {.fragment}
+**Bottom line (Kubbe et al. 2024):** reforms that ignore social norms are, at best, short-lived — and can backfire. Can this be applied to strategic management?
+:::
 
 # Inside a firm: Siemens {background-color="#990000"}
 
@@ -87,13 +341,17 @@ Everyone would prefer **[Comply, Comply]** — but absent enforcement, **[Cheat,
 
 ## Key takeaways
 
-- Corruption is the misuse of public power for private gain — persistent because it's a **collective-action problem**
-- It's hard to measure; **perceptions are not the same as experience**
-- Firm-level corruption is enabled by weak controls, competitive pressure, and global complexity
+- Corruption is the misuse of public power for private gain and represents a **political risk** for MNEs that need to opperate in environments with weak institutional constraints on such behavior
+- The evidence favors the view that corruption is maladaptive - **sand in the gears**, rather than a method of **greasing the wheels**. Even predictable corruption is rated worse than a clean but slow government
+- Corruption persists because the individually rational move (**Nash equilibrium**) isn't the collectively best one (**Pareto optimal**) — and no single lever (law at home, law abroad, or norms) reliably closes that gap alone
 
 ## Looking ahead
 
-- **Wednesday (Day 9):** *Fighting Corruption at Siemens* — diagnose the causes and design a credible cleanup
+**Wednesday (Day 9): *Fighting Corruption at Siemens*.** Your team will work through the course's **assess &rarr; diagnose &rarr; propose** framework on a real case:
+
+- **Assess:** how big was it, and how did bribery get embedded in Siemens's culture and operations?
+- **Diagnose:** use today's tools — weak host and home institutions, competitive pressure, and the norms inside the firm itself — to explain *why*
+- **Propose:** what made Siemens's reform credible, and was it law, reputation, or something else that actually drove the change?
 
 ## Questions? {background-color="#990000"}
 

@@ -17,6 +17,11 @@ In-class group case write-up. Come having done the reading.
 
 **Overview.** In 2001, eleven Indonesian villagers sued ExxonMobil in U.S. federal court, alleging the company was complicit in human-rights abuses (murder, torture, rape) committed by Indonesian security forces that ExxonMobil had hired to protect its natural-gas extraction facility and pipeline in Aceh. The suit, brought under the Alien Tort Statute, has wound through U.S. courts for two decades; Exxon has since sold the Aceh fields to Indonesia's state oil company, Pertamina.
 
+::: {.info-box}
+### Case overview available
+Want more background before class? [Open the case overview (PDF)](../case-overviews/day07-exxon-aceh.pdf){target="_blank"} — more detail on the Exxon/Aceh litigation and what to watch for as you read. It doesn't include the discussion questions; those are still distributed at the start of class.
+:::
+
 ## In class
 
 Working in your team, you'll apply the course's **assess → diagnose → propose** framework to this case and produce one written response per team. The specific discussion questions are distributed at the start of class.

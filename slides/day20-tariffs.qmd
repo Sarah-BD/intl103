@@ -1,0 +1,556 @@
+---
+title: "Global Business"
+subtitle: "INTL-I103 | Day 20 — Tariffs & Global Supply Chains"
+author: "Prof. Sarah Bauerle Danzman"
+date: "2026-11-02"
+date-format: long
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: true
+    preview-links: auto
+    footer: "INTL-I103 | Global Business"
+    transition: fade
+    width: 1600
+    height: 900
+    margin: 0.15
+    fig-align: center
+    auto-stretch: false
+    logo: iu-trident.png
+    title-slide-attributes:
+      data-background-image: iu-trident.png
+      data-background-size: 15%
+      data-background-position: 2% 2%
+---
+
+## Today's Plan
+
+::: {.callout-important .bq-lg icon=false title="Today's Big Question"}
+**When can a government effectively use tariffs to push firms to restructure their supply chains, and at what costs?**
+:::
+
+<table class="plan-table">
+<thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
+<tbody>
+<tr><td class="sec">1 &middot; MNEs Drive Trade </td><td>Revisiting stylized facts on trade and global supply chains</td></tr>
+<tr><td class="sec">2 &middot; The economic case for trade</td><td>Why trade is welfare improving, and why a tariff creates deadweight loss</td></tr>
+<tr><td class="sec">3 &middot; The Trump tariff trilemma</td><td>Leverage, industrial policy, or revenue: why a tariff cannot be all three at once</td></tr>
+<tr><td class="sec">4 &middot; From Trump 1 to Liberation Day</td><td>What changed between the 2018&ndash;19 tariffs and the 2025 tariffs</td></tr>
+<tr><td class="sec">5 &middot; What the tariffs did to supply chains</td><td>Bown (2026): what production shifted, what didn't, and why</td></tr>
+<tr><td class="sec">6 &middot; Who has power over supply chains?</td><td>Discussion: what governments can make firms do, what firms can resist, and when neither is in control</td></tr>
+</tbody>
+</table>
+
+## Today's reading: Bown (2026)
+
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2.5rem; min-height:690px; font-size:1.0em;"}
+
+::: {style="flex:0 0 58%; display:flex; flex-direction:column; justify-content:space-evenly;"}
+::: {.big-quote style="font-size:0.9em;"}
+"How Did Trump's 2025 Trade War Affect the Decoupling of US-China Supply Chains?"
+<span class="attrib">Chad P. Bown, PIIE Working Paper 26-14, July 2026</span>
+:::
+
+- **Question:** are supply chains serving the U.S. market still leaving China? To where, how fast, and why?
+- **Evidence:** product-level U.S. import data, comparing the 2018&ndash;19 and 2025 tariffs
+- **Genre:** a policy working paper; it documents patterns and **makes no causal claims**
+- **Read for:** which products moved, which didn't, and where they went
+:::
+
+::: {style="flex:1; display:flex; flex-direction:column; justify-content:space-evenly; align-items:center; text-align:center;"}
+![](img/day20/bown.jpg){.fig .fig-frame height="300px" fig-alt="Chad P. Bown"}
+
+<div style="font-size:0.8em;">**Chad P. Bown**, Peterson Institute for International Economics; former economist at the White House, World Bank, and WTO</div>
+
+<div style="font-size:0.8em; text-align:left;">
+**Follow his work:**
+
+- Podcast: [*Trade Talks*](https://tradetalkspodcast.com/)
+- Book: Keynes &amp; Bown, [*How to Win a Trade War*](https://www.simonandschuster.com/books/How-to-Win-a-Trade-War/Soumaya-Keynes/9781668221310) (2026)
+</div>
+:::
+
+:::
+
+# MNEs Drive Trade {background-color="#990000"}
+
+## Back to the stylized facts
+
+::: {.d10-fill style="font-size:1.32em;"}
+
+::: {.card-row}
+::: {.info-card .info-card-lg style="text-align:center;"}
+[~80%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of global trade runs through multinationals' **production networks**
+
+[UNCTAD (2013), via Ruggie (2018)]{.cite}
+:::
+
+::: {.info-card .info-card-lg style="text-align:center;"}
+[49.5%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of U.S. goods imports (2024) were **related-party trade**: firm to own affiliate
+
+[U.S. Census Bureau (2025), *U.S. Goods Trade: Imports & Exports by Related Parties, 2024*]{.cite}
+:::
+
+::: {.info-card .info-card-lg style="text-align:center;"}
+[44%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of **all** U.S. goods trade (imports + exports, 2024) was related-party
+
+[U.S. Census Bureau (2025)]{.cite}
+:::
+:::
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:1rem;"}
+**A tariff is not a tax on "foreign countries." It is a tax on consumers and on transactions inside firms' own supply chains**, many of them shipments from one part of a firm to another.
+:::
+
+:::
+
+## Example - Anatomy of an automobile supply chain
+
+::: {.d10-fill style="font-size:1.17em;"}
+
+::: {.flow}
+::: {.flow-step}
+[Raw materials]{.flow-title}
+Steel, aluminum, copper; rare-earth magnets for motors and sensors
+
+**Where:** global; China ~90% of rare earths and magnets
+:::
+::: {.flow-arrow}
+&rarr;
+:::
+::: {.flow-step}
+[Components]{.flow-title}
+Tier 2&ndash;3: castings, wiring harnesses, chips
+
+**Where:** Mexico, China, across Asia
+:::
+::: {.flow-arrow}
+&rarr;
+:::
+::: {.flow-step}
+[Modules]{.flow-title}
+Tier 1: engines, transmissions, seats
+
+**Where:** Mexico, Canada, Germany, Japan, Korea
+:::
+::: {.flow-arrow}
+&rarr;
+:::
+::: {.flow-step .flow-state}
+[Final assembly]{.flow-title}
+Lead firm (automaker)
+
+**Where:** U.S., Mexico, Canada
+:::
+:::
+
+::: {.flow .fragment style="font-size:0.85em;"}
+::: {.flow-step style="background:#fff; border-style:dashed;"}
+**Tariffed in 2025:** steel, aluminum and copper (Section 232)
+:::
+::: {.flow-arrow}
+:::
+::: {.flow-step style="background:#fff; border-style:dashed;"}
+**Tariffed since 2018:** parts from China, 25% (Section 301)
+:::
+::: {.flow-arrow}
+:::
+::: {.flow-step style="background:#fff; border-style:dashed;"}
+**Tariffed in 2025:** auto parts from all countries (Section 232)
+:::
+::: {.flow-arrow}
+:::
+::: {.flow-step style="background:#fff; border-style:dashed;"}
+**Tariffed in 2025:** imported vehicles (Section 232)
+:::
+:::
+
+::: {.fragment}
+A single component can cross the U.S.&ndash;Canada and U.S.&ndash;Mexico borders **up to eight times** before final assembly. **Every crossing could create a tariff bill.**
+:::
+
+[Sources: Bown (2026), pp. 6&ndash;8, 21&ndash;22, 28; Cato Institute, cited in eMarketer (2025), "Tariffs on Canada, Mexico could crash the US auto industry"]{.cite}
+:::
+
+## Exercise: a 25% tariff at every stage
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 28%; font-size:1.0em;"}
+**Assume** car worth **$10,000** ex-tariffs. 
+
+Each border crossing requires **25% tariff** on the value of its product at that stage. 
+
+What does the finished car cost?
+
+[Stylized numbers. In current practice, vehicle supply chains in Mexico and Canada receive exemptions from the 2025 auto-parts tariff and compounding applies to inputs from outside of the USMCA.]{.cite}
+:::
+
+::: {style="flex:1;"}
+<table class="d10-table" style="font-size:1.0em !important;">
+<thead><tr><th>Stage</th><th>Value added</th><th>Value at the border</th><th>25% tariff</th><th>Cost after the border</th></tr></thead>
+<tbody>
+<tr class="fragment"><td>Raw materials</td><td>$1,000</td><td>$1,000</td><td>$250</td><td>$1,250</td></tr>
+<tr class="fragment"><td>Components</td><td>$2,000</td><td>$3,250</td><td>$813</td><td>$4,063</td></tr>
+<tr class="fragment"><td>Modules</td><td>$3,000</td><td>$7,063</td><td>$1,766</td><td>$8,828</td></tr>
+<tr class="fragment"><td>Final assembly</td><td>$4,000</td><td>$12,828</td><td>$3,207</td><td><strong>$16,035</strong></td></tr>
+<tr class="fragment"><td>Total</td><td><strong>$10,000</strong></td><td></td><td><strong>$6,035</strong></td><td><strong>+60%</strong></td></tr>
+</tbody>
+</table>
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:1rem; margin-top:1.6rem; font-size:1.05em;"}
+- One 25% tariff on the finished car: **$12,500 (+25%)**
+- A 25% tariff at every border: **$16,035 (+60%)**
+- **Tariffs compound:** $1,000 of raw materials is taxed four times ($1,000 &times; 1.25<sup>4</sup> = $2,441)
+:::
+:::
+
+:::
+
+# The economic case for trade {background-color="#990000"}
+
+## Trade Creates Efficiencies
+
+::: {.d10-fill style="font-size:1.28em;"}
+
+::: {.card-row}
+::: {.info-card .info-card-lg}
+**Specialization**
+
+Countries gain by producing what they are *relatively* best at (**comparative advantage**)
+:::
+::: {.info-card .info-card-lg}
+**Scale**
+
+Global markets spread fixed costs, lowering unit costs
+:::
+::: {.info-card .info-card-lg}
+**Fragmentation**
+
+MNEs locate each production stage where it is cheapest (vertical FDI, Day 3)
+:::
+:::
+
+::: {.fragment}
+The result is **lower prices and more variety** for consumers and firms. 
+
+But the gains are **diffuse** (spread across everyone who buys) and the losses are **concentrated** (on import-competing workers and firms).
+:::
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:1rem;"}
+**If trade raises total income, a tariff must lower it. By how much? Who loses?**
+:::
+
+:::
+
+## Why a tariff creates deadweight loss
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 52%; text-align:center;"}
+![](img/day20/tariff-deadweight-loss.png){.fig .fig-frame height="680px" fig-alt="Supply and demand diagram of a tariff: the price rises from the world price to the world price plus the tariff; area A is a transfer from consumers to domestic producers, C is tariff revenue, and triangles B and D are deadweight loss"}
+:::
+
+::: {style="flex:1; font-size:0.92em;"}
+**Tariff:** a tax on imports, paid by the importer at the border
+
+- **A:** consumers &rarr; domestic producers
+- **C:** consumers &rarr; government (revenue)
+- **B + D: deadweight loss**
+    - B: inefficient domestic production
+    - D: forgone consumption
+
+::: {.fragment}
+**Multiple peer reviewed articles have found that the 2018-19 tariffs cost the U.S.economy between $7.2-16.8 billion per year and households between about $400-830 per year. These costs are relatively small/diffuse, so might be worth paying if the government has a clear policy objective. Note that 2018-19 tariffs were more targeted than 2025 tariffs.  ** 
+:::
+
+[Fajgelbaum, Goldberg, Kennedy &amp; Khandelwal (2020); Amiti, Redding &amp; Weinstein (2019)]{.cite}
+:::
+
+:::
+
+# The Trump tariff trilemma {background-color="#990000"}
+
+## What is the purpose of "liberation day" tariffs?
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem; min-height:690px;"}
+
+::: {style="flex:0 0 27%; font-size:0.9em;"}
+Stated rationales:
+
+- **Leverage:** threat to open foreign markets (reciprocity)
+- **Industrial policy:** bring production home
+- **Revenue:** fund the Treasury
+
+**Tariffs cannot achieve all three (or even two) at once.**
+
+[On the motives: Bown (2026), p. 2; see also Bown &amp; Irwin (2025), "The Incoherent Case for Tariffs," *Foreign Affairs*]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+<svg viewBox="0 0 1020 760" width="1020" height="740" xmlns="http://www.w3.org/2000/svg" style="font-family:'Open Sans',sans-serif;">
+<polygon points="510,95 115,600 905,600" fill="#faf5f5" stroke="#535054" stroke-width="3"/>
+<rect x="330" y="10" width="360" height="130" rx="12" fill="#f8e0e0" stroke="#990000" stroke-width="3.5"/>
+<text x="510" y="50" font-family="Roboto Slab, serif" font-size="30" font-weight="700" text-anchor="middle" fill="#990000">Leverage</text>
+<text x="510" y="85" font-size="21" text-anchor="middle" fill="#2C3E50">requires a tariff you are</text>
+<text x="510" y="112" font-size="21" text-anchor="middle" fill="#2C3E50">willing to <tspan font-weight="700">remove</tspan> in a deal</text>
+<rect x="5" y="570" width="350" height="150" rx="12" fill="#f8e0e0" stroke="#990000" stroke-width="3.5"/>
+<text x="180" y="610" font-family="Roboto Slab, serif" font-size="30" font-weight="700" text-anchor="middle" fill="#990000">Industrial policy</text>
+<text x="180" y="645" font-size="21" text-anchor="middle" fill="#2C3E50">requires a tariff firms believe</text>
+<text x="180" y="672" font-size="21" text-anchor="middle" fill="#2C3E50">is <tspan font-weight="700">permanent</tspan>, and imports</text>
+<text x="180" y="699" font-size="21" text-anchor="middle" fill="#2C3E50">that <tspan font-weight="700">stop</tspan></text>
+<rect x="665" y="570" width="350" height="150" rx="12" fill="#f8e0e0" stroke="#990000" stroke-width="3.5"/>
+<text x="840" y="610" font-family="Roboto Slab, serif" font-size="30" font-weight="700" text-anchor="middle" fill="#990000">Revenue</text>
+<text x="840" y="645" font-size="21" text-anchor="middle" fill="#2C3E50">requires a tariff that <tspan font-weight="700">stays</tspan>,</text>
+<text x="840" y="672" font-size="21" text-anchor="middle" fill="#2C3E50">and imports that <tspan font-weight="700">keep</tspan></text>
+<text x="840" y="699" font-size="21" text-anchor="middle" fill="#2C3E50"><tspan font-weight="700">coming</tspan></text>
+<g class="fragment">
+<rect x="70" y="285" width="300" height="120" rx="10" fill="#fff" stroke="#b5651d" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="220" y="320" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">Will only reshore if</text>
+<text x="220" y="348" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">you believe the tariffs are</text>
+<text x="220" y="376" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">permanent & stable</text>
+</g>
+<g class="fragment">
+<rect x="650" y="285" width="300" height="120" rx="10" fill="#fff" stroke="#b5651d" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="800" y="320" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">If tariffs are used for</text>
+<text x="800" y="348" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">leverage, they are removed</text>
+<text x="800" y="376" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">in negotiations</text>
+</g>
+<g class="fragment">
+<rect x="360" y="440" width="300" height="120" rx="10" fill="#fff" stroke="#b5651d" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="510" y="475" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">A tariff that brings</text>
+<text x="510" y="503" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">production home</text>
+<text x="510" y="531" font-size="21" font-weight="700" text-anchor="middle" fill="#b5651d">collects no revenue</text>
+</g>
+</svg>
+:::
+
+:::
+
+## Rationales vs. realities
+
+::: {.d10-fill style="font-size:1.0em;"}
+<table class="d10-table" style="font-size:0.98em !important;">
+<thead><tr><th>Goal</th><th>What the administration said</th><th>What happened in 2025</th></tr></thead>
+<tbody>
+<tr><td>Leverage</td><td>Open foreign markets to U.S. exports</td><td class="fragment">Country rates paused Apr. 9 for 90-day talks; most deals settled <strong>between 10% and the Liberation Day rate</strong>. China: 125%+ in April, cut after Geneva (May) and South Korea (Oct.)</td></tr>
+<tr class="fragment"><td>Industrial policy</td><td>Reshore manufacturing. To Tim Cook: "We want you to build here."</td><td class="fragment">New Section 232 tariffs (steel, aluminum, autos, copper, lumber). But <strong>smartphones exempted</strong> twice; iPhone assembly moved to <strong>India</strong></td></tr>
+<tr class="fragment"><td>Revenue</td><td>Reduce the fiscal deficit</td><td class="fragment">Imports from China <strong>&minus;28%</strong>; IEEPA tariffs ruled illegal (Feb. 2026), replaced under other authorities</td></tr>
+</tbody>
+</table>
+
+
+
+[Source: Bown (2026), pp. 2&ndash;3, 6&ndash;8, 15]{.cite}
+:::
+
+# From Trump 1 to Liberation Day {background-color="#990000"}
+
+## Average tariffs over time
+
+::: {style="display:flex; flex-direction:column; align-items:center; justify-content:space-evenly; min-height:690px;"}
+
+![](img/day20/bown-fig1-tariffs-wide.png){.fig .fig-frame height="585px" fig-alt="Bown Figure 1: US tariffs on Chinese exports rise from about 3 to 21 percent in 2018-19, stay flat under Biden, then spike above 125 percent in April 2025 before settling near 47.5 percent; US tariffs on the rest of the world rise to about 18 percent in 2025"}
+
+::: {.card-row style="width:100%; font-size:1.05em;"}
+::: {.info-card}
+**Average U.S. tariff on China:** 2018&ndash;19 **3% &rarr; 21%** &middot; 2025 **21% &rarr; 50%+** (**125%+** in April)
+:::
+::: {.info-card}
+**Average U.S. tariff on everyone else:** 2018&ndash;19 **2% &rarr; 3%** &middot; 2025 **3% &rarr; 18%**
+:::
+:::
+
+[Source: Bown (2026), Figure 1 and pp. 5&ndash;8]{.cite}
+:::
+
+## What changed in 2025
+
+::: {.d10-fill style="font-size:1.1em;"}
+<table class="d10-table" style="font-size:0.84em !important;">
+<thead><tr><th style="width:18%;"></th><th style="width:41%;">Trump 1 (2018&ndash;19)</th><th style="width:41%;">Trump 2 (2025)</th></tr></thead>
+<tbody>
+<tr><td>Target</td><td><strong>China</strong> (four product lists); steel, aluminum, solar panels, washers from all</td><td><strong>China and everyone</strong>: all Chinese goods; country "Liberation Day" rates; sector tariffs</td></tr>
+<tr class="fragment"><td>Legal authority</td><td><strong>Section 301</strong> (unfair trade practices); <strong>Section 232</strong> (national security)</td><td>Mostly <strong>IEEPA</strong> (emergency powers) + Section 232; IEEPA tariffs ruled illegal, Feb. 2026</td></tr>
+<tr class="fragment"><td>What was spared</td><td>Consumer goods (phones, laptops): delayed "for Christmas season," never tariffed</td><td>Shifting exemptions (Annex II), incl. smartphones</td></tr>
+<tr class="fragment"><td>The message to firms</td><td>"Many Tariffed companies will be leaving China for Vietnam and other such countries in Asia." (May 2019)</td><td>"I don't want you building in India &hellip; We want you to build here." (to Tim Cook, May 2025)</td></tr>
+</tbody>
+</table>
+
+
+[Source: Bown (2026), pp. 2&ndash;8, 11]{.cite}
+:::
+
+# What the tariffs did to supply chains {background-color="#990000"}
+
+## Decoupling from China, in direct trade
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem; min-height:690px;"}
+
+::: {style="flex:0 0 30%; font-size:0.86em;"}
+- 2025 imports: China **&minus;28%**; rest of world **+9%** (Trump 1, year 1: China &minus;3%)
+- China's import share: **22% &rarr; 9%** (2018&ndash;25)
+- Gainers: Taiwan, Vietnam, Mexico
+
+**Trade diversion:** sourcing shifts to untariffed suppliers
+
+**Decoupling:** severing economic ties
+
+**De-risking:** reducing critical dependencies while trade continues
+
+[Source: Bown (2026), Figure 2 and pp. 8&ndash;9]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+::: {.r-stack}
+![](img/day20/bown-fig2a-imports.png){.fig .fig-frame height="600px" fig-alt="Bown Figure 2a: US real imports from China fall below world imports after 2018 and drop sharply in 2025"}
+
+![](img/day20/bown-fig2b-shares.png){.fig .fig-frame .fragment style="background:#fff;" height="600px" fig-alt="Bown Figure 2b: China's share of US imports fell 12.6 points between 2017 and 2025; Taiwan gained 4.1, Vietnam 3.7, other Asia 3.1, Mexico 2.3"}
+:::
+:::
+
+:::
+
+## Exiting China doesn't solve tariff exposure - e.g. PlayStation 5
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem; min-height:690px;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day20/ps5-tariffs-by-origin.png){.fig .fig-frame height="660px" fig-alt="Two panels, Oct 2024 to Oct 2026. Top: added US tariffs on game consoles from China, Vietnam and Japan. China rises to 20 percent, spikes to 145 percent in April 2025, falls to 30 then 20 percent; Vietnam rises to 10 then 20 percent and Japan to 10 then 15 percent; after the February 2026 Supreme Court ruling all three pay 10 percent, then 12.5 percent from July 2026. Bottom: PS5 US list price rises from $499.99 to $549.99 in August 2025 and $649.99 in April 2026."}
+:::
+
+::: {style="flex:0 0 28%; font-size:0.78em;"}
+- **Not exempt:** the April 2025 electronics carve-out covered smartphones and computers, not consoles
+- **Assembly moved:** China 86% &rarr; <5% of U.S. console imports; Vietnam 75% (2025)
+- **Tariffs followed:** Vietnam **20%**, Japan **15%** (Aug. 2025); **12.5%** for all three (July 2026)
+- **Prices rose:** +$50 (Aug. 2025), +$100 (Apr. 2026)
+- **Rising semiconductor demand** also to blame for some of price increase
+
+<!-- FLAG: July 2026 rates assume game consoles (HTS 9504.50) are not on the Section 301 forced-labor exclusion annex; not verified against the Federal Register annex. -->
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:0.8rem;"}
+**Sony moved assembly out of China, but cotninued reliance on parts plus tariff expansion to Vietnam and Japan mean its tariff exposure remains high**
+:::
+
+[Sources: Bown (2026); Bloomberg (Dec. 2025); U.S. executive orders (2025); Global Trade Alert (2026); Sony (2025&ndash;26)]{.cite}
+:::
+
+:::
+
+## Supply chain restructuring depends on low tariff alternative
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem; min-height:690px;"}
+
+::: {style="flex:0 0 29%; font-size:0.84em;"}
+**Smartphones**
+
+- China ~80% of U.S. imports (2024)
+- Apr.&ndash;Dec. 2025: **40% China, 46% India**
+- Indian assembly capacity already built
+
+**Clothing**
+
+- Alternatives also tariffed: India +28 pts, Cambodia +17, Vietnam +16 (China +29)
+- Small **tariff differential** &rarr; little shifting
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:0.8rem;"}
+**Shifting requires an existing alternative and a large differential.**
+:::
+
+[Source: Bown (2026), Figure 4 and pp. 12&ndash;16, 26]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day20/bown-fig4-phones-vs-clothing.png){.fig .fig-frame height="700px" fig-alt="Bown Figure 4: smartphone imports from China fall while India's share jumps in 2025, with China facing a 20-point tariff increase and India none; clothing imports stay dominated by China, with China facing a 29-point increase and India 28 points"}
+:::
+
+:::
+
+## Shifts in imports not always due to decoupling
+
+::: {style="display:flex; flex-direction:column; justify-content:space-evenly; gap:1.2rem; min-height:690px;"}
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+::: {style="flex:0 0 36%; font-size:0.85em;"}
+<span class="step-num" style="display:inline-block; width:1.6em; height:1.6em; line-height:1.6em; text-align:center; border-radius:50%; background:#990000; color:#fff; font-weight:700;">1</span> **A growing denominator: the AI build-out**
+
+- AI inputs (chips, servers): ~14% of U.S. imports; **+65%** in 2025 (+$183B)
+- Larger than *all* import growth (+$144B): other imports fell
+- Sourced from **Taiwan and Mexico**, never China &rarr; China's *share* falls
+:::
+::: {style="flex:1; text-align:center;"}
+![](img/day20/bown-fig5-ai.png){.fig .fig-frame height="290px" fig-alt="Bown Figure 5: US imports of inputs needed for AI quadruple from the rest of the world while China's share collapses and Taiwan and Mexico's shares grow"}
+:::
+:::
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+::: {style="flex:0 0 36%; font-size:0.85em;"}
+<span class="step-num" style="display:inline-block; width:1.6em; height:1.6em; line-height:1.6em; text-align:center; border-radius:50%; background:#990000; color:#fff; font-weight:700;">2</span> **Shifts among the rest of the world**
+
+- Cars (gasoline engine): Mexico's import share **+11 pts** (2018&ndash;25)
+- At the expense of **Japan (&minus;8)** and **Canada (&minus;7)**, not China
+- China was ~1% of U.S. vehicle imports to begin with
+:::
+::: {style="flex:1; text-align:center;"}
+![](img/day20/bown-fig5-ice-vehicles.png){.fig .fig-frame height="290px" fig-alt="Bown Figure 5: shares of US imports of internal combustion engine vehicles, 2017-2025: Mexico's share grows from under 20 to about 30 percent while Japan's and Canada's shrink; China's share is negligible"}
+:::
+:::
+
+[Source: Bown (2026), Figure 5 and pp. 17&ndash;23]{.cite}
+:::
+
+# Who has power over supply chains? {background-color="#990000"}
+
+## Governments, firms, and the limits of both
+
+::: {.d10-fill style="font-size:1.0em;"}
+
+::: {.card-row}
+::: {.info-card .info-card-lg style="font-size:0.86em;"}
+**What the USG can do**
+
+- Price locations: tariffs and exemptions
+- "Build here" (Trump to Cook, May 2025)
+- Apple: **$600B** U.S. pledge; "no charge" under planned 100% chip tariff (Aug. 2025)
+- Nvidia, AMD: **15%** of China chip sales for export licenses (Aug. 2025)
+:::
+
+::: {.info-card .info-card-lg .fragment style="font-size:0.86em;"}
+**What firms can do**
+
+- Choose *among* locations: Apple &rarr; **India**, not the U.S.
+- Exploit prior hedges: laptops, consoles &rarr; Vietnam
+- Lobby for exemptions: smartphones, twice
+- Wait: tariffs are bargained away, paused, or struck down
+:::
+
+::: {.info-card .info-card-lg .fragment style="font-size:0.86em;"}
+**When neither is in control**
+
+- Clothing: no differential, no shift
+- Rare earths: China ~90% of production; 2025 export curbs nearly halted global auto output
+- Ecosystems: ~8 years to move 10% of Apple's production
+- Chinese parts flow through new assembly sites
+:::
+:::
+
+[Sources: Bown (2026), pp. 2&ndash;3, 15&ndash;16, 28; AFP, "Apple to hike investment in US to $600 bn over four years" (Aug. 7, 2025); NPR, "Trump says Nvidia will hand the U.S. 15% of its H20 chip sales to China" (Aug. 11, 2025); Friedman et al. (2024), p. 9]{.cite}
+:::
+
+## Takeaways
+
+::: {.d10-fill style="font-size:1.2em;"}
+
+- **MNE supply chains organize trade.** Tariffs tax those supply chains; U.S. buyers bore the 2018&ndash;19 costs; the deadweight loss is small but real; firms not sure how to restructure supply chains in face of uncertainty
+- **The tariff trilemma:** tariffs could be used for leverage, industrial policy, or revenue, but not all three; uncertainty over what rationale matters most makes it hard for firms to respond
+- **2025 shifted final assembly** where alternatives existed and differentials were large (smartphones, laptops), not elsewhere (clothing)
+- **Direct imports from China fell far more than Chinese content**
+
+::: {style="border-left:6px solid #990000; padding-left:1rem;"}
+**Wednesday: *Apple's Supply Chains: De-Risk or Double-Down on China?*** The case ends in early 2024; think about how Liberation Day tariffs relate.
+:::
+
+:::

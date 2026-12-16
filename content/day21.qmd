@@ -1,5 +1,5 @@
 ---
-title: "Day 21 — H&M, Rana Plaza & beyond"
+title: "Day 21 — Apple's Supply Chains: De-Risk or Double-Down on China?"
 subtitle: "Wednesday, Nov 4 · In-class case"
 date: "2026-11-04"
 date-format: long
@@ -13,7 +13,9 @@ In-class group case write-up. Come having done the reading.
 
 ## Materials for today
 
-- Hoffman 2021, *H&M, Rana Plaza, and Beyond* © (course pack)
+- Friedman, Kong, Shankar & Vasev. *Apple's Supply Chains: De-Risk or Double-Down on China?* Harvard Business School © (2024)
+
+**Overview.** For decades Apple has built its manufacturing around a dense, highly efficient ecosystem of Chinese assemblers and suppliers — most visibly Foxconn — giving it scale, skilled labor, and logistics advantages that are difficult to replicate elsewhere. That concentration has become a liability: the U.S.–China trade war, tariff escalation continuing into 2025, and broader geopolitical tension over Taiwan and technology have all put pressure on Apple to reduce its exposure to a single country. In response, Apple has been shifting some production — iPhone assembly to India, AirPods and other products to Vietnam — while still relying heavily on China for the most complex parts of its supply chain. The case puts students inside Apple's decision: keep pushing diversification (**de-risk**) even at the cost of the efficiency China offers, or continue betting that China's manufacturing advantages outweigh the tariff and political risk (**double-down**).
 
 ## In class
 

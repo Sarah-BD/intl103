@@ -1,0 +1,410 @@
+---
+title: "Global Business"
+subtitle: "INTL-I103 | Day 27 — Course Wrap-Up"
+author: "Prof. Sarah Bauerle Danzman"
+date: "2026-12-02"
+date-format: long
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: true
+    preview-links: auto
+    footer: "INTL-I103 | Global Business"
+    transition: fade
+    width: 1600
+    height: 900
+    margin: 0.15
+    fig-align: center
+    auto-stretch: false
+    logo: iu-trident.png
+    title-slide-attributes:
+      data-background-image: iu-trident.png
+      data-background-size: 15%
+      data-background-position: 2% 2%
+---
+
+<!-- Built 2026-11-29 from: Week 1, Day 3, Day 20, Day 22 decks (stylized facts,
+     definitions, figures); each deck's takeaways (frameworks); teaching-notes/
+     day27-wrapup/ (Fall 2021 final slides: "What I want you to take away" and the
+     discussion questions; Fall 2024 midterm review: definitions, Gilpin table). -->
+
+## Today's Plan
+
+::: {.callout-important .bq-lg icon=false title="This Course's Organizing Questions (from the first day of class)"}
+**What is global business? Why and how do businesses choose to globalize? Who benefits, who loses, and why?**
+:::
+
+<table class="plan-table">
+<thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
+<tbody>
+<tr><td class="sec">1 &middot; What is global business?</td><td>Definitions, and five stylized facts that explain why it matters</td></tr>
+<tr><td class="sec">2 &middot; The semester, week by week</td><td>Each topic, the framework we used to analyze it, and what the case demonstrated</td></tr>
+<tr><td class="sec">3 &middot; Three perspectives and the question of power</td><td>Liberalism, mercantilism&ndash;realism, and marxism; power, authority, and autonomy</td></tr>
+<tr><td class="sec">4 &middot; So what?</td><td>Skills you have built; discussion: where you go from here</td></tr>
+<tr><td class="sec">5 &middot; The final exam</td><td>What to expect on Monday and Wednesday</td></tr>
+</tbody>
+</table>
+
+# What is global business? {background-color="#990000"}
+
+## Definitions
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 52%; font-size:0.9em; line-height:1.4;"}
+- **Global business:** commercial activity that crosses borders: trade, licensing and franchising, contract manufacturing, and investment
+- **Foreign direct investment (FDI):** cross-border investment that brings a lasting interest and **control**, by convention a stake of **10% or more**
+- **Multinational enterprise (MNE):** a firm that owns and controls income-generating assets in **at least two countries**
+- **Home** and **host** countries; **parent** and **affiliate**
+- **Horizontal FDI** replicates production to serve new markets; **vertical FDI** divides production across countries to lower costs
+
+[Sources: Day 3 slides; Fall 2024 midterm review]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day03/ladder-going-global.png){.fig height="620px" fig-alt="The ladder of going global: from exporting through licensing and franchising to joint ventures and wholly owned subsidiaries, with rising cost, commitment, and control"}
+
+[Firms own rather than contract when **owning beats contracting** because of **ownership, locational, and internalization** advantages (OLI)]{style="font-size:0.75em;"}
+:::
+
+:::
+
+## Fact 1: Economic Integration Was Driven by MNEs
+
+::: {style="display:flex; flex-direction:row; align-items:flex-start; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/trade-explosion.png){.fig height="520px" fig-alt="World trade volume index since 1800, nearly flat until 1950, then explosive growth"}
+
+Trade volume is roughly **2,000&times;** its 1800 level, almost all of it after 1950
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/fdi-stock-growth.png){.fig height="520px" fig-alt="Inward FDI stock by region, 1990 to 2019, world total rising from $2.2 trillion to $36 trillion"}
+
+Inward FDI stock rose from **$2.2 trillion to $36 trillion**, 1990&ndash;2019
+:::
+
+:::
+
+::: {style="border-left:6px solid #990000; padding-left:1rem; font-size:0.9em; margin-top:0.5rem;"}
+**Why it matters:** the system we studied is a product of policy choices made in the last two generations, which means it can be remade.
+:::
+
+[Sources: Week 1 slides; UNCTAD]{.cite}
+
+## Fact 2: Multinationals organize world trade
+
+::: {.d10-fill style="font-size:1.45em;"}
+
+::: {.card-row}
+::: {.info-card .info-card-lg style="text-align:center;"}
+[~80%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of global trade runs through multinationals' **production networks**
+
+[UNCTAD (2013), via Ruggie (2018)]{.cite}
+:::
+
+::: {.info-card .info-card-lg style="text-align:center;"}
+[49.5%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of U.S. goods imports (2024) were **related-party trade**: a firm shipping to its own affiliate
+
+[U.S. Census Bureau (2025)]{.cite}
+:::
+
+::: {.info-card .info-card-lg style="text-align:center;"}
+[44%]{style="font-family:'Roboto Slab',serif; font-size:2.6em; font-weight:700; color:#990000; display:block;"}
+of **all** U.S. goods trade (imports and exports, 2024) was related-party
+
+[U.S. Census Bureau (2025)]{.cite}
+:::
+:::
+
+::: {style="border-left:6px solid #990000; padding-left:1rem;"}
+**Why it matters:** decisions made inside firms determine where production, jobs, and tax revenue go. A tariff, a sanction, or an export control is also a regulation of a firm's own supply chain (Weeks 11, 12, 15).
+:::
+
+:::
+
+## Fact 3: Value, and therefore power, is concentrated
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 33%; font-size:0.95em;"}
+- **By firm and sector:** technology holds **22 of the world's 50** most valuable firms
+- **By country:** a short list of home countries headquarters the firms whose decisions shape production everywhere else
+- **By activity:** value-added concentrates in R&D, design, and branding; hosts often enter supply chains where value-added is **lowest** (the smile curve)
+
+**Why it matters:** concentration is a source of bargaining power, for firms and for their home states.
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/Worlds-50-Most-Valuable-Companies-June-2026_Site.webp){.fig height="700px" fig-alt="Treemap of the world's 50 most valuable companies by market capitalization, June 2026, grouped by sector; technology dominates"}
+
+[Source: Visual Capitalist / CompaniesMarketCap, data as of June 24, 2026]{.cite}
+:::
+
+:::
+
+## Fact 4: The gains from FDI are real but conditional
+
+::: {.d10-fill style="font-size:1.33em;"}
+
+- FDI is associated with growth, but there is **no automatic growth effect** (Alfaro 2016)
+- Gains depend on **absorptive capacity**: human capital and local financial markets (Borensztein et al. 1998; Alfaro et al. 2004); the poorest countries often fall below the threshold
+- Foreign affiliates pay **wage premiums** over local firms (Lipsey &amp; Sj&ouml;holm 2004)
+- Productivity can rise through **spillovers** (local firms learn) or **reallocation** (local firms shrink) (Alfaro &amp; Chen 2013)
+
+::: {style="border-left:6px solid #990000; padding-left:1rem;"}
+**Why it matters:** FDI creates winners and losers, at home and abroad. **That is why global business is political.**
+:::
+
+[Sources: Day 3 slides; Fall 2024 midterm review]{.cite}
+:::
+
+## Fact 5: Integration is reversible
+
+::: {style="display:flex; flex-direction:row; align-items:flex-start; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day20/bown-fig1-tariffs-wide.png){.fig height="500px" fig-alt="Bown 2026 Figure 1: average U.S. tariffs on imports from China and the rest of the world, rising sharply in 2018–19 and again in 2025"}
+
+U.S. tariffs, 2018&ndash;2025 [(Bown 2026)]{.cite}
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day22/d22-prolif.png){.fig height="500px" fig-alt="Number of economies with investment screening mechanisms, rising from 16 to 40"}
+
+Investment screening: **16 &rarr; 40 economies** [(Week 12)]{.cite}
+:::
+
+:::
+
+::: {style="border-left:6px solid #990000; padding-left:1rem; font-size:0.9em; margin-top:0.5rem;"}
+**Why it matters:** states are reasserting control over trade, investment, and technology, and firms now face political risk from their **home** governments as well as their hosts.
+:::
+
+# The semester, week by week {background-color="#990000"}
+
+## Module 1 &middot; Introduction and scene-setting
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.95em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>1 &middot; Global firms and global powers</strong></td><td>Defining global business & providing context on their importance</td><td>Nike, the NBA &amp; China </td><td>States with large markets have structural power over firms; When home & host country values clash, firms often **can't** avoid politics; reputational risks</td></tr>
+<tr class="fragment"><td><strong>2 &middot; Multinational Firms as Political Actors</strong></td><td>How firms internationalize, why, and in what ways?, Why governments want FDI; IR theory and expectations of FDI's effects on power</strong></td><td>Alfaro, Gilpin &amp; Ruggie, applied to Nike</td><td>The same facts support different accounts of who held power, depending on the perspective you bring</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 2 &middot; Political risk (Weeks 3&ndash;4)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.86em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>3 &middot; Investment Promotion</strong></td><td>Why governments court FDI; investment promotion; conditional gains</td><td>Ireland's Tiger Economy</td><td>A small state can attract FDI by design, but courting mobile capital leaves it with little power over the firms it hosts</td></tr>
+<tr class="fragment"><td><strong>4 &middot; Political risk</strong></td><td><strong>Hold-up problem</strong>; <strong>obsolescing</strong> vs. <strong>political bargaining</strong>; standard and newer political risks</td><td>Exxon in Aceh</td><td>Several distinct political risks operate at once; managing political risk is challenging with few easy answers</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 2 &middot; Political risk (Weeks 5&ndash;6)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.86em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>5 &middot; Corruption</strong></td><td>Corruption as <strong>sand in the gears</strong>; <strong>principal&ndash;agent</strong> and <strong>collective-action</strong> problems (Nash vs. Pareto); **social norms** as alternatives to law</td><td>Siemens</td><td>Corruption can be systemic inside a firm; reform came through <strong>extraterritorial enforcement</strong> and a <strong>leadership change</strong> that made a change in corporate culture possible (it is not true that corruption exists due to deficiencies in a particular ethnic group/culture)</td></tr>
+<tr class="fragment"><td><strong>6 &middot; Investment treaties and ISDS</strong></td><td>Why multilateral rules failed (capital exporters vs. importers); managing expropriation risk through the market (<strong>political risk insurance</strong>) or the law (<strong>BITs</strong> and <strong>ISDS</strong>); the <strong>right to regulate</strong></td><td>Philip Morris Asia v. Australia</td><td>BITs exist to address governments' incentives to expropriate, overcoming the **hold up** problem. But, BITs have given foreign investors substantial enforceable international rights and many governments want more room to regulate their actions.</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 3 &middot; Holding global firms accountable (Weeks 8&ndash;9)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.82em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>8 &middot; International tax</strong></td><td>Source-based taxation and arm's-length pricing; <strong>profit shifting</strong>; tax competition as a <strong>prisoner's dilemma</strong>; the global minimum tax</td><td>Apple, Ireland &amp; the EU</td><td>Tax avoidance is largely legal and often state-assisted; regional or multilateral solutions could overcome governments' incentives to competitively lower rates </td></tr>
+<tr class="fragment"><td><strong>9 &middot; Private power over supply chains</strong></td><td><strong>Supply chain structures affect their governance</strong>; <strong>transnational advocacy networks</strong> and the <strong>boomerang</strong>; corporate self-regulation</td><td>Patagonia</td><td>A lead firm can extend its authority past its legal boundary through contracts (especially in relational and modular supply chains), but its visibility and leverage are limited, especially since remediation rather than firing is usually preferred</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 3 &middot; Holding global firms accountable (Weeks 10&ndash;11)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.82em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>10 &middot; Public regulation and ethical supply chains</strong></td><td><strong>Does compliance pay?</strong> (Distelhorst &amp; Locke); boomerangs that target firms rather than governments; supply chain structure</td><td>H&amp;M and Rana Plaza</td><td>Voluntary auditing failed; a binding, enforceable agreement among brands and unions emerged only after a catastrophe; required legal commitments to work</td></tr>
+<tr class="fragment"><td><strong>11 &middot; Tariffs and sourcing</strong></td><td>MNEs organize trade; <strong>deadweight loss</strong>; the <strong>tariff trilemma</strong>; decoupling vs. de-risking (Bown)</td><td>Apple's supply chains</td><td>Even the most valuable firm cannot easily relocate production; final assembly moves where alternatives exist, while dependence on Chinese inputs persists</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 4 &middot; Geoeconomics and MNEs (Weeks 12&ndash;13)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.95em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>12 &middot; National security and FDI</strong></td><td>Mechanisms of FDI security risk; <strong>investment screening</strong> (CFIUS); <strong>securitization</strong> and distinguishing "genuine" risks from protectionism</td><td>ByteDance/TikTok</td><td>Once an issue is securitized, executive discretion is broad and oversight thin; firms need to assess whether their activities will be seen as security-relevant</td></tr>
+<tr class="fragment"><td><strong>13 &middot; Culture, labor rights, and U.S. inward FDI</strong></td><td><strong>Cross-cultural management</strong> (Meyer: how leaders lead and how groups decide); labor relations</td><td><em>American Factory</em></td><td>Inward FDI raises in the United States the same host-country questions about jobs, wages, unions, and control that the U.S. usually poses abroad</td></tr>
+</tbody>
+</table>
+:::
+
+## Module 4 &middot; Geoeconomics and MNEs (Week 15)
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:0.95em;">
+<thead><tr><th style="width:17%;">Week &middot; topic</th><th style="width:29%;">Key Insight/ Framework / analytic tool</th><th style="width:17%;">Case</th><th>What the case demonstrates</th></tr></thead>
+<tbody>
+<tr><td><strong>15 &middot; Geoeconomics and the regulation of MNEs</strong></td><td>The <strong>economic security state</strong> (Farrell &amp; Newman): balancing security and profit concerns; views on benefits and risks of interdependence have changed; de-risking</td><td>Nvidia (discussion)</td><td>Security judgments now reach into corporate governance, and a firm's structural power can shape those judgments in turn</td></tr>
+</tbody>
+</table>
+:::
+
+# Three perspectives and the question of power {background-color="#990000"}
+
+## Three perspectives on global business
+
+::: {.d10-fill}
+<table class="wrap-table" style="font-size:1.0em;">
+<thead><tr><th style="width:16%;"></th><th style="width:28%;">Liberalism</th><th style="width:28%;">Mercantilism&ndash;realism</th><th style="width:28%;">Marxism</th></tr></thead>
+<tbody>
+<tr><td><strong>Key actors</strong></td><td>Firms and individuals</td><td>States</td><td>Classes</td></tr>
+<tr><td><strong>Goal of economic activity</strong></td><td>Generate wealth</td><td>Maximize state power</td><td>Entrench a capitalist elite</td></tr>
+<tr><td><strong>Expectation for FDI</strong></td><td>Mutual gains</td><td>Dependence: the MNE extends home-state power</td><td>Extraction: value concentrates in the core</td></tr>
+<tr class="fragment"><td><strong>Cases it helps explain</strong></td><td>Ireland; ISDS as a credible commitment; compliance that pays</td><td>Nike&ndash;NBA&ndash;China; tariffs; TikTok; Nvidia</td><td>Exxon in Aceh; Rana Plaza; profit shifting</td></tr>
+</tbody>
+</table>
+
+::: {.fragment style="border-left:6px solid #990000; padding-left:1rem; font-size:1.05em;"}
+**Has the global economy moved from a liberal order toward a mercantilist one?** What evidence from the semester would you use to answer?
+:::
+
+[Sources: Gilpin (1976); Day 3 slides]{.cite}
+:::
+
+## Power, authority, and autonomy
+
+::: {.d10-fill style="font-size:1.25em;"}
+
+<div style="font-size:0.85em; line-height:1.5; border-bottom:2px solid #f8e0e0; padding-bottom:0.6rem;">
+<strong style="color:#990000;">Power:</strong> getting others to do what they otherwise would not (instrumental, structural, discursive)<br/>
+<strong style="color:#990000;">Authority:</strong> a recognized right to make the rules<br/>
+<strong style="color:#990000;">Relative autonomy:</strong> on whose behalf the actor acts
+</div>
+
+Can you use the cases to discuss when:
+
+::: {style="display:flex; flex-direction:row; gap:1.5rem; font-size:0.85em;"}
+
+
+::: {.fragment .info-card .info-card-lg style="flex:1; font-size:1.05em;"}
+<strong>States hold power over firms</strong><br/>
+
+:::
+
+::: {.fragment .info-card .info-card-lg style="flex:1; font-size:1.05em;"}
+<strong>Firms hold power over states</strong><br/>
+
+:::
+
+::: {.fragment .info-card .info-card-lg style="flex:1; font-size:1.05em;"}
+<strong>Firms possess private authority</strong><br/>
+
+:::
+
+::: {.fragment .info-card .info-card-lg style="flex:1; font-size:1.05em;"}
+<strong>When state and firms are constrained from pursuing their "own" preferences</strong><br/>
+
+:::
+
+:::
+
+
+
+[Source: Ruggie (2018)]{.cite}
+:::
+
+# So what? {background-color="#990000"}
+
+## What you can now do
+
+::: {style="display:flex; flex-direction:row; gap:2.5rem; min-height:690px; align-items:flex-start; font-size:1.2em;"}
+
+::: {style="flex:1;"}
+<div class="d10-colhead">Specific to global business</div>
+
+- Explain **why and how firms internationalize**, and why governments court them
+- Diagnose the **political risks** a firm faces, including from its home government
+- Model regulatory problems as **collective-action problems** (corruption, tax, labor standards)
+- Assess what **public, private, and international** regulation can and cannot do
+- Evaluate whether a **national security** claim is credible
+:::
+
+::: {style="flex:1;"}
+<div class="d10-colhead">Transferable</div>
+
+- Read a case or an article and identify the **argument and the evidence**
+- Apply a **framework** to an unfamiliar situation
+- Write a structured analysis **by hand, under time pressure, without AI**
+- Reach a judgment **as a team**, and defend it
+- Recognize that **reasonable people disagree**, and argue from evidence anyway
+:::
+
+:::
+
+## Discussion: where you go from here
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 52%; font-size:1.05em; line-height:1.5;"}
+1. In August, you told me what you associated with multinational corporations. **What would you change on that list now?**
+2. What was most surprising or most useful in this course?
+3. What about global business do you want to learn more about?
+4. What did you learn about **how you learn best** this semester?
+5. What is one thing you will do next semester to make your college career more satisfying?
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day01/google-are-multinationals.png){.fig height="560px" fig-alt="Google autocomplete for 'are multinational…': free from moral obligation, good, too powerful, devils in disguise"}
+
+[Day 1]{.cite}
+:::
+
+:::
+
+# The final exam {background-color="#990000"}
+
+## What to expect
+
+::: {.d10-fill style="font-size:1.3em;"}
+
+- **Comprehensive**, weighted toward material since the midterm; modeled on the midterm
+- **Essay question released today:** a case analysis of the Uyghur Forced Labor Prevention Act case
+- **Monday, Dec 7:** write the essay in class (Canvas, LockDown Browser), or outline it; attendance required, and outlines are collected and returned Wednesday
+- **Wednesday, Dec 9:** multiple choice (about a third on the first half of the course) and Part B (define and apply; who holds power); if you outlined Monday, write the essay too
+- **Points:** multiple choice 30 &middot; Part B 35 &middot; essay 35. One self-made notes sheet, as on the midterm
+
+:::
+
+## What I want you to take away
+
+::: {.d10-fill style="font-size:1.3em;"}
+
+1. Why and how firms internationalize, with a particular focus on **foreign direct investment**
+2. The key challenges **firms** face when operating abroad
+3. The key challenges **governments** face when trying to regulate global business
+4. A more nuanced understanding of who holds the **power, authority, and autonomy** to change how business is conducted globally
+5. The operating environment for global firms is becoming **more uncertain**, because of rising geostrategic competition
+
+[Thank you. It has been a pleasure thinking through these cases with you. Please complete your course evaluations.]{style="color:#7E7E7E; font-size:0.8em;"}
+
+:::

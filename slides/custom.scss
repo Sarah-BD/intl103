@@ -44,3 +44,299 @@ $link-color: $iu-crimson;
 .plan-table td.sec { width: 34%; font-weight: 600; color: $iu-crimson !important; }
 
 .cite { font-size: 0.7em; color: $iu-light-gray; font-style: italic; }
+
+// ---- Figure layout helpers (added 2026-08 for the Week 1 deck) ----
+// Opt-in classes; nothing here changes existing decks.
+
+// Size a figure by height instead of width, so nothing gets squished.
+// Use as: ![](path){.fig height="600px"}
+.reveal img.fig { max-height: none; width: auto; }
+
+// One centered figure filling the body of a slide.
+.reveal .fig-slide {
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center; min-height: 620px;
+}
+
+// ---- Two-panel bargaining-power comparison card (added 2026-09 for Day 6) ----
+.power-card {
+  background: $iu-cream;
+  border-left: 4px solid $iu-crimson;
+  border-radius: 6px;
+  padding: 0.8rem 1.1rem;
+  text-align: left;
+}
+.power-card p:first-child { margin-top: 0; }
+.power-card ul { margin: 0.4rem 0 0 0; padding-left: 1.1rem; }
+.power-scale { display: flex; align-items: center; justify-content: center; height: 100%; }
+
+
+// ---- Day 8 corruption deck additions (2026-09) ----
+
+// Generic small accent card — definitions, risk points, competencies
+.info-card {
+  background: $iu-cream;
+  border-left: 4px solid $iu-crimson;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  text-align: left;
+  font-size: 0.62em;
+  line-height: 1.35;
+}
+.info-card strong { color: $iu-crimson; }
+.info-card .badge {
+  display: inline-block; background: $iu-crimson; color: #fff; font-weight: 700;
+  border-radius: 50%; width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center;
+  margin-right: 0.4em; font-size: 0.9em;
+}
+.card-row { display: flex; gap: 1rem; width: 100%; align-items: stretch; }
+.card-row .info-card { flex: 1; }
+.card-col { display: flex; flex-direction: column; gap: 0.7rem; width: 100%; }
+
+// 2x2 quadrant grid (bargaining-power recap; Zhu & Shi vignette design)
+.quad-grid {
+  display: grid;
+  grid-template-columns: 150px repeat(2, 1fr);
+  grid-template-rows: auto repeat(2, 1fr);
+  gap: 0.5rem;
+  width: 100%;
+}
+.quad-grid .qg-colhead, .quad-grid .qg-rowhead {
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 0.5em; color: $iu-gray; text-align: center; padding: 0.3rem;
+}
+.quad-grid .qg-cell {
+  border-radius: 8px; padding: 0.8rem 1rem; font-size: 0.55em; text-align: left;
+  border: 2px solid $iu-crimson; display: flex; flex-direction: column; justify-content: center;
+}
+.qg-low  { background: #eaf5ea; border-color: #4a7c4e; }
+.qg-mid  { background: #f6ece3; border-color: #b5651d; }
+.qg-high { background: lighten($iu-crimson, 38%); border-color: $iu-crimson; }
+
+// Bigger, color-coded 2x2 payoff matrix (collective-action game)
+.game-table { width: 100%; border-collapse: separate; border-spacing: 14px; font-size: 1.15em; }
+.game-table th {
+  background: $iu-crimson; color: #fff; padding: 1rem 1.2rem; border-radius: 8px; font-size: 0.7em;
+}
+.game-table td {
+  padding: 1.9rem 1.4rem; border-radius: 10px; text-align: center; font-size: 0.85em;
+  border: 2px solid transparent; line-height: 1.35;
+}
+.game-table .gt-row-label { background: $iu-cream; font-weight: 700; color: $iu-crimson; border-radius: 8px; }
+.gt-best  { background: #eaf5ea; border-color: #4a7c4e; }
+.gt-nash  { background: lighten($iu-crimson, 28%); border-color: $iu-crimson; font-weight: 700; }
+.gt-mixed { background: #f6ece3; border-color: #b5651d; }
+
+// Compact stat callout (updated data pull-quote)
+.stat-callout {
+  background: $iu-cream; border-left: 6px solid $iu-crimson; border-radius: 6px;
+  padding: 0.8rem 1.1rem; font-size: 0.75em; text-align: left;
+}
+.stat-callout .stat-num {
+  font-family: "Roboto Slab", serif; font-size: 1.7em; color: $iu-crimson; font-weight: 700;
+}
+
+// Larger variant of .info-card — used where fewer tiles need more visual weight
+// (four-competencies tiles, stacked political-risk-exposure cards)
+.info-card-lg {
+  font-size: 0.85em;
+  padding: 1.1rem 1.4rem;
+  line-height: 1.45;
+}
+.info-card-lg .badge {
+  width: 1.9em; height: 1.9em; line-height: 1.9em; font-size: 1em;
+}
+
+// Principal-agent decision tree (corruption-as-agency-problem slide)
+.pa-tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+}
+.pa-node {
+  background: $iu-cream;
+  border: 2px solid $iu-crimson;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.58em;
+  line-height: 1.3;
+  display: inline-block;
+}
+.pa-node .pa-sub {
+  display: block;
+  font-size: 0.85em;
+  font-weight: 400;
+  color: $iu-gray;
+  margin-top: 0.25rem;
+}
+.pa-root { font-weight: 700; color: $iu-crimson; background: lighten($iu-crimson, 45%); }
+.pa-connector { width: 2px; height: 1.3rem; background: $iu-crimson; }
+.pa-connector-sm { height: 1rem; }
+.pa-branch-row { display: flex; justify-content: center; gap: 3rem; width: 100%; }
+.pa-branch-row-sm { gap: 1.5rem; margin-top: 0; }
+.pa-branch { display: flex; flex-direction: column; align-items: center; }
+.pa-comply { border-color: #4a7c4e; background: #eaf5ea; }
+.pa-divert { border-color: $iu-crimson; background: lighten($iu-crimson, 38%); }
+.pa-leaf { font-size: 0.5em; }
+
+
+// ---- Day 10 global-regulation / ISDS deck additions (2026-09) ----
+
+// Larger body text for sparse slides
+.d10-lg { font-size: 1.1em; }
+
+// Horizontal timeline (Siemens enforcement timeline; failed multilateral rules)
+.tl { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 100%; margin-top: 0.3rem; }
+.tl-item {
+  display: flex; flex-direction: column; align-items: stretch;
+  text-align: center; font-size: 0.88em; padding: 0 0.3rem;
+}
+.tl-year { font-family: "Roboto Slab", serif; font-weight: 700; color: $iu-crimson; font-size: 1.2em; line-height: 1.2; }
+.tl-mark {
+  height: 1.5em; margin: 0.2rem -0.3rem 0.5rem; position: relative;
+  background: linear-gradient(to bottom, transparent calc(50% - 2px), $iu-gray calc(50% - 2px),
+                              $iu-gray calc(50% + 2px), transparent calc(50% + 2px));
+}
+.tl-mark::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 1.1em; height: 1.1em;
+  transform: translate(-50%, -50%); border-radius: 50%; background: $iu-gray; border: 3px solid #fff;
+}
+.tl-card {
+  flex: 1; border: 2px solid $iu-gray; border-radius: 8px; background: #f3f3f3;
+  padding: 0.6rem 0.7rem; line-height: 1.3; text-align: left;
+}
+.tl-card strong { color: $iu-crimson; }
+// color roles
+.tl-warn .tl-card   { background: #f6ece3; border-color: #b5651d; }  .tl-warn .tl-mark::after   { background: #b5651d; }
+.tl-law .tl-card    { background: #f8e0e0; border-color: $iu-crimson; } .tl-law .tl-mark::after { background: $iu-crimson; }
+.tl-reform .tl-card { background: #eaf5ea; border-color: #4a7c4e; }  .tl-reform .tl-mark::after { background: #4a7c4e; }
+.tl-host .tl-card   { background: #f6ece3; border-color: #b5651d; }  .tl-host .tl-mark::after   { background: #b5651d; }
+.tl-exp .tl-card    { background: #f8e0e0; border-color: $iu-crimson; } .tl-exp .tl-mark::after { background: $iu-crimson; }
+.tl-civil .tl-card  { background: #ecebf4; border-color: #54507a; }  .tl-civil .tl-mark::after  { background: #54507a; }
+.tl-vol .tl-card    { background: #f3f3f3; border-color: $iu-gray; border-style: dashed; }
+.tl-legend {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; justify-content: center;
+  font-size: 0.7em; color: $iu-gray; margin-top: 0.7rem;
+}
+.tl-legend span { margin: 0 0.9rem; }
+.tl-legend span::before {
+  content: ""; display: inline-block; width: 0.9em; height: 0.9em; border-radius: 50%;
+  margin-right: 0.35em; vertical-align: -0.1em; background: var(--c);
+}
+
+// Large pull quote
+.big-quote {
+  font-family: "Roboto Slab", serif; font-size: 1.05em; line-height: 1.4;
+  border-left: 8px solid $iu-crimson; background: $iu-cream; border-radius: 6px;
+  padding: 0.7rem 1.4rem; text-align: left;
+}
+.big-quote .attrib { display: block; font-family: "Open Sans", sans-serif; font-size: 0.6em; color: $iu-gray; margin-top: 0.5rem; }
+.big-quote-sm { font-size: 0.85em; }
+
+// Left-to-right process diagram (how ISDS works)
+.flow { display: flex; align-items: stretch; width: 100%; }
+.flow-step {
+  flex: 1; background: $iu-cream; border: 2px solid $iu-crimson; border-radius: 10px;
+  padding: 1rem 1.1rem; font-size: 0.9em; line-height: 1.35; text-align: left;
+}
+.flow-step .flow-title {
+  display: block; font-family: "Roboto Slab", serif; font-weight: 700; color: $iu-crimson;
+  font-size: 1.15em; margin-bottom: 0.35rem;
+}
+.flow-arrow {
+  flex: 0 0 2.4rem; display: flex; align-items: center; justify-content: center;
+  color: $iu-crimson; font-size: 1.7em; font-weight: 700;
+}
+.flow-state { background: #f8e0e0; }
+
+// Readable two-column provisions table
+.d10-table { width: 100%; font-size: 1em !important; }
+.d10-table td, .d10-table th { padding: 0.55rem 0.7rem !important; }
+.d10-table td:first-child { width: 30%; font-weight: 700; color: $iu-crimson; }
+
+// Fill the slide body: distribute blocks down the full height (SLIDE-CONVENTIONS §3)
+.d10-fill {
+  display: flex; flex-direction: column; justify-content: space-evenly;
+  min-height: 690px; font-size: 1.1em;
+}
+
+// Column heading inside a slide (avoids ### creating a new slide section)
+.d10-colhead {
+  font-family: "Roboto Slab", serif; font-weight: 700; color: $iu-crimson;
+  font-size: 1.2em; margin: 0 0 0.5rem 0;
+}
+
+// Larger Big Question callout (opt-in: add .bq-lg to the callout; Quarto puts the class on a wrapper div)
+.reveal .bq-lg .callout-content,
+.reveal .bq-lg .callout-content p { font-size: 34px !important; line-height: 1.35; }
+.reveal .bq-lg .callout-title p { font-size: 24px !important; }
+
+
+
+
+// ---- Day 14 tax / BEPS deck additions (2026-10) ----
+
+// Payoff matrix with numeric payoffs (row player A in crimson, column player B in purple)
+.reveal table.pd-table { width: 100%; border-collapse: separate; border-spacing: 12px; font-size: 1em; }
+.pd-table th {
+  background: $iu-crimson; color: #fff; padding: 0.9rem 1rem; border-radius: 8px; font-size: 0.85em; text-align: center;
+}
+.pd-table th.pd-corner { background: transparent; color: $iu-gray; font-weight: 400; font-size: 0.7em; }
+.pd-table td {
+  padding: 3.4rem 1rem; border-radius: 10px; text-align: center; font-size: 1.8em; vertical-align: middle;
+  background: #f3f3f3; border: 2px solid #d6d6d6; line-height: 1.2;
+}
+.pd-table td.pd-row { background: $iu-cream; font-weight: 700; color: $iu-crimson; font-size: 0.95em; border-color: $iu-cream; text-align: left; }
+.pd-table .pd-gloss { display: block; font-size: 0.42em; color: $iu-gray; font-weight: 400; margin-top: 0.4rem; line-height: 1.25; }
+.pa { color: $iu-crimson; font-weight: 700; padding: 0 0.15em; }
+.pb { color: #54507a; font-weight: 700; padding: 0 0.15em; }
+
+// Custom fragments: mark a best response / the equilibrium cell without hiding anything beforehand
+.reveal .fragment.br-mark,
+.reveal .fragment.eq-mark,
+.reveal .fragment.po-mark { opacity: 1; visibility: inherit; transition: all 0.3s ease; }
+.reveal .fragment.br-mark.visible { background: #ffe9a8; box-shadow: 0 0 0 4px #d39b00; border-radius: 10px; }
+.reveal .fragment.eq-mark.visible { background: #f8e0e0 !important; border-color: $iu-crimson !important; border-width: 4px !important; }
+.reveal .fragment.po-mark.visible { background: #eaf5ea !important; border-color: #4a7c4e !important; border-width: 4px !important; }
+
+// Step cards beside a diagram (Double Irish walkthrough, solving the game)
+.step-card {
+  background: $iu-cream; border-left: 6px solid $iu-crimson; border-radius: 6px;
+  padding: 0.9rem 1.1rem; font-size: 0.85em; line-height: 1.4; text-align: left;
+}
+.step-card .step-num {
+  display: inline-block; background: $iu-crimson; color: #fff; font-weight: 700; border-radius: 50%;
+  width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center; margin-right: 0.4em;
+}
+.step-card strong { color: $iu-crimson; }
+.step-card-final { background: #f8e0e0; }
+
+// Double Irish Dutch Sandwich diagram (inline SVG)
+.dids text { font-family: "Open Sans", sans-serif; fill: $dark-text; }
+.dids .node rect { fill: $iu-cream; stroke: $iu-gray; stroke-width: 2.5; }
+.dids .node .nm { font-family: "Roboto Slab", serif; font-weight: 700; font-size: 29px; fill: $iu-crimson; }
+.dids .node .sub { font-size: 23px; fill: $iu-gray; }
+.dids .node .rate { font-size: 24px; font-weight: 700; }
+.dids .lic { stroke: $iu-gray; stroke-width: 3.5; stroke-dasharray: 10 7; fill: none; }
+.dids .cash { stroke: $iu-crimson; stroke-width: 5; fill: none; }
+.dids .blocked { stroke: #b5651d; stroke-width: 3.5; stroke-dasharray: 4 6; fill: none; }
+.dids .lbl { font-size: 25px; font-weight: 600; }
+.dids .lbl-cash { fill: $iu-crimson; }
+.dids .lbl-lic { fill: $iu-gray; }
+.dids .lbl-blocked { fill: #b5651d; }
+.dids .badge circle { fill: $iu-crimson; }
+.dids .badge text { fill: #fff; font-weight: 700; font-size: 22px; text-anchor: middle; dominant-baseline: central; }
+.dids .note rect { fill: #fff; stroke: $iu-crimson; stroke-width: 2.5; stroke-dasharray: 6 5; }
+.dids .note text { font-size: 23px; }
+.dids .haven rect { fill: #f8e0e0; stroke: $iu-crimson; stroke-width: 5; }
+
+// ---- Day 20 (2026-11): framed figures ----
+// A light card around imported or dense figures so they don't float on the slide.
+// Use: ![](img/...){.fig .fig-frame height="..."}
+.reveal img.fig-frame {
+  border: 2px solid #d6d3d4; border-top: 6px solid $iu-crimson; border-radius: 8px;
+  padding: 12px 16px; background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}

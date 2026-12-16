@@ -10,7 +10,7 @@ toc: true
 **Meeting time:** Mondays & Wednesdays, 9:35–10:50 AM
 **Location:** GISB 1112
 **Term:** Aug 24 – Dec 9, 2026
-**Office hours:** M/W 2-3:30 PM (GISB 1013), and by appointment
+**Office hours:** M/W 8:30–9:30 AM & 2:15–3:30 PM (GISB 1013), and by appointment
 :::
 
 *This syllabus is a living document. The schedule and assigned readings are subject to change; the most current version always lives on this site.*
@@ -21,7 +21,7 @@ toc: true
 
 What does it mean to be a global corporation in the 21st century? What dilemmas do business leaders face operating in countries with varying political, cultural, technological, and environmental landscapes? Who holds power in the global economy and how does this affect corporate behavior? How can communities harness the positive aspects of global business while managing the social, environmental, and security risks they generate?
 
-In this course you will analyze the opportunities and challenges multinational companies generate using real cases from global companies including Nike, ExxonMobil, Siemens, Apple, Patagonia, LeapFive, H&M, and TikTok. Individually and in teams, you will use political, economic, historical, and cultural knowledge to critically analyze, debate, and solve real-world problems business, political, and community leaders face — building skills in risk analysis, ethical reasoning, and cultural competence.
+In this course you will analyze the opportunities and challenges multinational companies generate using real cases from global companies including Nike, ExxonMobil, Siemens, Philip Morris, Apple, Patagonia, H&M, TikTok, and Fuyao (*American Factory*). Individually and in teams, you will use political, economic, historical, and cultural knowledge to critically analyze, debate, and solve real-world problems business, political, and community leaders face — building skills in risk analysis, ethical reasoning, and cultural competence.
 
 ## Aims & outcomes
 
@@ -32,9 +32,18 @@ By the end of this course you will be able to describe, explain, and propose sol
 - Critically assess the political, institutional, and cultural roots of an MNE's operational challenges.
 - Evaluate MNEs' environmental, social, and governance impact on the communities where they operate.
 - Assess when "responsible business conduct" policies such as CSR work — and how political and economic structures can undermine them.
-- Identify the national-security concerns MNEs generate, the tools states use to mitigate them, and the tradeoffs involved.
+- Identify the national-security and economic-statecraft tools states use to manage MNE activity — tariffs, investment screening, export controls — and assess the tradeoffs involved.
 
 You will develop transferable analytic skills as you **assess** the concrete problems MNEs create through varied evidence, **diagnose** their root causes, and **propose** solutions. These aims fulfill International Studies Department Learning Outcomes in Global Knowledge, Global Skills, and Global Thinking.
+
+## IU General Education: Social & Historical Studies
+
+This course fulfills the IU General Education **Social and Historical Studies** requirement. Through the readings, case discussions, and written analyses described above, you will practice the following Social and Historical Studies learning outcomes:
+
+- **SH2** — Students demonstrate the ability to think critically and creatively.
+- **SH3** — Students demonstrate skills of inquiry and analysis.
+- **SH4** — Students demonstrate quantitative and/or qualitative literacy through theory and methodology.
+- **SH5** — Students demonstrate intercultural and/or civic knowledge.
 
 ## How this course works
 
@@ -49,6 +58,8 @@ Reading discussion, lecture, and concepts. We build the week's ideas and set up 
 ### {{< fa pen-to-square >}} Wednesdays — in-class group case write-ups
 You work with your team during class to analyze the week's case and produce a written deliverable, **turned in before the end of the period.** Reading the prompt, discussing, drafting, and submitting all happen in the room that day — there's no take-home component and nothing is due the following Monday. Because this work happens in class, **attendance on Wednesdays is essential.**
 :::
+
+Monday's readings are scholarly articles, and reading them well is a skill that this course will help you to develop. [How to Read Scholarly Work](guides/reading-scholarly-work.qmd) sets out a method for approaching this kind of reading. You should consult that document throughout the semester to aid you in your class preparation.
 
 ---
 
@@ -88,7 +99,7 @@ Grades are necessary but imperfect assessments of achievement at a moment in tim
 
 ### Intellectual diversity
 
-This course examines the intersection of politics, policy, and global business, with materials presenting a variety of arguments about the normative and economic value of global business. Connections to current and historical events will come up; analyzing connections among ideas and events is a core liberal-arts skill. The course is designed for thoughtful, reasoned debate. Four rules help:
+This course examines the intersection of politics, policy, and global business, with materials presenting a variety of arguments about the normative and economic value of global business. Connections to current and historical events will arise; analyzing connections among ideas and events is a core liberal-arts skill. The course is designed for thoughtful, reasoned debate. Four rules help:
 
 1. Frame disagreements as debates rather than conflicts.
 2. Argue as if you are right, but listen as if you are wrong.
@@ -97,7 +108,11 @@ This course examines the intersection of politics, policy, and global business, 
 
 ### Generative AI policy
 
-The central writing in this course — the group case write-ups — is completed **in class, by hand or on a shared document, during our Wednesday meetings, and turned in before class ends.** There is no take-home draft or revision stage, by design: keeping the entire write-up inside the class period is how this course limits generative AI use. You may not use generative AI tools to produce this work; the value is in the analytic effort you and your teammates do together in the room. For exam preparation and reading, likewise develop your own ability to read critically and reason without outsourcing that thinking. If you're ever unsure whether a particular use of an AI tool is permitted, ask first. Unpermitted use, or use without appropriate attribution, violates the IU Code of Student Rights, Responsibilities, and Conduct.
+The central writing in this course — the group case write-ups — is completed **in class, by hand, on the packet I hand out, during our Wednesday meetings, and turned in before class ends.** Laptops, phones, and generative AI tools are not used for this work — see the device policy below for exactly how this is enforced. There is no take-home draft or revision stage, by design. In order to ensure that all thinking and writing regarding the case analysis is your own, these exercises must be completed in a proctored setting and you must not receive the questions beforehand. If you're ever unsure whether a particular use of an AI tool is permitted, ask first. Unpermitted use, or use without appropriate attribution, violates the IU Code of Student Rights, Responsibilities, and Conduct.
+
+### Device policy — Case Analysis days
+
+On Wednesdays, when you are working in teams to develop your case analysis, phones and laptops are closed and put away — bring physical copies of the reading and your notes instead. You may use a tablet to view your notes, and only your notes (one app, nothing else running). If I see you using it for anything else, I'll ask you to put it away; if I have to ask twice, you'll be asked to leave for the rest of class and forfeit your own credit for that day's analytic exercise — this doesn't affect your team's submission or grade, just your own.
 
 ### Accommodations for religious observances
 
@@ -139,5 +154,5 @@ IU prohibits sexual misconduct and discrimination. I am required to report discl
 
 ## Required texts
 
-You are required to purchase a **Harvard Business Publishing course pack.** The purchase link and price will be posted on this site and Canvas before the term begins. Readings in the pack are marked **©** in the [schedule](schedule.qmd); all others are on Canvas or linked directly. Let me know as soon as possible if you need financial assistance.
+You are required to purchase a **Harvard Business Publishing course pack.** Purchase [here](https://hbsp.harvard.edu/import/1439484); the cost is $54.05. Readings in the pack are marked **©** in the [schedule](schedule.qmd); all others are on Canvas or linked directly. Let me know as soon as possible if you need financial assistance. 
 

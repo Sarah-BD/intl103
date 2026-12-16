@@ -1,6 +1,6 @@
 ---
-title: "Day 29 — Last day — wrap-up"
-subtitle: "Wednesday, Dec 9 · Flex"
+title: "Day 29 — Final exam, day 2"
+subtitle: "Wednesday, Dec 9 · Last day of class"
 date: "2026-12-09"
 date-format: long
 toc: false
@@ -8,6 +8,9 @@ toc: false
 
 ::: {.info-box}
 ### Today
-Last day — wrap-up.
+Finish the **cumulative final exam** in class during our regular meeting time. If you wrote your essay on Monday, you complete the rest of the exam today. If you used Monday to prepare, you complete the **entire exam, essay included,** today. This is the last day of class — there is no registrar exam slot for this course during finals week.
 :::
 
+## What it covers
+
+Concepts, cases, and discussions from across all four modules. Review materials are posted on Canvas; bring questions to office hours or to the wrap-up and review session on Day 27 (Dec 2).

@@ -1,6 +1,6 @@
 ---
-title: "Day 27 — The Uyghur Forced Labor Prevention Act"
-subtitle: "Wednesday, Dec 2 · In-class case"
+title: "Day 27 — Course wrap-up & final exam review"
+subtitle: "Wednesday, Dec 2 · Wrap-up & review"
 date: "2026-12-02"
 date-format: long
 toc: false
@@ -8,15 +8,21 @@ toc: false
 
 ::: {.info-box}
 ### Today
-In-class group case write-up. Come having done the reading.
+Course synthesis and review for the final exam. No new reading.
 :::
 
-## Materials for today
+## The final exam
 
-- Friedman & Lane 2022, *The Uyghur Forced Labor Prevention Act* © (HBS)
+The final exam runs across our last two meetings:
 
-**Overview.** The UFLPA creates a rebuttable presumption that goods manufactured wholly or in part in China's Xinjiang region involve forced labor, effectively barring their import into the U.S. unless a company can prove otherwise — a much more aggressive enforcement posture than prior withhold-release-order practice. The case sits at the close of the semester's geoeconomics module, alongside CFIUS/TikTok, as an example of public power reaching deep into supply chains for reasons that mix human-rights concern with strategic competition.
+- **Monday, Dec 7 (Day 28):** write the exam's essay in class — or, if you aren't ready to write yet, use the session to prepare for it.
+- **Wednesday, Dec 9 (Day 29):** finish the exam. If you used Monday to prepare, you complete the entire exam, essay included, on Wednesday.
 
-## In class
+Bring your questions about the exam to today's session.
 
-Working in your team, you'll apply the course's **assess → diagnose → propose** framework to this case and produce one written response per team. The specific discussion questions are distributed at the start of class.
+## Slides
+
+[{{< fa expand >}} Open slides in a new tab](../slides/day28-conclusion.html){target="_blank"}
+
+<iframe src="../slides/day28-conclusion.html" width="100%" height="600" style="border:1px solid #ccc;">
+</iframe>

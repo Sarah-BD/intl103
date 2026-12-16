@@ -25,99 +25,458 @@ format:
 
 ## Today's Plan
 
-::: {.callout-important icon=false title="Today's Big Question"}
+::: {.callout-important .bq-lg icon=false title="Today's Big Question"}
 **Most corporate tax avoidance is perfectly legal. So why is it a problem — and can governments cooperate to stop a race to the bottom?**
 :::
 
 <table class="plan-table">
 <thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
 <tbody>
-<tr><td class="sec">1 · The shift</td><td>From double taxation to double *non*-taxation</td></tr>
-<tr><td class="sec">2 · The mechanics</td><td>BEPS, tax havens, and the Double Irish</td></tr>
-<tr><td class="sec">3 · Why it matters</td><td>Who bears the cost when MNEs don't pay</td></tr>
-<tr><td class="sec">4 · Solutions</td><td>Unitary taxation and the global minimum tax</td></tr>
+<tr><td class="sec">1 &middot; From investment rules to tax rules</td><td>The century-old rules of international taxation, and why globalization broke them</td></tr>
+<tr><td class="sec">2 &middot; How profit shifting works</td><td>Where profits are booked, how firms move them, and a walk through the Double Irish Dutch Sandwich</td></tr>
+<tr><td class="sec">3 &middot; Why governments cut taxes</td><td>Tax competition as a prisoner's dilemma &mdash; we solve the game together</td></tr>
+<tr><td class="sec">4 &middot; BEPS and the global minimum tax</td><td>How the 15% minimum tax works, and what has happened to it since 2024</td></tr>
 </tbody>
 </table>
 
-# From double to double-non {background-color="#990000"}
 
-## Two eras of the problem
+# From investment rules to tax rules {background-color="#990000"}
 
-::: {.columns}
-::: {.column width="54%"}
-- The old worry was **double taxation** — income taxed twice
-- Today's worry is **double *non*-taxation** — profit taxed nowhere
-- Tax is most effective when **automatically withheld**; that's why wage earners can't dodge it as easily as mobile capital can
-:::
-::: {.column width="46%"}
-![](img/day14/s02_1.png){fig-alt="Double taxation diagram" width="100%"}
-:::
-:::
+## Two treaty webs
 
-## The size of the problem
+::: {.d10-fill}
 
-::: {.columns}
-::: {.column width="52%"}
-- Estimated **$500–600 billion/year** in corporate tax losses
-- **Mostly legal:** the arms-length, separate-entity system enables **Base Erosion and Profit Shifting (BEPS)** through transfer pricing
-:::
-::: {.column width="48%"}
-![](img/day14/s04_1.jpg){fig-alt="The scale of corporate tax avoidance" width="100%"}
-:::
+::: {style="display:flex; flex-direction:row; align-items:center; justify-content:center; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+<div class="d10-colhead">Bilateral investment treaties</div>
+![](img/day14/bits-1959-2014.png){.fig height="370px" fig-alt="Bilateral investment treaties signed per year and cumulatively, 1959-2014: roughly 2,900 signed by 2014"}
 :::
 
-# The mechanics {background-color="#990000"}
+::: {style="flex:1; text-align:center;"}
+<div class="d10-colhead">Bilateral tax treaties</div>
+![](img/day14/s02_1.png){.fig height="370px" fig-alt="Cumulative number of bilateral tax treaties signed worldwide, rising from near zero in the 1950s to almost 3,000 by 2012"}
+:::
 
-## Tax havens facilitate BEPS
+:::
 
-- **Tax haven:** low/no corporate tax, easy incorporation, limited public disclosure
-- No single list or definition — many are small island nations; within the U.S., **Delaware** often plays a similar role
+::: {.fragment}
+Same architecture: **bilateral**, written by **capital exporters**, protecting **investors** from host states &mdash; against expropriation (BITs) or double taxation (tax treaties).
+:::
 
-## Race to the bottom
+::: {.fragment}
+The draft UN Code (1986, never adopted) already asked firms not to set internal prices "to shift the tax base." **What happens when the problem is double *non*-taxation?**
 
-![](img/day14/s06_1.png){fig-alt="Declining corporate tax rates — a race to the bottom" width="64%"}
+[Sources: Day 10 (BITs); Arel-Bundock (2017), Fig. 1; Jones &amp; Rahmani (2025), Exhibit 2]{.cite}
+:::
+:::
 
-Capital mobility makes **tax competition** consequential: each country has an incentive to undercut the others.
+## The three pillars of international taxation
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 46%; text-align:center;"}
+![](img/day14/zucman-fig1-foreign-share.png){.fig height="430px" fig-alt="Zucman Figure 1: share of profits made abroad in US corporate profits, about 4 percent in the 1930s-1960s, rising to about 33 percent in 2010-13"}
+
+[Source: Zucman (2014), Fig. 1]{.cite}
+
+::: {.fragment fragment-index=4}
+For half a century, foreign profits were ~5% of U.S. corporate profits &mdash; the 1920s rules barely mattered. Today they are about **one-third**.
+:::
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="info-card info-card-lg"><strong>1920s, League of Nations:</strong> four economists are asked how to avoid <em>double taxation</em>.</div>
+<div class="info-card info-card-lg fragment" data-fragment-index="1"><strong>1 &middot; Source-based taxation.</strong> Profit is taxed where it is earned: Brazil taxes "Coffee Rio."<br/><em>Loophole: make profit appear to be earned where taxes are zero.</em></div>
+<div class="info-card info-card-lg fragment" data-fragment-index="2"><strong>2 &middot; Arm's-length pricing.</strong> Affiliates price trades with each other as if they were unrelated firms.<br/><em>Loophole: transfer mispricing &mdash; and many internal assets have no market price.</em></div>
+<div class="info-card info-card-lg fragment" data-fragment-index="3"><strong>3 &middot; Bilateral, not multilateral.</strong> Thousands of treaties; trade has had the GATT since 1947, tax has no equivalent.<br/><em>Loophole: treaty shopping across inconsistent rules.</em></div>
+</div>
+:::
+
+:::
+
+
+# How profit shifting works {background-color="#990000"}
+
+## Where U.S. firms book their foreign profits
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:1; text-align:center;"}
+::: {.r-stack}
+![](img/day14/zucman-fig2-haven-share-foreign.png){.fig height="600px" fig-alt="Zucman Figure 2: share of tax havens in US corporate profits made abroad, 1982-2013, rising from about 20 percent to over 50 percent; the Netherlands, Luxembourg, Bermuda and other Caribbean, Switzerland, Singapore and Ireland"}
+
+![](img/day14/zucman-fig3-haven-share-total.png){.fig .fragment fragment-index=2 height="600px" style="background:#fff;" fig-alt="Zucman Figure 3: share of tax havens in total US corporate profits, rising from about 2 percent in 1984 to about 18 percent in 2013"}
+:::
+
+[Source: Zucman (2014), Figs. 2&ndash;3]{.cite}
+:::
+
+::: {.d10-lg style="flex:0 0 33%;"}
+- **55%** of U.S. firms' foreign profits (~$650B, 2013) are booked in six places: the Netherlands, Bermuda, Luxembourg, Ireland, Singapore, Switzerland
+
+::: {.fragment fragment-index=1}
+- Taxes paid there: about **3%** (BEA data; Microsoft's 2014 10-K implies at most 3.1%)
+:::
+
+::: {.fragment fragment-index=2}
+- Havens now hold **~18% of *all* U.S. corporate profits** &mdash; a tenfold rise since the 1980s
+:::
+:::
+
+:::
+
+## How do you move profit on paper?
+
+::: {.d10-fill style="font-size:1.08em;"}
+
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+<div class="info-card info-card-lg"><strong>Treaty shopping</strong><br/>Locate affiliates to exploit inconsistencies across thousands of bilateral treaties.</div>
+<div class="info-card info-card-lg fragment"><strong>Transfer mispricing</strong><br/>"Coffee Rio" overcharges its U.S. parent so profit appears in Brazil (25%), not the U.S. (35%). U.S. firms export to low-tax affiliates at low prices and import from them at high prices (Clausing 2003).</div>
+<div class="info-card info-card-lg fragment"><strong>Intangibles with no market price</strong><br/>What were Google's algorithms worth in 2003, before its IPO? Patents, logos, and code are rarely sold between unrelated firms, so there is no arm's-length price to check against.</div>
+<div class="info-card info-card-lg fragment"><strong>Intragroup loans</strong><br/>A low-tax affiliate lends to a high-tax affiliate; interest payments are deducted where taxes are high and booked where they are low.</div>
+</div>
+
+::: {.fragment}
+Almost all of this is **tax avoidance** (legal), not **tax evasion** (illegal). It is also costly: General Electric's tax department employed close to **1,000 people**.
+
+[Source: Zucman (2014), pp. 124&ndash;127]{.cite}
+:::
+:::
 
 ## The Double Irish Dutch Sandwich
 
-A classic structure: the **corporate parent** books licensing revenue in a low-tax Irish entity, routes payments through a **Dutch** conduit to exploit tax treaties, and sells into Europe/MENA from there — leaving very little taxable profit anywhere.
+::: {style="display:flex; flex-direction:row; align-items:center; gap:1.5rem; min-height:700px;"}
 
-# Why it matters {background-color="#990000"}
-
-## Why tax avoidance is a problem
-
-::: {.columns}
-::: {.column width="54%"}
-- **Premise:** taxes pay for public goods — infrastructure, security, a healthy and educated workforce
-- It shifts the burden: **labor vs. capital**, and **MNEs vs. small business**
+::: {style="flex:0 0 68%;"}
+<svg class="dids" viewBox="0 0 1000 705" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Google's Double Irish Dutch Sandwich structure: Google Inc. in the U.S. transfers IP to Google Ireland Holdings (managed in Bermuda), which licenses it through a Dutch B.V. to Google Ireland Ltd.; royalties flow back from Ireland Ltd. through the Netherlands to Holdings, avoiding Irish withholding tax.">
+<defs>
+<marker id="ah-cash" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#990000"/></marker>
+<marker id="ah-lic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#535054"/></marker>
+<marker id="ah-blk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker>
+</defs>
+<g class="node"><rect x="5" y="160" width="380" height="122" rx="10"/><text class="nm" x="195" y="202" text-anchor="middle">Google Inc.</text><text class="sub" x="195" y="234" text-anchor="middle">United States &#183; R&amp;D</text><text class="rate" x="195" y="266" text-anchor="middle">U.S. rate: 35%</text></g>
+<g class="node"><rect x="615" y="160" width="380" height="122" rx="10"/><text class="nm" x="805" y="202" text-anchor="middle">Google Ireland Ltd.</text><text class="sub" x="805" y="234" text-anchor="middle">Ireland &#183; sales and staff</text><text class="rate" x="805" y="266" text-anchor="middle">Irish rate: 12.5%</text></g>
+<g class="node"><rect x="5" y="545" width="380" height="132" rx="10"/><text class="nm" x="195" y="588" text-anchor="middle">Google Ireland Holdings</text><text class="sub" x="195" y="622" text-anchor="middle">Irish firm, "managed" in Bermuda</text><text class="rate" x="195" y="656" text-anchor="middle">Bermuda rate: 0%</text></g>
+<g class="node"><rect x="615" y="545" width="380" height="132" rx="10"/><text class="nm" x="805" y="588" text-anchor="middle">Google B.V.</text><text class="sub" x="805" y="622" text-anchor="middle">Netherlands &#183; shell, no staff</text><text class="rate" x="805" y="656" text-anchor="middle">Dutch conduit</text></g>
+<g class="fragment" data-fragment-index="3"><g class="node"><rect x="615" y="5" width="380" height="86" rx="10"/><text class="nm" x="805" y="42" text-anchor="middle">EMEA advertisers</text><text class="sub" x="805" y="74" text-anchor="middle">Europe, Middle East &amp; Africa</text></g>
+<line class="cash" x1="805" y1="93" x2="805" y2="152" marker-end="url(#ah-cash)"/><text class="lbl lbl-cash" x="822" y="132">revenue</text>
+<g class="badge"><circle cx="770" cy="123" r="18"/><text x="770" y="123">3</text></g></g>
+<g class="fragment" data-fragment-index="1"><line class="lic" x1="195" y1="284" x2="195" y2="537" marker-end="url(#ah-lic)"/><text class="lbl lbl-lic" x="178" y="390" text-anchor="end">IP rights</text><text class="lbl lbl-lic" x="178" y="420" text-anchor="end">sold cheaply</text><text class="lbl lbl-lic" x="178" y="450" text-anchor="end">(2003)</text>
+<g class="badge"><circle cx="195" cy="335" r="18"/><text x="195" y="335">1</text></g></g>
+<g class="fragment" data-fragment-index="2"><line class="lic" x1="387" y1="578" x2="607" y2="578" marker-end="url(#ah-lic)"/><text class="lbl lbl-lic" x="497" y="565" text-anchor="middle">license</text>
+<line class="lic" x1="700" y1="543" x2="700" y2="290" marker-end="url(#ah-lic)"/><text class="lbl lbl-lic" x="686" y="505" text-anchor="end">sublicense</text>
+<g class="badge"><circle cx="700" cy="455" r="18"/><text x="700" y="455">2</text></g></g>
+<g class="fragment" data-fragment-index="4"><line class="cash" x1="905" y1="284" x2="905" y2="537" marker-end="url(#ah-cash)"/><text class="lbl lbl-cash" x="890" y="385" text-anchor="end">royalties,</text><text class="lbl lbl-cash" x="890" y="415" text-anchor="end">0% tax</text><text class="lbl lbl-cash" x="890" y="445" text-anchor="end">(within EU)</text>
+<g class="badge"><circle cx="905" cy="335" r="18"/><text x="905" y="335">4</text></g></g>
+<g class="fragment" data-fragment-index="5"><line class="blocked" x1="612" y1="286" x2="393" y2="540" marker-end="url(#ah-blk)"/><text class="lbl lbl-blocked" x="440" y="320" text-anchor="middle">direct route:</text><text class="lbl lbl-blocked" x="440" y="350" text-anchor="middle">20% withholding</text>
+<line class="cash" x1="613" y1="645" x2="393" y2="645" marker-end="url(#ah-cash)"/><text class="lbl lbl-cash" x="503" y="632" text-anchor="middle">royalties, 0%</text>
+<g class="badge"><circle cx="503" cy="680" r="18"/><text x="503" y="680">5</text></g></g>
+<g class="fragment" data-fragment-index="6"><g class="note"><rect x="5" y="5" width="590" height="140" rx="8"/><text x="52" y="40">U.S. "check the box": the IRS treats Ireland</text><text x="52" y="70">Ltd. and B.V. as branches of Holdings, so U.S.</text><text x="52" y="100">anti-avoidance rules never apply. U.S. tax is</text><text x="52" y="130">due only if profits come home.</text></g>
+<g class="badge"><circle cx="28" cy="36" r="18"/><text x="28" y="36">6</text></g></g>
+<g class="fragment" data-fragment-index="7"><rect x="-1" y="538" width="392" height="146" rx="14" fill="none" stroke="#990000" stroke-width="8"/></g>
+</svg>
 :::
-::: {.column width="46%"}
-![](img/day14/s08_1.png){fig-alt="Distributional effects of tax avoidance" width="100%"}
+
+::: {style="flex:1;"}
+::: {.r-stack}
+<div class="step-card fragment fade-out" data-fragment-index="1">Google earns most of its non-U.S. profit selling advertising in Europe. Follow the money: where does that profit end up being taxed?</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="1"><span class="step-num">1</span>Google Inc. transfers its search and ad technology to <strong>Google Ireland Holdings</strong> in 2003, months before its IPO, at what turned out to be a low price. Holdings shares R&amp;D costs; all licensing income is booked here.</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="2"><span class="step-num">2</span>Holdings licenses the technology to a Dutch shell, <strong>Google B.V.</strong>, which sublicenses it to <strong>Google Ireland Ltd.</strong> &mdash; to use Dutch tax treaties.</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="3"><span class="step-num">3</span>Ireland Ltd. sells advertising across Europe, the Middle East, and Africa; Google France pays Ireland for the right to use the technology. Profits are now taxable in <strong>Ireland at 12.5%</strong>.</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="4"><span class="step-num">4</span>Ireland Ltd. pays <strong>royalties</strong> to the Dutch B.V. Royalties are deductible, so Irish taxable profit nearly vanishes. No withholding tax applies to payments within the EU.</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="5"><span class="step-num">5</span>The B.V. passes the royalties to Holdings. The Netherlands levies no withholding tax &mdash; to the Dutch, Holdings is Irish. Paying Bermuda directly would have triggered <strong>Irish withholding tax</strong>: hence the Dutch "sandwich."</div>
+<div class="step-card fragment fade-in-then-out" data-fragment-index="6"><span class="step-num">6</span>U.S. "controlled foreign corporation" rules should tax these royalties at once. One form (IRS 8832) makes Ireland Ltd. and the B.V. disappear for U.S. purposes; U.S. tax (35%) is owed only if profits are <strong>repatriated</strong>.</div>
+<div class="step-card step-card-final fragment" data-fragment-index="7"><strong>Result: "stateless income."</strong> Google's effective tax rate on foreign profits: <strong>2&ndash;8%</strong>. In 2017 alone, &euro;19.9 billion passed through the Dutch B.V. to Bermuda.</div>
+:::
+
+[Sources: Zucman (2014), pp. 124&ndash;126; diagram adapted from Arel-Bundock (2017), Fig. 3; Dutch filings via CNBC (2019)]{.cite}
+:::
+
+:::
+
+## Stateless income
+
+::: {.d10-fill style="font-size:1.1em;"}
+
+<table class="d10-table">
+<thead><tr><th>Tax authority</th><th>What it sees</th></tr></thead>
+<tbody>
+<tr><td>United States (IRS)</td><td>Ireland Ltd. and the B.V. do not exist; Holdings is an Irish company. No U.S. tax until profits are repatriated.</td></tr>
+<tr class="fragment"><td>Ireland</td><td>Holdings is Bermudian ("mind and management" in Bermuda), so it is not taxable in Ireland. Ireland Ltd.'s royalties are deductible.</td></tr>
+<tr class="fragment"><td>Netherlands</td><td>Holdings is Irish, so royalties pass on to it without withholding tax.</td></tr>
+<tr class="fragment"><td>France, Germany&hellip;</td><td>Google sells there, but its profit appears in Ireland.</td></tr>
+</tbody>
+</table>
+
+::: {.fragment}
+<div class="big-quote big-quote-sm">"Playing tax treaties against each other&hellip; Google thus generates stateless income, nowhere taxed in the year it is generated."<span class="attrib">Zucman (2014), p. 126</span></div>
+:::
+
+::: {.fragment}
+Ireland decided in **2014** to phase out the Double Irish; Google ended it at the close of **2019**. The structure was legal throughout.
+
+[Sources: Zucman (2014); CNBC, "Google to end 'Double Irish, Dutch sandwich' tax scheme" (Dec. 31, 2019)]{.cite}
 :::
 :::
 
-# Solutions {background-color="#990000"}
+## Who pays?
 
-## Potential solutions
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
 
-- Shift from **arms-length/separate-entity** to a **unitary tax with formulary apportionment** (and the worldwide-vs-territorial debate)
-- The **OECD global minimum tax (15%)** aims to turn tax competition from a **prisoner's dilemma** into a **stag hunt** — but only if enforcement is *incentive-compatible* so governments don't cheat by undercutting
+::: {style="flex:0 0 52%; text-align:center;"}
+![](img/day14/zucman-fig5-effective-rate.png){.fig height="560px" fig-alt="Zucman Figure 5: nominal US federal corporate rate falls from about 51 percent in the 1950s to 35 percent; effective rates paid to US and foreign governments fall from about 46 percent to about 19 percent; effective rate paid to the US government falls to about 15 percent"}
 
-## Where it stands now (2026)
+[Source: Zucman (2014), Fig. 5]{.cite}
+:::
 
-- The **OECD/G20 Pillar Two 15% minimum tax** entered into force across many jurisdictions in 2024–25 (with a shifting U.S. posture)
-- In **September 2024**, the **EU Court of Justice** ruled against Apple and Ireland — Apple owed roughly **€13 billion** in back taxes (the reverse of the earlier General Court decision)
+::: {.d10-lg style="flex:1;"}
+- 1998&ndash;2013: the effective tax rate of U.S. firms fell from **30% to 20%** &mdash; about **$200B** a year; at least **two-thirds** of the decline is profit shifting
+
+::: {.fragment}
+- Worldwide, corporate tax losses are estimated at **$500&ndash;600B a year** (UNU-WIDER)
+:::
+
+::: {.fragment}
+- Winners: **shareholders**, and equity ownership is highly concentrated
+- Losers: governments that fund public goods, and those who make up the difference &mdash; **labor relative to capital**, **small firms relative to MNEs**
+:::
+:::
+
+:::
+
+
+# Why governments cut taxes {background-color="#990000"}
+
+## A race to the bottom
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 60%; text-align:center;"}
+![](img/day14/s06_1.png){.fig height="560px" fig-alt="Statutory corporate tax rates 1981-2020 for France, Germany, Ireland, Japan, UK, US and the OECD average, all declining; OECD average falls from about 42 percent to about 21 percent; Ireland falls to 12.5 percent"}
+
+[Source: OECD, via Reuters]{.cite}
+:::
+
+::: {.d10-lg style="flex:1;"}
+OECD average statutory rate: **~42% &rarr; ~21%** in four decades. Ireland: **12.5%** from 2003.
+
+::: {.fragment}
+**The puzzle:** profit shifting costs governments revenue. Why, then, do governments keep **lowering their own rates** &mdash; and offering individual firms special deals?
+:::
+:::
+
+:::
+
+::: {.notes}
+Part of the decline in corporate tax rates may be efficient (perhaps corporations were taxed too highly previously), but the decline likely overshoots the optimal tax rate.
+:::
+
+## The tax-competition game
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 60%;"}
+<table class="pd-table">
+<thead><tr><th class="pd-corner">Payoffs: (<span class="pa">A</span>, <span class="pb">B</span>)</th><th>B holds its rate (25%)</th><th>B cuts its rate (12.5%)</th></tr></thead>
+<tbody>
+<tr><td class="pd-row">A holds its rate (25%)</td>
+<td class="fragment" data-fragment-index="1">(<span class="pa">3</span>, <span class="pb">3</span>)<span class="pd-gloss">Revenue protected; investment stays put</span></td>
+<td class="fragment" data-fragment-index="2">(<span class="pa">1</span>, <span class="pb">4</span>)<span class="pd-gloss">B draws profit and investment away from A</span></td></tr>
+<tr><td class="pd-row">A cuts its rate (12.5%)</td>
+<td class="fragment" data-fragment-index="2">(<span class="pa">4</span>, <span class="pb">1</span>)<span class="pd-gloss">A draws profit and investment away from B</span></td>
+<td class="fragment" data-fragment-index="3">(<span class="pa">2</span>, <span class="pb">2</span>)<span class="pd-gloss">No one gains investment; both lose revenue</span></td></tr>
+</tbody>
+</table>
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="info-card info-card-lg"><strong>Players:</strong> two governments, A and B, competing for mobile profit and investment.</div>
+<div class="info-card info-card-lg"><strong>Strategies:</strong> hold the corporate rate, or cut it.</div>
+<div class="info-card info-card-lg"><strong>Payoffs:</strong> each government's ranking of outcomes, 4 = best, 1 = worst. A's payoff is listed first.</div>
+</div>
+
+::: {.fragment fragment-index=4}
+**Your turn:** what should A do? What should B do? Where do they end up?
+:::
+:::
+
+:::
+
+## Solving the game
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:600px;"}
+
+::: {style="flex:0 0 55%;"}
+<table class="pd-table">
+<thead><tr><th class="pd-corner">Payoffs: (<span class="pa">A</span>, <span class="pb">B</span>)</th><th>B holds</th><th>B cuts</th></tr></thead>
+<tbody>
+<tr><td class="pd-row">A holds</td>
+<td class="fragment po-mark" data-fragment-index="6">(<span class="pa">3</span>, <span class="pb">3</span>)</td>
+<td>(<span class="pa">1</span>, <span class="pb fragment br-mark" data-fragment-index="3">4</span>)</td></tr>
+<tr><td class="pd-row">A cuts</td>
+<td>(<span class="pa fragment br-mark" data-fragment-index="1">4</span>, <span class="pb">1</span>)</td>
+<td class="fragment eq-mark" data-fragment-index="5">(<span class="pa fragment br-mark" data-fragment-index="2">2</span>, <span class="pb fragment br-mark" data-fragment-index="4">2</span>)</td></tr>
+</tbody>
+</table>
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="step-card fragment" data-fragment-index="1"><strong>If B holds,</strong> A gets 3 by holding and 4 by cutting &rarr; <strong>cut</strong>.</div>
+<div class="step-card fragment" data-fragment-index="2"><strong>If B cuts,</strong> A gets 1 by holding and 2 by cutting &rarr; <strong>cut</strong>. Cutting is A's <strong>dominant strategy</strong>: best whatever B does.</div>
+<div class="step-card fragment" data-fragment-index="4">B faces the same choice: cutting is dominant for B too.</div>
+<div class="step-card fragment" data-fragment-index="5"><strong>Nash equilibrium:</strong> (Cut, Cut) = (2, 2). Neither government gains by switching alone.</div>
+<div class="step-card step-card-final fragment" data-fragment-index="6">Both prefer (Hold, Hold) = (3, 3). The equilibrium is <strong>Pareto-inferior</strong>: a <strong>prisoner's dilemma</strong>.</div>
+</div>
+:::
+
+:::
+
+::: {.fragment fragment-index=7 style="font-size:1.05em;"}
+Even if A and B **promise** to hold their rates, each gains by **cheating** on the promise. Without enforcement, an agreement is cheap talk.
+:::
+
+## Getting out of the dilemma
+
+::: {.d10-fill}
+
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+<div class="info-card info-card-lg"><strong>Change the payoffs of cheating</strong><br/>Sanction the defector. FATCA (2010) threatened a 30% withholding tax on U.S.-source income; Swiss, Singaporean, and Luxembourg banks agreed to report U.S. accounts.</div>
+<div class="info-card info-card-lg fragment"><strong>Let a large state act alone</strong><br/>Zucman: the U.S. could reform its corporate tax with "little to no international cooperation" &mdash; or, with the EU, impose tariffs on havens that refuse to cooperate.</div>
+<div class="info-card info-card-lg fragment"><strong>Bring everyone in</strong><br/>A multilateral rule binds all players at once, rather than through thousands of bilateral bargains.</div>
+<div class="info-card info-card-lg fragment"><strong>Beware the holdouts</strong><br/>"The more havens agree to cooperate, the bigger the incentives for the remaining ones not to do so." When Switzerland shares data with France, French evaders move to Hong Kong.</div>
+</div>
+
+::: {.fragment}
+Which of these does the OECD's global minimum tax use?
+
+[Source: Zucman (2014), pp. 136, 142&ndash;145]{.cite}
+:::
+:::
+
+
+# BEPS and the global minimum tax {background-color="#990000"}
+
+## From BEPS to a global minimum tax
+
+::: {.d10-fill}
+
+<div class="tl">
+<div class="tl-item tl-reform fragment"><div class="tl-year">2013&ndash;15</div><div class="tl-mark"></div><div class="tl-card"><strong>BEPS</strong> (base erosion and profit shifting) <strong>Action Plan.</strong> 15 actions, incl. country-by-country reporting and anti-treaty-shopping rules.</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">2016</div><div class="tl-mark"></div><div class="tl-card"><strong>Inclusive Framework.</strong> Non-OECD countries join as equals; now about 147 members.</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">Oct 2021</div><div class="tl-mark"></div><div class="tl-card"><strong>Two-pillar deal</strong> (136 jurisdictions). Pillar One: taxing rights for market countries. Pillar Two: a <strong>15% minimum tax</strong>.</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">2024</div><div class="tl-mark"></div><div class="tl-card"><strong>Pillar Two takes effect</strong> in the EU, UK, Japan, Korea, and others. Pillar One stalls.</div></div>
+<div class="tl-item tl-exp fragment"><div class="tl-year">2025</div><div class="tl-mark"></div><div class="tl-card"><strong>The U.S. exits</strong> (Jan.). After threats of retaliatory taxes, the G7 accepts a "side-by-side" system (June).</div></div>
+<div class="tl-item tl-warn fragment"><div class="tl-year">Jan 2026</div><div class="tl-mark"></div><div class="tl-card"><strong>Side-by-side package.</strong> U.S.-parented groups exempted from key Pillar Two rules.</div></div>
+</div>
+
+<div class="tl-legend">
+<span style="--c:#4a7c4e">Cooperation</span><span style="--c:#990000">Defection</span><span style="--c:#b5651d">Accommodation</span>
+</div>
+
+::: {.fragment}
+BEPS fits Zucman's first class of reform: harmonize the rules, keep **source-based taxation** and **arm's-length pricing**. Pillar Two adds a **floor**.
+
+[Sources: Zucman (2014), p. 134; OECD; Saint-Amans (2026), Bruegel; Conference Board (2026)]{.cite}
+:::
+:::
+
+## How the minimum tax works
+
+::: {.d10-fill style="font-size:1.02em;"}
+
+<div class="flow">
+<div class="flow-step"><span class="flow-title">1 &middot; Scope</span>Multinational groups with revenue of <strong>&euro;750M+</strong></div>
+<div class="flow-arrow">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">2 &middot; Measure</span>The <strong>effective tax rate</strong>, country by country: taxes paid &divide; profit booked there</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">3 &middot; Top up</span>If the rate is below 15%, a <strong>top-up tax</strong> makes up the difference (minus a carve-out for real payroll and assets)</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step flow-state fragment"><span class="flow-title">4 &middot; Collect</span><strong>1st:</strong> the low-tax country itself<br/><strong>2nd:</strong> the parent firm's home country<br/><strong>3rd:</strong> any other country where the firm operates</div>
+</div>
+
+::: {.fragment}
+<div class="stat-callout" style="font-size:0.85em;"><strong>Example:</strong> a subsidiary in "Lowtaxia" books &euro;100M of profit and pays &euro;5M in tax. Its effective rate is 5%, so the top-up is 10% &times; &euro;100M = <span class="stat-num">&euro;10M</span> (before the carve-out). If Lowtaxia does not collect it, the parent's government will; if the parent's government does not, other governments will.</div>
+:::
+
+::: {.fragment}
+The firm pays 15% either way. The only question is **which government gets the money** &mdash; so Lowtaxia's best response is to collect the top-up itself.
+:::
+:::
+
+## The minimum tax changes the payoffs
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem; min-height:690px;"}
+
+::: {style="flex:0 0 55%;"}
+<table class="pd-table">
+<thead><tr><th class="pd-corner">Payoffs: (<span class="pa">A</span>, <span class="pb">B</span>)</th><th>B keeps &ge;15%</th><th>B cuts below 15%</th></tr></thead>
+<tbody>
+<tr><td class="pd-row">A keeps &ge;15%</td>
+<td class="fragment eq-mark" data-fragment-index="3">(<span class="pa">3</span>, <span class="pb">3</span>)</td>
+<td>(<span class="pa">4</span>, <span class="pb">1</span>)<span class="pd-gloss">A collects B's top-up</span></td></tr>
+<tr><td class="pd-row">A cuts below 15%</td>
+<td>(<span class="pa">1</span>, <span class="pb">4</span>)<span class="pd-gloss">B collects A's top-up</span></td>
+<td>(<span class="pa">2</span>, <span class="pb">2</span>)</td></tr>
+</tbody>
+</table>
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="step-card fragment" data-fragment-index="1">Cutting below 15% no longer attracts profit: the top-up is collected anyway, by <strong>someone else</strong>.</div>
+<div class="step-card fragment" data-fragment-index="2">Solve it: keeping &ge;15% is now the <strong>dominant strategy</strong> for both.</div>
+<div class="step-card step-card-final fragment" data-fragment-index="3">The equilibrium is the cooperative outcome. Enforcement is built in: a government that cheats only hands revenue to others.</div>
+</div>
+
+::: {.fragment fragment-index=4}
+**But:** it is a floor at 15%, not 25%. Above the floor the dilemma remains &mdash; and competition can shift from rates to **subsidies** and **credits**.
+:::
+:::
+
+:::
+
+## The minimum tax in practice
+
+::: {.d10-fill style="font-size:1.1em;"}
+
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+<div class="info-card info-card-lg"><strong>It raises money</strong><br/>First year (2024): <strong>$90&ndash;124B</strong>, 2.4&ndash;3.4% of global corporate tax revenue &mdash; below the $155&ndash;192B forecast. Little evidence of lost investment or jobs. 60+ jurisdictions have implemented it.</div>
+<div class="info-card info-card-lg fragment"><strong>The U.S. hole</strong><br/>From 2026, U.S.-headquartered firms are exempt from the 2nd and 3rd collection steps; low-tax countries can still collect the top-up themselves. The U.S. applies its own <strong>14%</strong> minimum, averaged across countries. Review by 2029.</div>
+<div class="info-card info-card-lg fragment"><strong>New room to compete</strong><br/>A new safe harbor protects "substance-based" tax incentives. The OECD's revised estimate: <strong>$91&ndash;155B</strong> a year. Without the backstop, low-tax states can again court U.S. firms.</div>
+<div class="info-card info-card-lg fragment"><strong>A rival forum</strong><br/>UN Framework Convention on International Tax Cooperation: majority voting, led by developing countries. The U.S. walked out (Feb 2025). Next session: <strong>Nairobi, Nov 30&ndash;Dec 10, 2026</strong>; target: end-2027.</div>
+</div>
+
+::: {.fragment}
+Did the United States **defect**? Is a floor with a hole in it still a floor?
+
+[Sources: OECD (July 2026) via Bloomberg Tax; OECD side-by-side package (Jan. 5, 2026); Saint-Amans (2026), Bruegel; Eurodad (2025); Tax Justice Network (Sept. 2026)]{.cite}
+:::
+:::
 
 ## Key takeaways
 
-- Most avoidance is **legal**, enabled by the arms-length system and tax havens
-- It's a **collective-action problem** — a race to the bottom that cooperation could solve
-- The minimum tax is the first serious attempt to change the game; enforcement is the open question
+::: {.d10-fill style="font-size:1.25em;"}
+
+- International tax rests on 1920s rules &mdash; **source-based taxation, arm's-length pricing, bilateral treaties** &mdash; built to prevent double taxation; globalization turned them into channels for **double non-taxation**
+- Profit shifting is mostly **legal**: treaty shopping, transfer pricing, and hybrid structures like the **Double Irish Dutch Sandwich** generate stateless income
+- Tax competition is a **prisoner's dilemma**: cutting is each government's dominant strategy, so all end up worse off
+- The 15% minimum tax **changes the payoffs** so cheating hands revenue to others &mdash; but the U.S. exemption reopens room to compete
+:::
 
 ## Looking ahead
 
-- **Wednesday (Day 15):** the *Apple–Ireland* case — sovereignty, state aid, and corporate power
+::: {.d10-fill style="font-size:1.25em;"}
+
+**Wednesday (Day 15): *Apple Must Pay 13 Billion Euros to Ireland in Back Taxes*.**
+
+- Read the INSEAD case (Bennedsen, Henry &amp; Stabile)
+- Come able to define **transfer pricing**, **arm's-length** vs. **formulary apportionment**, **state aid**, and the **global minimum tax**
+- Keep in mind: why would Ireland fight to *refuse* &euro;13 billion?
+:::
 
 ## Questions? {background-color="#990000"}
 

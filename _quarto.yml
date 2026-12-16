@@ -7,6 +7,8 @@ project:
     - schedule.qmd
     - assignments.qmd
     - resources.qmd
+    - guides/reading-scholarly-work.qmd
+    - guides/week02-reading-companion.qmd
     - "content/day0[1-9].qmd"
     - "content/day1[0-9].qmd"
     - "content/day2[0-9].qmd"
@@ -17,20 +19,21 @@ project:
     - slides/day10-isds.qmd
     - slides/day14-tax.qmd
     - slides/day16-advocacy.qmd
-    - slides/day18-sustainability.qmd
-    - slides/day20-apparel.qmd
+    - slides/day18-apparel.qmd
+    - slides/day20-tariffs.qmd
     - slides/day22-cfius.qmd
-    - slides/day24-culture.qmd
-    - slides/day26-geoeconomics.qmd
+    - slides/day26-discussion.qmd
     - slides/day28-conclusion.qmd
     # teaching-notes/, _archive/, and the old content/week01.qmd are intentionally excluded
     # day04-fdi.qmd slides retired 2026-08 — Sep 2 is now a worksheet with no slide deck;
     # original preserved at _archive/slides/day04-fdi-ORIGINAL.qmd
+    # day24-culture.qmd and day26-geoeconomics.qmd retired 2026-11-13 (Nov 16 is now an American Factory screening,
+    # Nov 30 a discussion); both moved to _archive/slides/ inside the site folder
 
 website:
   title: "INTL-I103: Global Business"
   description: "Politics, Policy & Practice — Indiana University, Fall 2026"
-  site-url: ""
+  site-url: "https://sarah-bd.github.io/intl103/"
   page-navigation: true
   back-to-top-navigation: true
   navbar:
@@ -45,6 +48,12 @@ website:
         href: schedule.qmd
       - text: "Assignments"
         href: assignments.qmd
+      - text: "Guides"
+        menu:
+          - text: "How to Read Scholarly Work"
+            href: guides/reading-scholarly-work.qmd
+          - text: "Week 2 Reading Companion"
+            href: guides/week02-reading-companion.qmd
       - text: "Resources"
         href: resources.qmd
   page-footer:

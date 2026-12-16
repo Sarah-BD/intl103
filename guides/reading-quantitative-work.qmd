@@ -1,0 +1,142 @@
+---
+title: "How to Read a Quantitative Article"
+toc: true
+toc-depth: 2
+---
+
+::: {.info-box}
+This guide builds on [How to Read Scholarly Work](reading-scholarly-work.qmd), so read that one first. That guide gives you the general method (the four elements, the three passes, the note-taking template). This one is for a specific genre you will meet several times in this course and in many other courses: the **hypothesis-testing empirical article**, the kind with original data, a research design section, and tables full of numbers. You do not need training in statistics to read these articles well. You need to know which questions to ask of them, and where in the article to look for the answers. (I am trained as a quantitative political scientist, so this genre is home turf for me. That also means I know how intimidating it looks from the outside.)
+:::
+
+## The bottom line up front
+
+**Every quantitative article is built around a comparison.** The author compares some units (countries, firms, factories, people) that differ on one thing, and asks whether they also differ on the outcome the author cares about. Almost everything in the middle of the article — the data section, the methods, the tables, the robustness checks — exists to convince you that the comparison is a *fair* one.
+
+So, on top of the four elements from the general guide (question, answer, reason, limits), you are looking for:
+
+1. **The outcome**: what is the author trying to explain?
+2. **The explanatory factor**: what does the author think drives the outcome?
+3. **The comparison**: which units are being compared with which?
+4. **The defense of the comparison**: why should we believe the difference in outcomes is caused by the explanatory factor and not by something else?
+
+If you can write those four down in your own words, you can follow nearly any quantitative article, even if you skip every equation in it.
+
+## Step 1 — Find the competing predictions
+
+Good hypothesis-testing articles do not just test "my idea." They set two (or more) plausible stories against each other, and each story predicts a *different* result. Look for this in the introduction and the section that reviews existing research (often labeled "theory," "argument," or "hypotheses").
+
+Ask:
+
+- What are the competing stories?
+- What result would each story predict?
+- What would have to be true for each story to hold? (Stories often rest on assumptions. Write them down; the conclusion frequently comes back to them.)
+
+Then **make your own prediction before you read the results.** This is not a trick. If you commit to a guess first, you will notice what is surprising about the finding, and the surprise is usually the contribution.
+
+## Step 2 — Figure out what was actually measured
+
+Concepts are big (labor rights, corruption, political risk); data are narrow. Every quantitative article has to turn a concept into something it can count. Look in the data or research design section and write down:
+
+- **The unit of analysis:** what is one observation? A country in a year? A firm? A person?
+- **How the outcome is measured**, and how the explanatory factor is measured
+- **Where the data come from**, and who collected them for what purpose
+- **Who is in the sample, and who is not**
+
+Then ask the most useful question in this genre: **what is the gap between the concept and the measure?** A measure is almost always a proxy. That is not automatically a flaw, but you should be able to say what the proxy captures and what it misses, and whether the author acknowledges the gap. (Strong authors usually do.)
+
+## Step 3 — Distrust the first comparison
+
+Most quantitative articles start with a simple comparison: units that have the explanatory factor versus units that do not. This first comparison is usually *not* the finding. It is the setup.
+
+The reason is that the two groups almost always differ in other ways, too. If those other differences also affect the outcome, the simple comparison mixes up several effects at once. Social scientists call these other factors **confounders**, and the problem **selection**: the units did not end up in each group at random.
+
+For any simple comparison, ask: **how else might these two groups differ, and could any of those differences produce the same pattern?** If you can name a plausible confounder, you have just anticipated what the rest of the article has to deal with. Very often the author shows you a table of exactly these differences.
+
+## Step 4 — Understand the better comparison
+
+The heart of the article is how the author improves on the first comparison. You do not need to know the math. You need to know, in plain words, **what each design compares, what it rules out, and what it still cannot rule out.** The common ones:
+
+| Design | What it compares, in plain words | What it rules out | What it still cannot rule out |
+|---|---|---|---|
+| **Controlling for** other variables | Units that look alike on the measured characteristics | Confounders the author measured | Confounders nobody measured |
+| **Fixed effects** | Each unit with *itself* at a different time | Anything about a unit that does not change over time | Things that change over time within the unit |
+| **Difference-in-differences** | The *change* in units that switch versus the *change* in units that do not | Fixed differences between the groups, and shocks that hit everyone at once | Groups that were already on different paths before the switch |
+| **Matching or balancing** | Units that switch with units that do not but look similar beforehand | Differences on the characteristics used to match | Differences on characteristics not used |
+| **Experiment** | Units assigned to groups at random | Almost all confounders, by design | Whether the result travels beyond the setting studied |
+
+Notice the right-hand column. **No design rules out everything.** Your job is not to decide whether the design is perfect (none is) but whether the remaining threats are plausible in *this* setting.
+
+## Step 5 — Read a table or figure without panicking
+
+Tables are where students most often give up. You can read the essentials of a regression table in about two minutes:
+
+- **Read the title and the note under the table first.** The note tells you what the outcome is, what the sample is, and what the numbers in parentheses mean.
+- **Find the row for the explanatory factor.** Ignore the other rows on the first pass.
+- **Look at the sign.** Positive or negative? Is that the direction the author predicted?
+- **Look at the size.** The coefficient tells you how much the outcome changes when the explanatory factor changes by one unit. Check the units of the outcome. If the outcome is "logged," a small coefficient is roughly a percentage change (0.05 is about 5%).
+- **Compare the coefficient with the number in parentheses** (usually the standard error). A rough rule of thumb: if the coefficient is about twice the standard error or more, the estimate is *statistically distinguishable from zero*. Stars (\*, \*\*, \*\*\*) and confidence intervals in brackets convey the same idea.
+- **Read across the columns.** Each column is usually a different version of the analysis (a different sample, different controls, a different design). If the key coefficient holds up across columns, the finding is robust; if it jumps around or disappears, notice where.
+- **Check the number of observations.** Are some columns run on a smaller or different sample? Why?
+
+For figures: read the axes and the note before the picture, find what each line, bar, or color stands for, and look for error bars. If the error bars of two groups overlap a lot, be cautious about calling them different.
+
+## Step 6 — Significance is not size
+
+"Statistically significant" means the estimate is unlikely to be zero. It does **not** mean the effect is large or important. A tiny effect can be precisely estimated, and a large effect can be too noisy to be distinguished from zero.
+
+Always ask: **how big is the effect, compared to what?** Compared to the average outcome? To the cost of the change? To other things that affect the outcome? Good authors translate their estimate into meaningful units (dollars, percentage points, lives) somewhere in the discussion. Find that translation and decide whether it is big or small for the question at hand.
+
+## Step 7 — Look for the test of the mechanism
+
+A finding that *X goes with Y* still leaves open *why*. Strong articles try to test the mechanism, usually by asking: **if my story is the right one, where should the effect be strongest, and where should it disappear?** Then they split the sample to see. (You will see this called *heterogeneous effects*, *subgroup analysis*, or *interactions*.)
+
+When you find this section, ask whether the pattern actually discriminates between the competing stories, or whether both stories would predict the same split.
+
+## Step 8 — Treat the limitations section as a gift
+
+Authors are required to tell you what their study cannot show, and they usually do it near the end ("limitations," "scope conditions," "future research"). Students tend to skim this part. Don't. It is where the author tells you, in their own words, which conclusions are safe and which are not. Ask:
+
+- **Scope:** which places, times, industries, or kinds of units does the finding apply to? Where might it not travel?
+- **What the data could not separate:** are there two explanations the evidence cannot tell apart?
+- **Who is missing** from the data, and could their absence change the answer?
+
+## Adding to your note-taking template
+
+Use the general template from [How to Read Scholarly Work](reading-scholarly-work.qmd), and add these lines for a quantitative article:
+
+> **Outcome:** what is being explained, and how is it measured?
+>
+> **Explanatory factor:** what drives it, according to the author, and how is it measured?
+>
+> **Unit and sample:** what is one observation, and who is (and is not) in the data?
+>
+> **Competing predictions:** what would each story predict?
+>
+> **First comparison:** what does the simple comparison show, and why can't we trust it on its own?
+>
+> **Better comparison:** what does the design compare, and what does it rule out?
+>
+> **Finding and size:** the main result, in meaningful units
+>
+> **Mechanism evidence:** where is the effect strongest, and which story does that support?
+>
+> **What it can't tell us:** in the author's words and in yours
+
+The same two rules apply as always: write it in your own words (and so, no AI), and always fill in your pushback.
+
+## Words you will see
+
+You do not need to memorize these, but it helps to recognize them.
+
+- **Observation:** one row of data (for example, one factory in one year)
+- **Panel data:** the same units observed repeatedly over time
+- **Coefficient:** the estimated change in the outcome associated with a one-unit change in a variable
+- **Standard error:** how uncertain the estimate is; smaller means more precise
+- **Statistically significant:** unlikely to be zero, given the uncertainty; says nothing about size
+- **Confidence interval:** a range of plausible values for the estimate, often written in brackets, e.g. 4% [1%, 7%]
+- **Control variable:** a variable included so the comparison holds it constant
+- **Confounder:** a factor that affects both the explanatory factor and the outcome, and so can produce a misleading correlation
+- **Fixed effects:** a design that compares each unit with itself, removing anything about the unit that does not change over time
+- **Logged variable:** an outcome transformed so that changes read roughly as percentages
+- **Robustness check:** re-running the analysis in a different way to see whether the finding survives
+- **Heterogeneous effects:** an effect that differs across subgroups

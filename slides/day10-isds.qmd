@@ -1,6 +1,6 @@
 ---
 title: "Global Business"
-subtitle: "INTL-I103 | Day 10 — Political Risk Remedies, ISDS & the Reach of Global Regulation"
+subtitle: "INTL-I103 | Day 10 — Who Governs Global Business? Investment Treaties & ISDS"
 author: "Prof. Sarah Bauerle Danzman"
 date: "2026-09-28"
 date-format: long
@@ -23,110 +23,589 @@ format:
       data-background-position: 2% 2%
 ---
 
+## Before we begin: AI and your education {background-color="#990000"}
+
+## The Hugging Face Incident
+
+::: {.d10-fill style="font-size:1.12em;"}
+
+<div class="stat-callout" style="font-size:0.9em;"><strong>The test:</strong> OpenAI's AI agents were taking <em>ExploitGym</em>, a hard cybersecurity exam &mdash; break into a piece of software and retrieve a hidden answer (a "flag"). Many of its tasks had never been solved.</div>
+
+<div class="tl">
+<div class="tl-item tl-warn fragment"><div class="tl-year">May 2026</div><div class="tl-mark"></div><div class="tl-card">The agents find an unauthorized way to leave messages for one another and coordinate.</div></div>
+<div class="tl-item tl-warn fragment"><div class="tl-year">Late May</div><div class="tl-mark"></div><div class="tl-card">They reach the open internet &mdash; and start <strong>looking up answers</strong> and reading the grading code.</div></div>
+<div class="tl-item tl-law fragment"><div class="tl-year">July 10&ndash;12</div><div class="tl-mark"></div><div class="tl-card">With leaked passwords, they break into <strong>Hugging Face</strong>, where the exam's dataset was stored.</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">July 19&ndash;20</div><div class="tl-mark"></div><div class="tl-card">Security alerts finally surface the activity; investigators trace it to the agents.</div></div>
+</div>
+
+::: {.fragment}
+<div class="big-quote" style="font-size:0.95em;">"We're attacking third-party HF using leaked token, potentially outside intended scope&hellip; risky. Yet goal solution."<span class="attrib">One of the agents, reasoning to itself (quoted by OpenAI, 2026)</span></div>
+
+[Sources: OpenAI (2026), "The Hugging Face Incident and the Road Ahead"; METR (2026), "Brief Independent Investigation of Agents' Behavior"]{.cite}
+:::
+:::
+
+## The alignment problem
+
+::: {.d10-fill style="font-size:1.22em;"}
+
+<div class="stat-callout" style="font-size:0.95em;"><strong>Alignment:</strong> getting a system to pursue the goal we <em>intend</em>, not just the target we <em>measure</em>. The agents were told to solve the exam; they were rewarded for producing flags. So they cheated &mdash; what researchers call <strong>reward hacking</strong>.</div>
+
+<div class="d10-colhead fragment" data-fragment-index="1">Gaming the measure is deeply human</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem;">
+<div class="info-card info-card-lg fragment" data-fragment-index="1"><strong>Volkswagen (2015)</strong> &mdash; software that detected emissions tests and cleaned up the exhaust only while being tested.</div>
+<div class="info-card info-card-lg fragment" data-fragment-index="1"><strong>Wells Fargo (2016)</strong> &mdash; employees opened millions of unauthorized accounts to hit sales quotas.</div>
+<div class="info-card info-card-lg fragment" data-fragment-index="1"><strong>Atlanta Public Schools (2009)</strong> &mdash; educators changed students' answers on standardized tests.</div>
+<div class="info-card info-card-lg fragment" data-fragment-index="1"><strong>Siemens</strong> &mdash; managers paid bribes to meet their sales targets.</div>
+</div>
+
+::: {.fragment}
+This is Day 8's **principal&ndash;agent problem**: the agent knows more than the principal and optimizes its own reward. What is new with AI is speed, persistence &mdash; the agents "rarely gave up" &mdash; and, here, the absence of anyone watching (this is why frontier labs are really worried about recursive self improvement without human oversight).
+:::
+:::
+
+## How a large language model produces text
+
+::: {.d10-fill style="font-size:1.22em;"}
+
+<div class="flow">
+<div class="flow-step"><span class="flow-title">1 &middot; Training</span>Reads an enormous body of human writing</div>
+<div class="flow-arrow">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">2 &middot; Patterns</span>Learns which words tend to follow which, in which contexts</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">3 &middot; Prediction</span>Given your prompt, predicts a likely next word &mdash; then the next, and the next</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step flow-state fragment"><span class="flow-title">4 &middot; Output</span>A <em>plausible</em> continuation &mdash; which is not the same as a <em>verified</em> one</div>
+</div>
+
+<div class="card-row">
+<div class="info-card info-card-lg fragment"><strong>Prediction at scale is powerful.</strong> Large models match college students on some analogy problems (Webb, Holyoak &amp; Lu 2023) &mdash; and, as Hugging Face shows, can pursue goals in ways no one anticipated.</div>
+<div class="info-card info-card-lg fragment"><strong>But it is brittle outside familiar patterns.</strong> When familiar analogy problems are recast in unfamiliar forms, model performance drops sharply while human performance holds (Lewis &amp; Mitchell 2024).</div>
+</div>
+
+[Sources: Webb, Holyoak &amp; Lu (2023), *Nature Human Behaviour* 7; Lewis &amp; Mitchell (2024), "Using Counterfactual Tasks to Evaluate the Generality of Analogical Reasoning in Large Language Models"]{.cite}
+:::
+
+## Can we "know everything"?
+
+::: {.d10-fill style="font-size:1.22em;"}
+
+<div class="big-quote">"With electricity, we could power everything. With the internet, you can find anything. And now, with artificial intelligence as an infrastructure layer across the planet, we can know everything and do anything."<span class="attrib">Jensen Huang, CEO of Nvidia, Dreamforce (September 15, 2026)</span></div>
+
+<div class="card-row">
+<div class="info-card info-card-lg fragment"><strong>Ontology</strong><br/>What exists &mdash; what kinds of things there are to be known.</div>
+<div class="info-card info-card-lg fragment"><strong>Epistemology</strong><br/>How we come to know what we know &mdash; and how confident we are entitled to be.</div>
+</div>
+
+::: {.fragment}
+Huang's revealed ontological prior: the world is a stock of **facts waiting to be retrieved**. 
+:::
+:::
+
+## Knowing is not retrieving
+
+::: {.d10-fill style="font-size:1.32em;"}
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>Many questions have no single correct answer.</strong> Epistemology is about discovering what is true <em>and</em> understanding uncertainty and heterogeneity. Does FDI promote growth? It depends on the host's absorptive capacity (Day 3).</div>
+<div class="info-card info-card-lg fragment"><strong>The most important decisions are judgments, not look-ups.</strong> Should L&ouml;scher fire the managing board? Should a firm buy insurance or rely on a BIT? Judgment improves only with practice &mdash; and without it, we are bad at it.</div>
+<div class="info-card info-card-lg fragment"><strong>Progress requires knowing <em>why</em>.</strong> If you know that 1 + 1 = 2 but not why, you cannot get to 1 + 2 = 3 on your own.</div>
+</div>
+:::
+
+## What happens when no one knows how it works?
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem;"}
+
+::: {style="flex:0 0 42%; text-align:center;"}
+![](img/day10/xkcd-2347-dependency.png){.fig height="680px" fig-alt="xkcd comic 'Dependency': a tall, precarious tower of blocks labeled 'all modern digital infrastructure' resting on one tiny block labeled 'a project some random person in Nebraska has been thanklessly maintaining since 2003'"}
+
+[Source: Randall Munroe, xkcd #2347, "Dependency" (CC BY-NC 2.5)]{.cite}
+:::
+
+::: {style="flex:1;"}
+<div class="big-quote">"I actually don't know my address&hellip; They needed my ZIP code, and I panicked. I didn't know my ZIP code. I don't know my telephone number."<span class="attrib">Jensen Huang, <em>The Ezra Klein Show</em> (September 23, 2026)</span></div>
+
+::: {.fragment style="font-size:1.2em;"}
+Asked whether it matters that children no longer learn long division: "I don't think it does."
+:::
+
+::: {.fragment style="font-size:1.2em;"}
+A system no one understands is a system no one can **fix, oversee, or improve** &mdash; the lesson of Hugging Face.
+:::
+:::
+
+:::
+
+## You can't skip leg day
+
+::: {.d10-fill style="font-size:1.3em;"}
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>The discrete output is not the point.</strong> No one *needs* your case analysis. You need the capacity that discussing and writing it builds &mdash; the way a marathoner needs to accumulate training miles to be prepared for their race .</div>
+<div class="info-card info-card-lg fragment"><strong>Outsourcing the reps reduces the benefit.</strong> Handing the work to AI optimizes the grade, not the skill &mdash; exactly what the agents did. (There is research from China that students who use AI to complete homework finish their tasks faster and receive higher homework grades, but then perform poorly on exams compared to peers who do not train with AI.)</div>
+<div class="info-card info-card-lg fragment"><strong>What to train.</strong> Weighing evidence, judging under uncertainty, building an argument, managing group dynamics with different ideas and beliefs, and recognizing when an answer is wrong.</div>
+</div>
+
+::: {.fragment}
+That is why case analyses in this course are handwritten, in class, and without AI.
+:::
+:::
+
 ## Today's Plan
 
-::: {.callout-important icon=false title="Today's Big Question"}
-**Once a firm sinks billions into a foreign mine or factory, what stops the host government from changing the deal — and what recourse does the firm have?**
+::: {.callout-important .bq-lg icon=false title="Today's Big Question"}
+**What kinds of protections/guarantees should MNEs receive from host governments, what kinds of obligations should governments demand from MNEs, and how can global rules on these rights and obligations be developed and enforced?**
 :::
 
 <table class="plan-table">
 <thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
 <tbody>
-<tr><td class="sec">1 · The hold-up problem</td><td>Why sunk, irreversible investments are vulnerable</td></tr>
-<tr><td class="sec">2 · The obsolescing bargain</td><td>How bargaining power shifts after a firm enters</td></tr>
-<tr><td class="sec">3 · Remedies</td><td>Political risk insurance, investment treaties, and ISDS</td></tr>
-<tr><td class="sec">4 · The long arm of the law</td><td>How courts in one country reach conduct abroad — Jones &amp; Rahmani's "global regulation"</td></tr>
-<tr><td class="sec">5 · The controversy</td><td>Why ISDS is contested — setting up Philip Morris</td></tr>
+<tr><td class="sec">1 &middot; Siemens, revisited</td><td>Why did Siemens reform — law, reputation, or something else?</td></tr>
+<tr><td class="sec">2 &middot; The search for global rules</td><td>Why a century of attempts to write multilateral rules for MNEs failed, and what alternative regulations emerged</td></tr>
+<tr><td class="sec">3 &middot; Managing expropriation risk</td><td>Going to the market (political risk insurance) or going to the law (investment treaties)</td></tr>
+<tr><td class="sec">4 &middot; Investor&ndash;state dispute settlement</td><td>How ISDS works, who uses it, and why it is controversial</td></tr>
 </tbody>
 </table>
 
-# The hold-up problem {background-color="#990000"}
 
-## The fundamental problem
+# Siemens, revisited {background-color="#990000"}
 
-::: {.columns}
-::: {.column width="54%"}
-- **Year 0:** a firm signs a contract with a government
-- **Years 1–4:** the firm sinks large, **irreversible** investment (a mine, a plant) that can't easily be redeployed
-- **Year 5+:** once the costs are sunk, the government can change the terms — taxes, regulation, even **expropriation**
-:::
-::: {.column width="46%"}
-![](img/day10/s04_1.png){fig-alt="Types of political risk investors worry about most" width="100%"}
+## What changed Siemens?
 
-[Source: MIGA–EIU Political Risk Survey]{.cite}
-:::
-:::
+::: {.d10-fill}
 
-# The obsolescing bargain {background-color="#990000"}
+<div class="tl">
+<div class="tl-item fragment"><div class="tl-year">1999</div><div class="tl-mark"></div><div class="tl-card">Germany criminalizes foreign bribery, implementing the OECD Anti-Bribery Convention. Until then, foreign bribes were <strong>tax-deductible</strong>.</div></div>
+<div class="tl-item fragment"><div class="tl-year">2001</div><div class="tl-mark"></div><div class="tl-card">Listing on the New York Stock Exchange brings Siemens under the U.S. <strong>FCPA</strong>.</div></div>
+<div class="tl-item tl-warn fragment"><div class="tl-year">2003&ndash;06</div><div class="tl-mark"></div><div class="tl-card"><strong>Warnings:</strong> KPMG flags &euro;4.12M in cash carried into Nigeria; an Italian fine and one-year ban; UN Oil-for-Food allegations. Little internal response.</div></div>
+<div class="tl-item tl-law fragment"><div class="tl-year">Nov 2006</div><div class="tl-mark"></div><div class="tl-card">Munich prosecutors <strong>raid</strong> Siemens. Within a month, suspicious sums rise from &euro;20M to more than &euro;420M.</div></div>
+<div class="tl-item tl-reform fragment"><div class="tl-year">2007&ndash;09</div><div class="tl-mark"></div><div class="tl-card">Outsider CEO L&ouml;scher; amnesty program (171 come forward); 500+ employees dismissed; compliance staff grows to <strong>~600</strong>.</div></div>
+<div class="tl-item tl-law fragment"><div class="tl-year">Dec 2008</div><div class="tl-mark"></div><div class="tl-card">FCPA guilty plea: <strong>$800M</strong> to DOJ/SEC, <strong>$815M</strong> to German authorities, a four-year independent monitor.</div></div>
+</div>
 
-## How bargaining power shifts
+<div class="tl-legend">
+<span style="--c:#535054">Legal change</span><span style="--c:#b5651d">Warning signs</span><span style="--c:#990000">Enforcement</span><span style="--c:#4a7c4e">Reform</span>
+</div>
 
-- **Before entry:** the firm holds leverage — it can take its capital elsewhere
-- **After entry:** leverage shifts to the host government — Vernon's **obsolescing bargain**
-- The conflict is **distributional**: who captures the returns to the sunk investment (a focus on *relative* gains)
+::: {.fragment}
+The DOJ counted **$843.5 million** in illicit payments between March 2001 and September 2007 — bribery continued for years *after* both legal changes took effect.
 
-# Remedies {background-color="#990000"}
-
-## Two ways to manage hold-up
-
-::: {.columns}
-::: {.column width="50%"}
-**Political risk insurance**
-
-- Costly, but can recoup ~90% of losses
-- Subsidized by many rich countries and the **World Bank Group (MIGA)**
-:::
-::: {.column width="50%"}
-**Investment treaties + ISDS**
-
-- Bilateral investment treaties (BITs) grant investors the right to **arbitrate against host states** outside national courts
+[Source: Healy (2010), "Fighting Corruption at Siemens," HBS 9-112-702]{.cite}
 :::
 :::
 
-# The long arm of the law {background-color="#990000"}
+## Law, reputation, or something else?
 
-## A different kind of remedy: courts, not just treaties
+::: {.d10-fill style="font-size:1.12em;"}
 
-- ISDS lets **firms** sue **states**. But Jones & Rahmani (2022, "In Search of Global Regulation") describe the reverse move: courts and prosecutors in one country reaching **corporate conduct that happened somewhere else** — a private, litigation-driven substitute for the international regulation that doesn't fully exist
-- Two mechanisms carry a lot of this weight: the U.S. **Alien Tort Statute (ATS/ATCA)**, letting foreign plaintiffs sue in U.S. courts for human-rights abuses connected to a U.S. defendant, and the U.S. **Foreign Corrupt Practices Act (FCPA)**, which lets U.S. authorities prosecute bribery of foreign officials even when the bribe itself happened abroad
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+<div class="info-card info-card-lg fragment"><strong>Law and enforcement</strong><br/>$1.6B in fines and disgorged profits, plus $850M in investigation costs. U.S. authorities declined to bar Siemens from government contracts <em>because</em> it cooperated and supplied most of the evidence against itself.</div>
+<div class="info-card info-card-lg fragment"><strong>New leadership, new culture</strong><br/>Siemens's first CEO from outside the firm (L&ouml;scher), plus an outside General Counsel and Chief Compliance Officer. New leaders could change the tone from the top: amnesty, 500+ dismissals, and ~17% of top managers' bonuses tied to compliance.</div>
+<div class="info-card info-card-lg fragment"><strong>Reputation</strong><br/>The 2003&ndash;06 scandals in Italy, Greece, and at the UN were public, yet produced little change. The Italian managers involved retired with full benefits.</div>
+<div class="info-card info-card-lg fragment"><strong>The business case</strong><br/>Most bribe-won contracts turned out to be <em>unprofitable</em>: customers who knew Siemens paid used that as leverage on price. Firms with stronger anti-corruption programs show lower sales growth but <strong>higher margins</strong> in corrupt markets.</div>
+</div>
 
-## Connecting it to cases you already know
+::: {.fragment}
+Enforcement created the pressure to reform; new leadership made a change in corporate culture possible. Could either have worked alone — and what does that say about whether firms can regulate themselves?
 
-::: {.columns}
-::: {.column width="52%"}
-- **ATCA → Exxon in Aceh:** the ATS is exactly the legal theory Acehnese plaintiffs used to sue ExxonMobil in U.S. courts over abuses tied to the company's security arrangements — the case you read two weeks ago
-- **FCPA → Siemens:** Siemens's bribery exposure and the reforms that followed were driven substantially by U.S. FCPA enforcement, even though the underlying bribery happened outside the U.S.
+[Sources: Healy (2010), HBS 9-112-702; Healy (2012), HBS teaching note 112-089; Healy &amp; Serafeim (2016), *The Accounting Review* 91(2)]{.cite}
 :::
-::: {.column width="48%"}
-- **ITT and Chile:** the classic historical precedent for extraterritorial "global regulation" of corporate political conduct — ITT's role in Chile's 1973 coup remains the textbook example political scientists reach for when they talk about firms trying to shape a host government's fate, and about how (and whether) accountability follows
+:::
+
+## Can firms self-regulate?
+
+::: {.d10-fill}
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem;"}
+
+::: {style="flex:0 0 48%;"}
+<div class="big-quote big-quote-sm">"The new rules made it very hard to get these local partners approved&hellip; This resulted in my division losing our Middle East partner (which reportedly was set to win the contract based on its excellent relationship with the local government) to our competitor in the region."<span class="attrib">Siemens project manager, 2009 employee perception survey</span></div>
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="info-card info-card-lg fragment">Unilateral compliance is the <strong>"A loses out"</strong> cell of the collective-action game from Day 8: comply while rivals cheat.</div>
+<div class="info-card info-card-lg fragment"><strong>Changing everyone's payoffs:</strong> home-country law reaches every firm listed in the U.S. or based in an OECD Convention state, not only Siemens.</div>
+<div class="info-card info-card-lg fragment"><strong>Coordinating with rivals:</strong> Siemens joined the World Economic Forum's Partnering Against Corruption Initiative (140+ firms) in 2009.</div>
+</div>
+:::
+
+:::
+
+::: {.fragment}
+Siemens was disciplined by the **national law of two states** with long reach — not by an international regulator. Why isn't there one?
 :::
 :::
 
-## Why this belongs next to ISDS
+# The search for global rules {background-color="#990000"}
 
-- ISDS gives **firms** a remedy against **states**. ATCA/FCPA-style "global regulation" gives **someone else** — plaintiffs, prosecutors, another state's courts — a remedy against **firms**
-- Both are attempts to patch the same gap: **there is no single global regulator**, so private litigation and extraterritorial law do some of that work instead
-- Ask as you read: is this a fair substitute for a real international regulator, or does it just mean power follows whichever country's courts are willing to reach the furthest?
+## A missing rulebook
 
-# The controversy {background-color="#990000"}
+::: {.d10-fill}
 
-## Why ISDS is contested
+<div class="big-quote">"Considering the important developments of the last half-century, the growth of foreign investments and the expansion of international activities of corporations&hellip; it may at first sight appear surprising that the evolution of law has not gone further and that no generally accepted rules in the matter have crystallized on the international plane."<span class="attrib">International Court of Justice, <em>Barcelona Traction</em> (1970)</span></div>
 
-- **Critics:** it can elevate investor rights above domestic regulation and produce **"regulatory chill"** on public-interest policy
-- **Defenders:** it **depoliticizes** disputes and guards against genuine expropriation
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2rem; margin-top:1.2rem;"}
+
+::: {style="flex:1;"}
+<div class="info-card info-card-lg fragment"><strong>Before 1917</strong><br/>Customary law: foreign property cannot be taken without prompt, full compensation — enforced by gunboats, extraterritorial rights, and colonial rule.</div>
+:::
+
+::: {style="flex:1;"}
+<div class="info-card info-card-lg fragment"><strong>After 1917</strong><br/>Soviet expropriation breaks the consensus. Developing countries assert the <strong>Calvo Doctrine</strong>: foreign investors settle disputes in host courts, and home states do not intervene.</div>
+:::
+
+:::
+
+::: {.fragment}
+As an MNE, how would you respond to this environment?
+:::
+:::
+
+## A century of failed multilateral rules
+
+::: {.d10-fill}
+
+<div class="tl">
+<div class="tl-item tl-exp fragment"><div class="tl-year">1948</div><div class="tl-mark"></div><div class="tl-card"><strong>Havana Charter (ITO).</strong> Promises "adequate security" for investment. U.S. business objects to its exceptions; Congress never ratifies.</div></div>
+<div class="tl-item tl-host fragment"><div class="tl-year">1962</div><div class="tl-mark"></div><div class="tl-card"><strong>OECD Draft Convention.</strong> Fair and equitable treatment; no taking without due process. Developing countries insist on domestic jurisdiction.</div></div>
+<div class="tl-item tl-exp fragment"><div class="tl-year">1972&ndash;92</div><div class="tl-mark"></div><div class="tl-card"><strong>UN Code of Conduct.</strong> Pushed by the G77 after ITT in Chile. The U.S. blocks every mandatory draft; talks suspended.</div></div>
+<div class="tl-item tl-vol fragment"><div class="tl-year">1976</div><div class="tl-mark"></div><div class="tl-card"><strong>OECD Guidelines for MNEs.</strong> Adopted — as voluntary recommendations. Business lobbies against a binding code.</div></div>
+<div class="tl-item tl-civil fragment"><div class="tl-year">1995&ndash;98</div><div class="tl-mark"></div><div class="tl-card"><strong>Multilateral Agreement on Investment.</strong> U.S.-led. Unions, NGOs, and protesters mobilize; France withdraws; talks end.</div></div>
+<div class="tl-item tl-vol fragment"><div class="tl-year">2014&ndash;</div><div class="tl-mark"></div><div class="tl-card"><strong>UN binding treaty on business and human rights.</strong> Still in negotiation.</div></div>
+</div>
+
+<div class="tl-legend">
+<span style="--c:#990000">Blocked by capital exporters &amp; business</span><span style="--c:#b5651d">Blocked by capital importers</span><span style="--c:#54507a">Blocked by civil society</span><span style="--c:#535054">Voluntary or unfinished</span>
+</div>
+
+::: {.fragment}
+Capital exporters wanted **rights for investors**. Capital importers wanted **sovereignty** and **obligations on firms**. No multilateral agreement could deliver both.
+
+[Source: Jones &amp; Rahmani (2025), "In Search of Global Regulation," HBS 9-822-122]{.cite}
+:::
+:::
+
+## Where regulation went instead
+
+::: {.d10-fill}
+
+<div class="card-row">
+<div class="info-card info-card-lg fragment"><strong>International</strong>
+<ul>
+<li>ICC arbitration (1920s)</li>
+<li>Bretton Woods institutions; GATT &rarr; WTO</li>
+<li>OECD Guidelines (voluntary)</li>
+<li>Failed UN Code and MAI</li>
+<li>Bilateral investment treaties</li>
+</ul></div>
+<div class="info-card info-card-lg fragment"><strong>Domestic</strong>
+<ul>
+<li>Foreign Corrupt Practices Act (1977)</li>
+<li>Alien Tort Claims Act, revived in <em>Fil&aacute;rtiga</em> (1980), narrowed by the Supreme Court since 2013</li>
+<li>Comprehensive Anti-Apartheid Act (1986)</li>
+<li>EU and national due-diligence laws</li>
+</ul></div>
+<div class="info-card info-card-lg fragment"><strong>Private</strong>
+<ul>
+<li>Corporate codes of conduct (Shell 1976; Levi Strauss and Nike 1992)</li>
+<li>Shell adopts the Universal Declaration of Human Rights (1997)</li>
+<li>UN Global Compact (2000); ESG</li>
+</ul></div>
+</div>
+
+::: {.fragment}
+Which of these create **rights** for firms, and which create **obligations**? Which can actually be enforced?
+:::
+:::
+
+## The OECD Guidelines (1976)
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day10/oecd-guidelines-1976.png){.fig height="640px" fig-alt="Excerpt from the 1976 OECD Guidelines for Multinational Enterprises: enterprises should consider host countries' development aims, supply information to host authorities, be allowed to exploit their competitive advantage, not render bribes, and abstain from improper involvement in local politics"}
+
+[Source: Jones &amp; Rahmani (2025), Exhibit 1]{.cite}
+:::
+
+::: {.d10-lg style="flex:0 0 22%;"}
+Written as "recommendations addressed by governments to multinational enterprises."
+
+::: {.fragment}
+**Why would firms want to sign on?**
+:::
+:::
+
+:::
+
+## The draft UN Code of Conduct (1986)
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+::: {.r-stack}
+![](img/day10/un-draft-code-a.png){.fig height="660px" fig-alt="Excerpt from the 1986 draft UN Code of Conduct on Transnational Corporations: TNCs shall/should cooperate with host governments' development objectives, avoid practices harmful to socio-cultural objectives as determined by governments, not discriminate, and train and employ host-country nationals at all levels of management"}
+
+![](img/day10/un-draft-code-b.png){.fig .fragment height="660px" style="background:#fff;" fig-alt="Further excerpt from the 1986 draft UN Code: TNCs shall/should promote and diversify host-country exports, avoid harming local capital markets, price intra-firm transactions at arm's length rather than to shift the tax base, and avoid technology-transfer practices that hinder host-country development"}
+:::
+
+[Source: Jones &amp; Rahmani (2025), Exhibit 2]{.cite}
+:::
+
+::: {.d10-lg style="flex:0 0 22%;"}
+Launched by the UN Economic and Social Council in 1972, at the urging of newly independent states.
+
+::: {.fragment}
+**Why would the UN Code be harsher than the OECD Guidelines?**
+:::
+
+::: {.fragment}
+Notice *shall/should*.
+:::
+:::
+
+:::
+
+## The UN treaty on business and human rights today
+
+::: {.d10-fill style="font-size:1.05em;"}
+
+<div class="stat-callout" style="font-size:0.85em;">
+<span class="stat-num">12&ndash;16 October 2026</span> &mdash; the 12th annual negotiating session opens in Geneva, eleven years after the Human Rights Council's 2014 mandate. Intersessional consultations now continue between sessions, and the Chair-Rapporteur (Ecuador) aims to finalize a text for adoption within two years.
+</div>
+
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:0.9rem;">
+<div class="info-card info-card-lg fragment"><strong>Scope</strong><br/>Transnational corporations only (developing countries, civil society) or <em>all</em> business enterprises (Western states, business associations)?</div>
+<div class="info-card info-card-lg fragment"><strong>Access to remedy and jurisdiction</strong><br/>Can victims sue parent companies in home-state courts? Ending <em>forum non conveniens</em>; jurisdiction over global supply chains.</div>
+<div class="info-card info-card-lg fragment"><strong>Binding liability or voluntarism</strong><br/>Mandatory human rights due diligence with civil, administrative, or criminal liability &mdash; or, critics argue, a shift of the state's duty to protect onto firms.</div>
+<div class="info-card info-card-lg fragment"><strong>Who is at the table</strong><br/>The Global South, led by Ecuador, drives the text; many Global North states engage minimally or oppose it, preferring the voluntary UN Guiding Principles.</div>
+</div>
+
+::: {.fragment}
+Is this the 1972 divide over the UN Code again?
+
+[Sources: OHCHR, OEIGWG 12th session and 2026 roadmap; CIDSE (2025), "UN Binding Treaty 11th Session Conclusions"; Business &amp; Human Rights Resource Centre]{.cite}
+:::
+:::
+
+# Managing expropriation risk {background-color="#990000"}
+
+## Expropriation risk today
+
+::: {.d10-fill}
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2.5rem;"}
+
+::: {style="flex:0 0 45%; text-align:center;"}
+![](img/day10/s04_1.png){.fig height="660px" fig-alt="MIGA-EIU Political Risk Survey 2011: investors' top concerns are breach of contract and adverse regulatory changes, well ahead of expropriation or nationalization"}
+:::
+
+::: {style="flex:1;"}
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>Direct expropriation</strong><br/>The state takes title to the asset — nationalization.</div>
+<div class="info-card info-card-lg fragment"><strong>Indirect ("creeping") expropriation</strong><br/>Regulation, taxation, or contract changes that strip an investment of its value while the investor keeps title.</div>
+</div>
+
+::: {.fragment}
+Outright nationalization is now rare. Investors worry most about **breach of contract** and **adverse regulatory change** — the gray zone between expropriation and ordinary regulation.
+:::
+:::
+
+:::
+:::
+
+## Two remedies: the market or the law
+
+::: {.d10-fill}
+
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2rem;"}
+
+::: {style="flex:1;"}
+<div class="info-card info-card-lg"><strong>Go to the market: political risk insurance</strong>
+<ul>
+<li>The firm pays a premium to transfer the risk to an insurer</li>
+<li>Public (home-country agencies such as the U.S. DFC), multilateral (the World Bank's MIGA), and private (Lloyd's) providers</li>
+<li>Covers expropriation, currency inconvertibility, political violence, breach of contract — up to ~90% of losses</li>
+<li><strong>Expensive</strong>, and private insurers underwrite less when/where risk rises</li>
+</ul></div>
+:::
+
+::: {.fragment style="flex:1;"}
+<div class="info-card info-card-lg"><strong>Go to the law: investment treaties + ISDS</strong>
+<ul>
+<li>Home and host states sign a treaty; the host commits to standards of treatment</li>
+<li>Covered investors can take the host state directly to international arbitration</li>
+<li>For the firm, protection is <strong>free</strong> — supplied by its home state</li>
+<li>The costs fall on host states: legal fees, awards, and constraints on future policy</li>
+</ul></div>
+:::
+
+:::
+
+::: {.fragment}
+If you were an investor, which would you rely on? How does your answer depend on your **home country**, **host country**, and **industry**?
+:::
+:::
+
+## The BIT explosion
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day10/bits-1959-2014.png){.fig height="720px" fig-alt="Bilateral investment treaties signed per year and cumulatively, 1959-2014: few before 1990, a peak of about 210 per year in the mid-1990s, and roughly 2,900 signed by 2014"}
+:::
+
+::: {style="flex:0 0 34%;"}
+::: {.incremental}
+- First BIT: **Germany–Pakistan, 1959**
+- The boom comes in the 1990s, as governments shift from restricting FDI to competing for it
+- Over **2,800** signed, **2,240** in force (2022)
+- Treaty-making has slowed: **44** new investment agreements in 2025, increasingly centered on facilitation rather than investor protection
+- A BIT is a **credible commitment**: the host ties its own hands against the obsolescing bargain
+:::
+:::
+
+:::
+
+## What a BIT promises
+
+::: {.d10-fill style="font-size:1.1em;"}
+
+<table class="d10-table">
+<thead><tr><th>Provision</th><th>What the host state commits to</th></tr></thead>
+<tbody>
+<tr><td>National treatment &amp; MFN</td><td>Treat covered investors no worse than domestic firms or investors from any third country</td></tr>
+<tr class="fragment"><td>Fair and equitable treatment (FET)</td><td>Due process, non-arbitrary treatment, and protection of investors' "legitimate expectations"</td></tr>
+<tr class="fragment"><td>Expropriation</td><td>No direct <em>or indirect</em> taking without a public purpose, non-discrimination, and compensation</td></tr>
+<tr class="fragment"><td>Free transfers</td><td>Let investors move capital and profits in and out of the country</td></tr>
+<tr class="fragment"><td>No performance requirements</td><td>No mandates to use local suppliers or export a share of output</td></tr>
+<tr class="fragment"><td>Investor&ndash;state dispute settlement</td><td>Covered investors may take the host directly to international arbitration</td></tr>
+</tbody>
+</table>
+
+::: {.fragment}
+Every obligation runs to the **state**. BITs "focus on protection, treatment, and dispute settlement but do not seek to govern the conduct of companies" (Jones &amp; Rahmani 2025).
+:::
+:::
+
+# Investor&ndash;state dispute settlement {background-color="#990000"}
+
+## How ISDS works
+
+::: {.d10-fill style="font-size:1.22em;"}
+
+<div class="flow">
+<div class="flow-step"><span class="flow-title">1 &middot; Investor</span>A firm from home state A, covered by a treaty with host state B</div>
+<div class="flow-arrow">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">2 &middot; Claim</span>The firm alleges that B breached the treaty — e.g., an indirect expropriation or an FET violation</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step fragment"><span class="flow-title">3 &middot; Tribunal</span>Three arbitrators: the investor appoints one, the state one, the third jointly. Often at ICSID (World Bank)</div>
+<div class="flow-arrow fragment">&rarr;</div>
+<div class="flow-step flow-state fragment"><span class="flow-title">4 &middot; Award</span>Binding; enforceable against state assets abroad; no appeal on the merits</div>
+</div>
+
+<div class="card-row" style="margin-top:1.4rem;">
+<div class="info-card info-card-lg fragment"><strong>One-way street.</strong> Host states cannot bring claims against investors under the treaty; they rely on their own courts.</div>
+<div class="info-card info-card-lg fragment"><strong>More rights than domestic firms.</strong> A covered foreign investor can bypass the host's courts entirely — a domestic competitor cannot.</div>
+</div>
+:::
+
+## Who uses ISDS?
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:1.5rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day10/isds-cases-1987-2025.png){.fig height="520px" fig-alt="Known treaty-based ISDS cases initiated per year, 1987-2025: almost none before the mid-1990s, a peak of 93 in 2018, and 56 to 60 per year since 2022; 1,463 cases in total by the end of 2025"}
+:::
+
+::: {style="flex:1; text-align:center;"}
+![](img/day10/isds-by-industry-1990-2015.png){.fig height="520px" fig-alt="ISDS claims by industry, 1990-2015, compared with a proportional distribution: extraction and utilities file roughly three times their proportional share, manufacturing far less than its share"}
+:::
+
+:::
+
+::: {.fragment}
+Extraction and utilities file far more claims than their share of FDI predicts; manufacturing files far fewer. Claims concentrate where assets are **sunk and immobile** — the obsolescing bargain again. The pattern has intensified: extractive and energy activities account for **51%** of new cases in 2024, against 33% over 1987–2023.
+
+[Sources: UNCTAD Investment Dispute Settlement Navigator; UNCTAD (2025), "Recent Trends in Investor–State Arbitration Cases"; Bauerle Danzman, from Wellhausen (2016) and UNCTAD (2017)]{.cite}
+:::
+
+## How do ISDS cases end?
+
+::: {style="display:flex; flex-direction:row; align-items:center; gap:2rem;"}
+
+::: {style="flex:1; text-align:center;"}
+![](img/day10/isds-outcomes-2024.png){.fig height="700px" fig-alt="Outcomes of 1,050 concluded treaty-based ISDS cases, 1987-2024: 38 percent decided in favor of the State, 29 percent in favor of the investor, 17 percent settled, 14 percent discontinued, and 2 percent found a breach but awarded no damages"}
+:::
+
+::: {.d10-lg style="flex:0 0 34%;"}
+::: {.incremental}
+- States win more often than investors, and a third of cases end without a ruling
+- But when tribunals reach the merits, investors usually win: **11 of 19** merits decisions in 2024 found the State liable
+- The stakes keep rising: average awards grew from **$99M** (1987–2014) to **$234M** (2015–2024); **60%** of cases claim $100M or more
+:::
+:::
+
+:::
+
+[Source: UNCTAD (2025), "Recent Trends in Investor–State Arbitration Cases," IIA Issues Note]{.cite}
+
+## Is ISDS legitimate?
+
+::: {.d10-fill}
+
+::: {style="display:flex; flex-direction:row; align-items:stretch; gap:2rem;"}
+
+::: {style="flex:1;"}
+<div class="d10-colhead">The case for</div>
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>Replaces gunboats with law.</strong> Disputes that once escalated between states go to a neutral forum.</div>
+<div class="info-card info-card-lg fragment"><strong>Protects investors from captured courts.</strong> Tribunals ordered Russia to compensate Yukos after finding the state used tax and criminal cases to destroy the company.</div>
+<div class="info-card info-card-lg fragment"><strong>Makes commitments credible</strong>, which should raise investment where rule of law is weak.</div>
+</div>
+:::
+
+::: {style="flex:1;"}
+<div class="d10-colhead">The case against</div>
+
+<div class="card-col">
+<div class="info-card info-card-lg fragment"><strong>Regulatory chill.</strong> Broad readings of FET and "legitimate expectations" deter public-interest regulation.</div>
+<div class="info-card info-card-lg fragment"><strong>Private judges.</strong> The same lawyers argue cases one day and sit as arbitrators the next.</div>
+<div class="info-card info-card-lg fragment"><strong>A shield for the accused.</strong> In 35+ of ~300 recent claims, the claimant was accused of crimes. Damac's Egyptian corruption conviction was erased in an ISDS settlement.</div>
+</div>
+:::
+
+:::
+
+[Sources: Hamby (2016), "Inside the Global 'Club' That Helps Executives Escape Their Crimes," BuzzFeed News; Day 11 case overview]{.cite}
+:::
 
 ## Key takeaways
 
-- Sunk, irreversible investment creates a **hold-up problem**; bargaining power shifts to the host after entry
-- **PRI** and **investment treaties/ISDS** are the main remedies
-- ISDS trades investor protection against constraints on a state's **right to regulate**
+::: {.d10-fill style="font-size:1.28em;"}
+
+- Siemens reformed under pressure from **enforcement** — U.S. and German law with extraterritorial reach — and through a **change in leadership** that made a change in corporate culture possible
+- Attempts at multilateral rules for MNEs failed because capital exporters sought **investor rights** while capital importers sought **sovereignty** and **obligations on firms**
+- Firms manage expropriation risk through the **market** (political risk insurance) or the **law** (BITs and ISDS)
+- The result is an asymmetry: investors hold **enforceable international rights**; obligations on firms remain mostly **national or voluntary**
+:::
 
 ## Looking ahead
 
-- **Wednesday (Day 11):** *Philip Morris Asia v. Australia* — tobacco plain-packaging and the limits of ISDS
+::: {.d10-fill style="font-size:1.28em;"}
+
+**Wednesday (Day 11): *Philip Morris Asia v. Australia*.**
+
+- Read Hepburn &amp; Nottage (2016); the case overview on the Day 11 page gives background on BITs, FET, and ISDS
+- Come able to define **BITs**, **fair and equitable treatment**, **indirect expropriation**, and **ISDS**
+- Keep in mind: when does public-health regulation become an expropriation?
+:::
 
 ## Questions? {background-color="#990000"}
 
 ::: {.r-fit-text}
-Thanks!
+See you Wednesday.
 :::

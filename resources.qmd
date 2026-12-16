@@ -6,7 +6,7 @@ toc: false
 
 ## Course pack & readings
 
-You are required to purchase a **Harvard Business Publishing course pack.** The purchase link and price will be posted here and on Canvas before the semester begins. Readings in the pack are marked **©** on the [schedule](schedule.qmd); all others are on Canvas or linked directly.
+You are required to purchase a **Harvard Business Publishing course pack.** The purchase link is [here](https://hbsp.harvard.edu/import/1439484). Readings in the pack are marked **©** on the [schedule](schedule.qmd); all others are on Canvas or linked directly.
 
 If you need financial assistance with the course pack, contact me as early as possible — there are options, and I'd rather sort it out before the term starts.
 
@@ -17,7 +17,14 @@ If you need financial assistance with the course pack, contact me as early as po
 This is a case-based course, and the readings do two different jobs:
 
 - **Conceptual readings** (Monday) give you the framework — theories of corporate power, political risk, regulation, geoeconomics. Read for the argument and the mechanism, not the details.
-- **Cases** (Wednesday) are the raw material. Read actively: identify the decision-maker, the decision, the constraints, and the evidence. Come ready to *use* the case, not just recall it.
+- **Cases** (Wednesday) provide grounded, real-world examples that help us apply theories and analytic frameworks to actual scenarios that firms, governments, and social actors face. Read these cases actively: identify the decision-maker, the decision, the constraints, and the evidence. Come ready to *use* the case, not just recall it.
+
+::: {.info-box}
+### {{< fa book-open-reader >}} Guides
+**Start here: [How to Read Scholarly Work](guides/reading-scholarly-work.qmd)** — a three-pass method that works on any reading in this course, how to tell the genres apart, and a note-taking template. Read it once in the first week; you will use it all term.
+
+Then, for a specific week: **[Week 2 Reading Companion](guides/week02-reading-companion.qmd)** — Alfaro, Gilpin and Ruggie are three different genres. It applies the method to each and flags where students get stuck.
+:::
 
 The strongest case write-ups consistently **assess** a clearly stated problem, **diagnose** its political/economic/institutional roots, and **propose** a defensible action with explicit tradeoffs. Reasoning well from evidence matters far more than reaching a "right" answer.
 

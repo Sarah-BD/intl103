@@ -26,42 +26,57 @@ format:
 ## Today's Plan
 
 ::: {.callout-important icon=false title="Today's Big Question"}
-**What makes investing abroad politically risky — and why are extractive firms especially exposed to the government's change of heart?**
+**What makes investing abroad politically risky — and why are extractive firms especially exposed to expropriation risks?**
 :::
 
 <table class="plan-table">
 <thead><tr><th>Section</th><th>What we'll cover</th></tr></thead>
 <tbody>
-<tr><td class="sec">1 · Extractives & risk</td><td>Why oil, gas, and mining live closest to the state</td></tr>
+<tr><td class="sec">1 · Extractives & risk</td><td>Why oil, gas, and mining are especially exposed to political risk</td></tr>
 <tr><td class="sec">2 · The hold-up problem</td><td>Sunk costs, expropriation, and its history</td></tr>
 <tr><td class="sec">3 · Bargaining models</td><td>The obsolescing bargain and political bargaining</td></tr>
-<tr><td class="sec">4 · Widening the aperture</td><td>Newer political risks — and the case for responsible conduct</td></tr>
+<tr><td class="sec">4 · Widening the aperture</td><td>Newer political risks — and the case for responsible conduct to manage them</td></tr>
 </tbody>
 </table>
 
 # Extractives & political risk {background-color="#990000"}
 
+## What is political risk?
+
+::: {.callout-note icon=false title="Working definition"}
+**Political risk** — the risk that political events or government action will hurt a company's business.
+:::
+
+Extractive investments concentrate this risk more than most: the asset is fixed in place, enormous, and impossible to move if the politics turn.
+
 ## Extractives and global business
 
 ::: {.columns}
 ::: {.column width="54%"}
+::: {.incremental}
 - **Four of the top ten** MNEs by foreign assets are oil majors (Shell, Total, BP, ExxonMobil)
 - Extraction requires a **close, ongoing relationship** with the host government
 - The **resource curse** can make investment harder, not easier
+:::
 :::
 ::: {.column width="46%"}
 ![](img/day06/s02_1.png){fig-alt="Extractive multinationals among the largest firms by foreign assets" width="100%"}
 :::
 :::
 
-## The "right" kind of governance
+## Extraction & The "Right" Kind of Governance
+
 
 ::: {.columns}
-::: {.column width="50%"}
-A host government that behaves like a **stationary bandit** — investing in rule of law and growth-promoting public goods — makes a far better long-term partner than a predatory one.
+::: {.column width="50%" .fragment}
+![](img/day06/s03_2.jpg){fig-alt="Stationary bandit" width="100%"}
+
+Stationary bandit
 :::
-::: {.column width="50%"}
-![](img/day06/s03_1.jpg){fig-alt="Stationary bandit and public goods provision" width="100%"}
+::: {.column width="50%" .fragment}
+![](img/day06/s03_1.jpg){fig-alt="Growth-promoting public goods provision and rule of law" width="100%"}
+
+Growth-promoting public goods provision & rule of law
 :::
 :::
 
@@ -69,20 +84,36 @@ A host government that behaves like a **stationary bandit** — investing in rul
 
 ## The fundamental problem
 
+::: {.incremental}
 - **Year 0:** a firm signs a contract with a government
 - **Years 1–4:** it sinks large investment that **can't be redeployed** elsewhere
 - **Year 5:** the government renegotiates in its favor — or simply **nationalizes**
+:::
+
+::: {.fragment}
+The inability to commit to a long-term contract creates a **hold-up problem**: less gets invested than would otherwise be the case, which is bad for both the firm and the government. This is the **obsolescing bargain.**
+:::
 
 ## A history of expropriation
 
-::: {.columns}
-::: {.column width="55%"}
+::: {.incremental}
 - **Pre-1913:** enforcement by force — colonialism, gunboat diplomacy
 - **1920s–1970s:** economic nationalism, communism, decolonization — the *golden age of expropriation*
 - **1980s–~2015:** neoliberalism and IFI-backed investment promotion — limited expropriation
 :::
-::: {.column width="45%"}
-![](img/day06/s05_1.png){fig-alt="Count of expropriations and reasons for MNE insurance claims" width="100%"}
+
+::: {.fragment}
+::: {.columns}
+::: {.column width="50%"}
+![](img/day06/s05_2.png){fig-alt="Count of expropriations by sector, 1960s-2000s" width="100%"}
+
+Count of expropriations
+:::
+::: {.column width="50%"}
+![](img/day06/s05_1.png){fig-alt="Reasons for MNE insurance claims, with breach of contract and adverse regulatory changes as top reasons" width="100%"}
+
+Reasons for MNE insurance claims
+:::
 :::
 :::
 
@@ -91,29 +122,99 @@ A host government that behaves like a **stationary bandit** — investing in rul
 ## Obsolescing vs. political bargaining
 
 ::: {.columns}
-::: {.column width="50%"}
+::: {.column width="50%" .fragment}
 **Obsolescing bargain**
 
 MNE and government goals conflict (distributional; relative gains). The initial bargain **obsolesces** once the MNE sinks its investment and leverage shifts to the host.
 :::
-::: {.column width="50%"}
+::: {.column width="50%" .fragment}
 **Political bargaining**
 
 Outcomes turn on each actor's **power resources**, which shift over time and across issues.
 :::
 :::
 
+## Where does bargaining power come from?
+
+::: {.columns}
+::: {.column width="42%" .fragment}
+<div class="power-card">
+**MNC bargaining power**
+
+- Technology
+- Product differentiation
+- Export capacity
+- Product diversity
+- Access to capital
+- Firm size
+- Competition from other MNEs
+</div>
+:::
+::: {.column width="16%"}
+<div class="power-scale">
+<svg viewBox="0 0 120 110" width="100%" role="img" aria-label="A balance scale, representing the two sides weighing bargaining power against each other">
+  <line x1="60" y1="12" x2="60" y2="58" stroke="#990000" stroke-width="4"/>
+  <line x1="14" y1="24" x2="106" y2="24" stroke="#990000" stroke-width="4"/>
+  <line x1="14" y1="24" x2="14" y2="46" stroke="#990000" stroke-width="3"/>
+  <line x1="106" y1="24" x2="106" y2="46" stroke="#990000" stroke-width="3"/>
+  <path d="M2 46 A14 14 0 0 0 26 46 Z" fill="none" stroke="#990000" stroke-width="3"/>
+  <path d="M94 46 A14 14 0 0 0 118 46 Z" fill="none" stroke="#990000" stroke-width="3"/>
+  <polygon points="60,58 40,100 80,100" fill="none" stroke="#990000" stroke-width="4"/>
+  <line x1="28" y1="100" x2="92" y2="100" stroke="#990000" stroke-width="4"/>
+</svg>
+</div>
+:::
+::: {.column width="42%" .fragment}
+<div class="power-card">
+**Host-country bargaining power**
+
+- Natural resources
+- Market size
+- Labor resources
+- Tax incentives
+- Competition from other host countries
+</div>
+:::
+:::
+
+::: {.fragment}
+Whichever side's power resources are scarcer, or grow faster after the deal is signed, tips the bargain in its favor.
+:::
+
 ## "Good" governance makes investment less risky
 
-Political stability · a well-run macroeconomy · rule of law · public goods (education, infrastructure, ports) · a sound regulatory environment (IP, trade, competition) · predictable tax policy.
+These are the institutions that keep the obsolescing bargain from obsolescing — they lower a government's incentive to renegotiate once the investment is sunk.
+
+::: {.columns}
+::: {.column width="55%"}
+![](img/day06/s08_1.png){fig-alt="Figure 1.10: Legal and regulatory environment is among the top three investment decision factors, World Bank Global Investment Competitiveness survey" width="100%"}
+:::
+::: {.column width="45%"}
+::: {.incremental}
+- Political stability
+- A well-run macroeconomy
+- Rule of law
+- Public goods: education, infrastructure, ports
+- A sound regulatory environment: IP, trade, competition
+- Predictable tax policy
+:::
+:::
+:::
 
 # Widening the aperture {background-color="#990000"}
 
 ## Standard vs. newer political risks
 
-![](img/day06/s09_1.png){fig-alt="Widening the aperture of political risk — standard and newer concerns" width="62%"}
+::: {.columns}
+::: {.column width="50%" .fragment}
+![](img/day06/s09_1.png){fig-alt="Standard political risk concerns: geopolitics, internal conflict, laws and regulations, breaches of contract, corruption" width="100%"}
+:::
+::: {.column width="50%" .fragment}
+![](img/day06/s09_2.png){fig-alt="Newer political risk concerns: extraterritorial reach, natural resource manipulation, social activism, terrorism, cyberthreats" width="100%"}
+:::
+:::
 
-Beyond expropriation: reputational, social, environmental, and human-rights exposures now sit squarely inside "political risk."
+Beyond expropriation: reputational, social, environmental, and human-rights exposures now sit squarely inside "political risk" — this is the framework from this week's reading, Rice & Zegart (2018).
 
 ## Discussion
 
@@ -121,9 +222,11 @@ How might these **new complexities** in political risk create a *business case* 
 
 ## Key takeaways
 
+::: {.incremental}
 - Extractive industries are historically central to MNE activity and must stay close to the government
 - MNE–government bargaining is driven by **power resources that shift over time** — the obsolescing bargain
 - "Good governance" lowers risk; widening risks make responsible conduct a strategic question, not just an ethical one
+:::
 
 ## Looking ahead
 
